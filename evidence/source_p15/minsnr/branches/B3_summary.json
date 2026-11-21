@@ -1,0 +1,29 @@
+{
+  "branch": 3,
+  "timestep_range": [
+    750,
+    1000
+  ],
+  "status": "COMPLETE updates=20000 started_utc=2026-11-17T14:58:54Z finished_utc=2026-11-17T17:13:49Z seed=20261028 checkpoint_sha256=5926576b26e10f2deb6a3c3287bda3f13480e9e3bd0e52c6ba9ffa70b42067c4",
+  "update_records": 20000,
+  "target_updates": 20000,
+  "all_metrics_finite": true,
+  "nonfinite_or_error_marker": false,
+  "time_real_seconds": 8093.97,
+  "peak_cuda_allocated_bytes": 1993863680,
+  "peak_cuda_reserved_bytes": 2183135232,
+  "checkpoint": "runs/minsnr5_full_finetune/branch_03/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+  "checkpoint_sha256": "5926576b26e10f2deb6a3c3287bda3f13480e9e3bd0e52c6ba9ffa70b42067c4",
+  "status_hash_match": true,
+  "log_sha256": "913dde28f01bf7184794f4a53a3ed07c960522e2ceef951d7f000d4b69d98460",
+  "final_metrics": {
+    "step": 20000,
+    "elapsed_seconds": 0.369871,
+    "weighted_noise_loss": 0.00716987,
+    "unweighted_noise_mse": 0.01216868,
+    "snr_weight_mean": 0.9845233,
+    "snr_weight_min": 0.75237304,
+    "snr_weight_max": 1.0,
+    "consistency_loss_last_microbatch": 0.0001221
+  }
+}

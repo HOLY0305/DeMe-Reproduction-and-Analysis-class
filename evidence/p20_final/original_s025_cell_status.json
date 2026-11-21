@@ -1,0 +1,11 @@
+{
+  "status": "FAIL_STOP_FID_PATH",
+  "scale": "0.25",
+  "completed_batches": 3125,
+  "total_batches": 3125,
+  "completed_samples": 50000,
+  "fid_attempts": 1,
+  "fid_score_produced": false,
+  "failure": "P50 FID entered historical pytorch-fid helper but DataLoader workers failed before batch 1/1563: OSError: AF_UNIX path too long while creating the multiprocessing resource-sharer socket under the long workspace TMPDIR.",
+  "updated_utc": "2026-11-20T07:46:11Z"
+}

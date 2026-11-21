@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETE",
+  "variant": "A",
+  "started_utc": "2026-11-19T10:32:38Z",
+  "fid": 6.952119866457963,
+  "completed_utc": "2026-11-19T10:32:38Z",
+  "sample_directory": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/runs/evaluation/A_EMA/p11_compat/evaluations/scale_s0p5_P50_confirm50000_seed20261024/samples"
+}

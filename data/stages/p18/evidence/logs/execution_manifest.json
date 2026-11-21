@@ -1,0 +1,32 @@
+{
+  "protocol_id": "P18_P17_COMMON_DEGRADATION_READONLY_AUDIT_V1",
+  "recorded_utc": "2026-11-19T05:54:07Z",
+  "python": "/raid/huanghonglin/workspace/Generative/P06_20261020_01/env/bin/python",
+  "authorized_gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+  "commands": [
+    "P06_20261020_01/env/bin/python scripts/p18_stage0.py identity",
+    "P06_20261020_01/env/bin/python scripts/p18_stage0.py training",
+    "P06_20261020_01/env/bin/python scripts/p18_protocol.py",
+    "P06_20261020_01/env/bin/python scripts/p18_eval_probe.py",
+    "P06_20261020_01/env/bin/python scripts/p18_heldout.py",
+    "P06_20261020_01/env/bin/python scripts/p18_gradient.py"
+  ],
+  "prohibited_actions_performed": {
+    "optimizer_updates": 0,
+    "fid_calls": 0,
+    "P10_to_P17_files_modified": false,
+    "P19_started": false
+  },
+  "diagnostic_outputs": [
+    "evidence/identity_audit.json",
+    "evidence/source_line_refs.json",
+    "evidence/evaluator_probe.json",
+    "evidence/weight_delta_audit.json",
+    "evidence/heldout_probe.json",
+    "evidence/fixed_noise_probe.json",
+    "data/update_window_summary.csv",
+    "data/module_delta.csv",
+    "data/heldout_bin_mse.csv",
+    "data/gradient_probe.csv"
+  ]
+}

@@ -1,0 +1,4 @@
+model,status,fid_p50_50k,delta_vs_historical_s05,source
+P11 EMA DeMe s=0.5 historical,completed_historical,5.408982766483007,0,deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/result.json
+P16 A ordinary continue-finetuning,not_run_gate_fail,,,
+P16 B TEG-MD distillation,not_run_gate_fail,,,

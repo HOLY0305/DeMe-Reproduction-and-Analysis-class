@@ -1,0 +1,16 @@
+{
+  "status": "COMPLETE",
+  "sample_count": 50000,
+  "sample_directory": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/runs/evaluation/B_EMA/p11_compat/evaluations/scale_s0p5_P50_confirm50000_seed20261024/samples",
+  "sample_directory_size_bytes": 106940536,
+  "sample_directory_file_count": 50000,
+  "per_sample_manifest": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/runs/evaluation/B_EMA/sample_files_sha256.jsonl",
+    "size_bytes": 16188843,
+    "sha256": "9f82959760db79d055a846b7f4bc4958b85b680b286a72e7125dd39b7991a1dd",
+    "expected_sha256": null,
+    "matches_expected": true
+  },
+  "sample_format": "RGB 32x32 PNG",
+  "checkpoint_sha256": "e5c166c112de75e400e719b06769f53b23db4403e568451a42022e51953d9db5"
+}

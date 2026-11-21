@@ -1,0 +1,56 @@
+[
+  {
+    "path": "code/prepare_minsnr5_merges.py",
+    "source_path": "../scripts/prepare_minsnr5_merges.py",
+    "sha256": "ffc6d8fea736f7620fef5807d868a2a555a82dcf281e92ccb4b1936238ba548e",
+    "bytes": 5071
+  },
+  {
+    "path": "code/run_minsnr5_deme.sh",
+    "source_path": "../scripts/run_minsnr5_deme.sh",
+    "sha256": "97f6d680f97b35cc46b0377fb2c15392b1f52524bfa8cc971ef2c3d47e20f674",
+    "bytes": 7617
+  },
+  {
+    "path": "code/run_minsnr5_preflight.sh",
+    "source_path": "../scripts/run_minsnr5_preflight.sh",
+    "sha256": "45807ea164c9790f93f6a8b4da77beb2d80247b410ee271c37091922486248f3",
+    "bytes": 2625
+  },
+  {
+    "path": "code/run_p15_a_corrected_p100.sh",
+    "source_path": "../scripts/run_p15_a_corrected_p100.sh",
+    "sha256": "841429c1381932b1b8b0d52a59c57c68c3f0491a799e5398c580a62cf694e56e",
+    "bytes": 1229
+  },
+  {
+    "path": "code/run_p15_corrected_p100.py",
+    "source_path": "../scripts/run_p15_corrected_p100.py",
+    "sha256": "6cd2312f71210024583096d03a631eb7c2f1edb4bd513873280b48c0b77f9e92",
+    "bytes": 4877
+  },
+  {
+    "path": "code/run_p15_minsnr5_p50.py",
+    "source_path": "../scripts/run_p15_minsnr5_p50.py",
+    "sha256": "bab83d68a24607214c74e022056b775532d572df8752f4cc318b82917abdb3a6",
+    "bytes": 3089
+  },
+  {
+    "path": "code/train_minsnr_deme.py",
+    "source_path": "../scripts/train_minsnr_deme.py",
+    "sha256": "4c1d4e4bc6df23efde8b2cb60147fe24a9d1107bed30eb5a7c740c974de732d7",
+    "bytes": 48298
+  },
+  {
+    "path": "code/verify_minsnr_formula.py",
+    "source_path": "../scripts/verify_minsnr_formula.py",
+    "sha256": "8a9c107eb20f8de9175fdaaf4104ac8868b788b3302191631bf5144bd34a1284",
+    "bytes": 3765
+  },
+  {
+    "path": "code/verify_p15_noise_banks.py",
+    "source_path": "../scripts/verify_p15_noise_banks.py",
+    "sha256": "e15f38def36175c54409016f08dfbaf4da40d2ede0c4b8be14ec3c1bd3c4b4b9",
+    "bytes": 3667
+  }
+]

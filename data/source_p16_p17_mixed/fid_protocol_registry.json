@@ -1,0 +1,22 @@
+{
+  "protocol_id": "P17_POSTMERGE_FOUR_EXPERT_KD_AB_V1",
+  "sampler": "P50 leading DDIM, 50 inference steps, eta=0, batch size=16",
+  "scheduler_config_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/assets/ema_converted_base/scheduler_config.json",
+  "scheduler_config_sha256": "da5d9d26605d2aab854e8f2f2b26d3a407618de17b948bdb7d3846fb0561c7d3",
+  "diffusers_version": "0.15.0.dev0",
+  "seed_rule": "CUDA generator seed = 20261024 + batch index",
+  "batches_per_model": 3125,
+  "samples_per_model": 50000,
+  "reference_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+  "reference_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+  "fid_implementation": "pytorch-fid==0.3.0; InceptionV3 pool3/2048D",
+  "P11_sampler_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/scripts/run_p11_sampling.py",
+  "P11_sampler_sha256": "a314e540d2e7ebf89092ab1efc191566249039add55c3e4f9469b29e50d8d545",
+  "P15_wrapper_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/scripts/run_p15_minsnr5_p50.py",
+  "P15_wrapper_sha256": "bab83d68a24607214c74e022056b775532d572df8752f4cc318b82917abdb3a6",
+  "P17_wrapper_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/scripts/run_p17_fid50k.py",
+  "P17_wrapper_sha256": "e25de246fcae40c463d4158497d84a0fb6da6dfd208208bd9a92b8e12b659b4a",
+  "only_two_formal_new_fid_runs": true,
+  "A_noise_matches_historical_3125_of_3125": true,
+  "B_noise_matches_historical_3125_of_3125": true
+}

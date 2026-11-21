@@ -1,0 +1,63 @@
+{
+  "status": "stopped_after_screening",
+  "decision_time_local": "2026-10-27T22:50:40+08:00",
+  "reason": "Avoid duplicating a costly online allocator run after the available full 50K screen showed no benefit; retain seed-20261032 partial checkpoint for possible future reuse.",
+  "prior_training_seed": 20261031,
+  "fid_50k": {
+    "equal": 10.73121413090621,
+    "fixed_skew": 10.748534113009327,
+    "local_loss": 10.837487877482545,
+    "merge_aware": 10.79940742027486
+  },
+  "delta_vs_equal": {
+    "equal": 0.0,
+    "fixed_skew": 0.01731998210311758,
+    "local_loss": 0.10627374657633482,
+    "merge_aware": 0.06819328936865077
+  },
+  "paired_bootstrap": {
+    "fixed_skew_minus_equal": {
+      "point_difference": 0.01731998210311758,
+      "bootstrap_mean": 0.017191637915231695,
+      "bootstrap_se": 0.01212748955399494,
+      "percentile_95_ci": [
+        -0.005630312947261018,
+        0.04067895359066113
+      ],
+      "bootstrap_probability_difference_below_zero": 0.08
+    },
+    "local_loss_minus_equal": {
+      "point_difference": 0.10627374657633482,
+      "bootstrap_mean": 0.1062615246243787,
+      "bootstrap_se": 0.01872975644429102,
+      "percentile_95_ci": [
+        0.06981307786163313,
+        0.14237375772347746
+      ],
+      "bootstrap_probability_difference_below_zero": 0.0
+    },
+    "merge_aware_minus_equal": {
+      "point_difference": 0.06819328936865077,
+      "bootstrap_mean": 0.06657756444976372,
+      "bootstrap_se": 0.03254496881983819,
+      "percentile_95_ci": [
+        0.0015868373763950681,
+        0.12745358591204195
+      ],
+      "bootstrap_probability_difference_below_zero": 0.024
+    }
+  },
+  "bootstrap_scope": "Intervals quantify finite-sample variation conditional on the four fixed trained models and the fixed CIFAR-10 reference statistics; they do not quantify training-seed variability.",
+  "seed_20261032_partial": {
+    "branch_00_updates_observed": 5064,
+    "latest_checkpoint_step": 5000,
+    "exit_status": 143,
+    "termination": "intentional stop after valid checkpoint; other users processes untouched",
+    "wall_seconds": 1475,
+    "pmon_sm_active_seconds_sampled": 892.76,
+    "pmon_samples": 1456,
+    "peak_process_memory_mib": 4936
+  },
+  "checkpoint_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261032/branch_00/output/checkpoint-5000/unet_ema_lora/diffusion_pytorch_model.bin",
+  "decision": "Do not continue this MA-BA allocation rule into additional arms/seeds. It did not improve Equal in the one completed training-seed screen; exact method-wide rejection is not justified by one training seed. Revisit only with a materially cheaper and better cost-matched signal."
+}

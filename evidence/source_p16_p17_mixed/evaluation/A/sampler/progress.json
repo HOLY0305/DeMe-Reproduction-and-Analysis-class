@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "completed_samples": 50000,
+  "generation_seconds_total": 6995.399226896465,
+  "fid_seconds": 68.32214952260256
+}

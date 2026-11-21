@@ -1,0 +1,218 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-18T12:35:30Z",
+  "environment": {
+    "python": "3.9.25 (main, Nov  3 2025, 22:33:05) \n[GCC 11.2.0]",
+    "torch": "2.0.0+cu118",
+    "torch_cuda": "11.8",
+    "diffusers": "0.15.0.dev0",
+    "diffusers_source": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/diffusers/__init__.py",
+    "torchvision": "0.15.1+cu118",
+    "pytorch_fid_source": "/raid/huanghonglin/workspace/Generative/P06_20261020_01/env/lib/python3.9/site-packages/pytorch_fid/__init__.py",
+    "pytorch_fid_version_expected": "0.3.0",
+    "cuda_visible_device_count": 1,
+    "cuda_device_name": "Tesla V100-SXM2-32GB",
+    "authorized_gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b"
+  },
+  "authorized_gpu_before": {
+    "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+    "name": "Tesla V100-SXM2-32GB",
+    "memory_used_mib": 27538,
+    "memory_free_mib": 4955,
+    "utilization_percent": 0
+  },
+  "authorized_gpu_after": {
+    "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+    "name": "Tesla V100-SXM2-32GB",
+    "memory_used_mib": 30478,
+    "memory_free_mib": 2015,
+    "utilization_percent": 2
+  },
+  "preregistration_sha256": "e0dd3aec53662d430ee2a8c5cbdb4be9af5d40ddc461e26e0f9ce2b0d1bcb4d4",
+  "student_initial_state_digest_A": "e9813c5e8519de754b6a29156f65e4f5442b3afe854974908b425809ef74cca9",
+  "student_initial_state_digest_B": "e9813c5e8519de754b6a29156f65e4f5442b3afe854974908b425809ef74cca9",
+  "student_initial_state_digest_A_equals_B": true,
+  "student_initial_state_matches_p11_registry": true,
+  "student_initial_forward_exact_equal": true,
+  "student_initial_forward_sha256": "517f018862c2b7518b8333e4bd927356ffc5e69f1222292e7bb79a1c55f2a985",
+  "teacher_identity_and_strict_load_count": 4,
+  "teacher_frozen_eval_no_grad_and_unchanged": true,
+  "boundary_timesteps": [
+    0,
+    249,
+    250,
+    499,
+    500,
+    749,
+    750,
+    999
+  ],
+  "boundary_routes": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+  ],
+  "boundary_route_counts": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "epsilon_output_shape": [
+    16,
+    3,
+    32,
+    32
+  ],
+  "p50_single_student_loader_forward_finite": true,
+  "worst_case_b_microbatch": {
+    "microbatch": 16,
+    "all_four_bins_present": true,
+    "route_counts": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "noise_mse": 0.05784947797656059,
+    "kd_mse": 0.00016672206402290612,
+    "gradient_norm": 0.045078177005052567,
+    "peak_cuda_allocated_mib": 1795.1181640625,
+    "peak_cuda_reserved_mib": 2028.0
+  },
+  "lambda_zero_gradient_a_b_equivalence": {
+    "passed": true,
+    "max_abs_gradient_delta": 1.4901161193847656e-08,
+    "compared_tensors": 337,
+    "noise_loss_A": 0.21780918538570404,
+    "noise_loss_B_lambda0": 0.21780918538570404,
+    "kd_loss_B_lambda0_probe": 0.0004838219319935888
+  },
+  "smoke_updates_not_formal": {
+    "A": {
+      "isolated_updates": [
+        {
+          "update": 1,
+          "lr_used": 0.0,
+          "noise_mse": 0.03750569256953895,
+          "kd_mse": 0.0,
+          "route_counts": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "update": 2,
+          "lr_used": 2.0000000000000002e-07,
+          "noise_mse": 0.029573665000498295,
+          "kd_mse": 0.0,
+          "route_counts": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "update": 3,
+          "lr_used": 4.0000000000000003e-07,
+          "noise_mse": 0.030433067586272955,
+          "kd_mse": 0.0,
+          "route_counts": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "initial_state_digest": "e9813c5e8519de754b6a29156f65e4f5442b3afe854974908b425809ef74cca9",
+      "final_state_digest": "cd0d5d817bbaacd5e909de6746ae63c81cd0a8845eb52ad99ddfd4adb6d5fb1f",
+      "backbone_changed_tensor_count": 327,
+      "projection_changed_tensor_count": 9,
+      "all_student_parameters_trainable": true
+    },
+    "B": {
+      "isolated_updates": [
+        {
+          "update": 1,
+          "lr_used": 0.0,
+          "noise_mse": 0.03750569256953895,
+          "kd_mse": 0.00013828573355567642,
+          "route_counts": [
+            14,
+            20,
+            16,
+            14
+          ]
+        },
+        {
+          "update": 2,
+          "lr_used": 2.0000000000000002e-07,
+          "noise_mse": 0.029573665000498295,
+          "kd_mse": 0.00017087370360968634,
+          "route_counts": [
+            23,
+            14,
+            16,
+            11
+          ]
+        },
+        {
+          "update": 3,
+          "lr_used": 4.0000000000000003e-07,
+          "noise_mse": 0.03043306153267622,
+          "kd_mse": 0.00015072889800649136,
+          "route_counts": [
+            27,
+            7,
+            19,
+            11
+          ]
+        }
+      ],
+      "initial_state_digest": "e9813c5e8519de754b6a29156f65e4f5442b3afe854974908b425809ef74cca9",
+      "final_state_digest": "d73db38543d3ccd089d5abfe0881327c74287f41cc0eb800cdb3cc158597d1ec",
+      "backbone_changed_tensor_count": 327,
+      "projection_changed_tensor_count": 9,
+      "all_student_parameters_trainable": true
+    }
+  },
+  "all_four_teacher_bins_enabled_in_formal_B": true,
+  "p16_gate_used_to_filter_teacher": false,
+  "input_manifest": {
+    "status": "frozen",
+    "dataset": "CIFAR-10 train",
+    "dataset_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_train",
+    "dataset_manifest_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_train/dataset_manifest.json",
+    "dataset_manifest_sha256": "595712979f9162fda38f9951011e4aa0f2cd868b663686bfbbe1eba9f618684c",
+    "dataset_size": 50000,
+    "preprocessing": "P10 resize 32 bilinear; same-size RandomCrop no-op; no horizontal flip; ToTensor then Normalize([0.5],[0.5])",
+    "input_index_stream_seed": 20261121,
+    "image_indices": 128000,
+    "image_index_stream_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/preflight/image_index_stream.npy",
+    "image_index_stream_file_sha256": "565a0ca3b0f9a93f93083a18a47678098698f360cee437bbcc3a2f7f03820f37",
+    "image_index_stream_tensor_sha256": "5f0fd363ec1542f455fdc58805ad52222a3c90d5410081ebc00568cf550e89d8",
+    "microbatch": 16,
+    "gradient_accumulation": 4,
+    "logical_microbatches_per_run": 8000,
+    "examples_per_run": 128000,
+    "timestep_seed_rule": "20261122 + microbatch_index",
+    "epsilon_seed_rule": "20261123 + microbatch_index",
+    "event_hash_definition": "SHA256(P17_INPUT_EVENT_V1\\0 || int64(k) || int64 image_indices || int64 timesteps || float32 epsilon raw bytes)",
+    "expected_event_hashes_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/preflight/expected_input_event_sha256.json",
+    "expected_event_hashes_file_sha256": "c0ee557eb1953920040f8a23f6e65b364e11f768487933186aecc44ac6cd3405",
+    "expected_stream_sha256": "423f3cf9df733d0359273937b7ca11c9b78c740b846e23d7491cbed4f580c743",
+    "A_B_expected_event_hashes_identical": true,
+    "manifest_generation_seconds": 12.524
+  },
+  "formal_training_started": false,
+  "elapsed_preflight_seconds": 44.468
+}

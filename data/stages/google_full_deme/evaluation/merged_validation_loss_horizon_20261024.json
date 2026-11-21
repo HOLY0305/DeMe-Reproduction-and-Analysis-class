@@ -1,0 +1,84 @@
+{
+  "analysis": "existing merged checkpoints; held-out CIFAR-10 test images; uniform-over-timestep epsilon prediction loss",
+  "dataset": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test",
+    "images": 10000,
+    "resolution": [
+      32,
+      32
+    ],
+    "split": "test",
+    "all_1000_timesteps_stratified": true,
+    "examples_per_timestep": 10,
+    "timesteps_seed": 20261027,
+    "noise_seed": 20261027
+  },
+  "scope": "A small post-hoc proxy check on one training trajectory; does not validate online allocation or training-seed generalization",
+  "loss": "per-image mean squared epsilon-prediction error, averaged uniformly over timesteps",
+  "batch_size": 8,
+  "candidates": {
+    "equal_10k": {
+      "updates": [
+        10000,
+        10000,
+        10000,
+        10000
+      ],
+      "global_validation_epsilon_loss": 0.02873842790722847,
+      "standard_error_across_test_images": 0.0005970524251461029,
+      "fid_5k_existing": 15.163545312603674,
+      "fid_50k_existing": 10.521879858449893,
+      "peak_allocated_gpu_mib": 315
+    },
+    "branch0_plus2k_branch2_minus2k": {
+      "updates": [
+        12000,
+        10000,
+        8000,
+        10000
+      ],
+      "global_validation_epsilon_loss": 0.028738226741552353,
+      "standard_error_across_test_images": 0.000597047284245491,
+      "fid_5k_existing": 15.246626799245746,
+      "fid_50k_existing": null,
+      "peak_allocated_gpu_mib": 314
+    },
+    "branch2_plus2k_branch0_minus2k": {
+      "updates": [
+        8000,
+        10000,
+        12000,
+        10000
+      ],
+      "global_validation_epsilon_loss": 0.028739919885993004,
+      "standard_error_across_test_images": 0.0005970671400427818,
+      "fid_5k_existing": 15.08221655527177,
+      "fid_50k_existing": 10.470780780702398,
+      "peak_allocated_gpu_mib": 314
+    }
+  },
+  "paired_loss_differences_vs_equal": {
+    "branch0_plus2k_branch2_minus2k": {
+      "delta_loss_vs_equal": -1.9665300499127625e-07,
+      "paired_image_bootstrap_95_percentile_ci": [
+        -1.7522518220403072e-06,
+        1.3447220851503492e-06
+      ],
+      "fraction_bootstrap_delta_below_zero_not_a_p_value": 0.6004
+    },
+    "branch2_plus2k_branch0_minus2k": {
+      "delta_loss_vs_equal": 1.4941139170332463e-06,
+      "paired_image_bootstrap_95_percentile_ci": [
+        -9.117307335770873e-08,
+        3.0480082727990517e-06
+      ],
+      "fraction_bootstrap_delta_below_zero_not_a_p_value": 0.0344
+    }
+  },
+  "bootstrap_replicates": 5000,
+  "bootstrap_seed": 20261028,
+  "artifacts": {
+    "per_example_losses_npz": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merged_validation_loss_horizon_20261024.npz",
+    "result_json": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merged_validation_loss_horizon_20261024.json"
+  }
+}

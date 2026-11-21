@@ -1,0 +1,24 @@
+gpu_uuid=GPU-a413347d-e341-ea31-7b08-2edac0221c5b
+model_dir=/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/model/google-ddpm-cifar10-32-267b167
+data_dir=/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_train
+seed=20261028
+data_order=PyTorch shuffled DataLoader with explicit generator seed=20261028, workers=0; each branch starts from the same seed and checkpoint resume restores sampler state
+branches=0:[0,250),1:[250,500),2:[500,750),3:[750,1000)
+updates_per_branch=20000
+effective_batch=64
+micro_batch=16
+gradient_accumulation_steps=4
+learning_rate=0.0002
+lr_scheduler=cosine
+lr_warmup_steps=500
+kd_global_ratio=0.4
+prediction_type=epsilon
+ddpm_num_steps=1000
+ddpm_beta_schedule=linear
+full_unet_finetune=true
+channel_wise_projection=true
+consistency_loss=true
+ema=true
+checkpointing_steps=1000
+checkpoints_total_limit=2
+precision=fp32

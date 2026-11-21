@@ -1,0 +1,101 @@
+{
+  "status": "preregistered_common_prefix_running",
+  "question": "Across paired independent training seeds, does a branch utility signal improve merged-model quality enough to pay for its GPU cost?",
+  "training_seeds": [
+    20261031,
+    20261032,
+    20261033
+  ],
+  "authorized_gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+  "initialization": "google/ddpm-cifar10-32-267b167 local cached checkpoint; same for all arms",
+  "training_data": "CIFAR-10 train ImageFolder already used by formal baseline",
+  "fixed_training_config": {
+    "resolution": 32,
+    "batch_size": 64,
+    "gradient_accumulation_steps": 1,
+    "learning_rate": 0.0002,
+    "lr_scheduler": "constant",
+    "lr_warmup_steps": 0,
+    "ddpm_num_steps": 1000,
+    "beta_schedule": "linear",
+    "prediction_type": "epsilon",
+    "kd_global_ratio": 0.4,
+    "ema": true,
+    "adapter_only": true,
+    "checkpoint_interval_updates": 1000,
+    "skip_training_image_previews": true
+  },
+  "common_prefix": {
+    "updates_per_branch": 12000,
+    "branches": 4,
+    "checkpoint_steps": [
+      8000,
+      10000,
+      12000
+    ]
+  },
+  "arms": {
+    "equal": {
+      "allocation": "uniform over remaining process-attributed GPU-active compute"
+    },
+    "fixed_skew": {
+      "allocation_shares": [
+        0.2,
+        0.25,
+        0.3,
+        0.25
+      ],
+      "derived_from_updates": [
+        8,
+        10,
+        12,
+        10
+      ]
+    },
+    "local_loss": {
+      "signal": "paired held-out DeMe objective reduction per SM-active second across 8K->10K and 10K->12K",
+      "allocation": "normalize positive mean utilities across two probes only when both probes agree on highest- and lowest-utility branches; equal fallback if those extremes disagree or all utilities are nonpositive"
+    },
+    "merge_aware": {
+      "signal": "(FID_8K-FID_12K)/SM-active seconds; equal-weight merge with 10K anchor and one-branch finite differences",
+      "proxy_samples_per_candidate": 4096,
+      "proxy_banks": [
+        2048,
+        2048
+      ],
+      "proxy_inference_steps": 50,
+      "allocation": "normalize positive mean utilities; equal fallback if bank rankings reverse or all utilities are nonpositive"
+    }
+  },
+  "compute_matching": {
+    "measure": "per-process nvidia-smi pmon SM-utilization integrated over 1-second samples (SM-equivalent active seconds); also report process wall seconds and peak per-process memory",
+    "post_prefix_budget": "per seed, B=max(T_merge_proxy+T_8K_total, T_local_probe+T_8K_total), where T_8K_total is the measured active GPU time for +2K updates on each of four branches (8K total updates). Equal and fixed-skew spend B on training; adaptive arms charge signal evaluation to B and train with remaining compute.",
+    "resolution": "report unmatched residual as observed; do not equate updates with GPU time",
+    "common_prefix_accounting": "same prefix is physically shared across paired arms; report both per-arm attributed cost and total realized experiment cost",
+    "T_8K_total_definition": "one half of the summed per-branch 8K->12K SM-active times, because those measured intervals cover 4K updates per branch and the 8K-total anchor allocation adds 2K per branch"
+  },
+  "final_evaluation": {
+    "images_per_model": 50000,
+    "sampler": "same fixed DeMe DDIM-50 evaluator and CIFAR-10 train FID reference as formal baseline",
+    "latent_banks": "one independent 50K bank per training seed, shared across arms within that seed; never used for allocation decisions",
+    "primary_metric": "FID-50K",
+    "secondary": "updates, per-process SM-active seconds, wall time, peak process memory"
+  },
+  "interpretation": "Exploratory algorithm comparison; does not claim paper-quality reproduction or a confirmed MA-BA result before all three paired seeds and final evaluations complete.",
+  "signal_banks": {
+    "local_loss": {
+      "held_out_split": "CIFAR-10 test, all 10000 images",
+      "independent_timestep_noise_seeds_per_training_seed": 2,
+      "seed_mapping": "20261301 + 2*(training_seed-20261031) + bank_index"
+    },
+    "merge_aware": {
+      "images_per_bank": 2048,
+      "independent_bank_seeds_per_training_seed": 2,
+      "seed_mapping": "20261351 + 2*(training_seed-20261031) + bank_index"
+    },
+    "final_fid": {
+      "latent_seed_mapping": "20261401 + (training_seed-20261031)"
+    }
+  },
+  "continuation_checkpoint_interval_updates": 2000
+}

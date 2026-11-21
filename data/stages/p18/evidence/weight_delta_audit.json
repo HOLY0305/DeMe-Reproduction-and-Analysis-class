@@ -1,0 +1,492 @@
+{
+  "models": {
+    "P11": {
+      "checkpoint": {
+        "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/merge_models/ema_scale_0p5/diffusion_pytorch_model.bin",
+        "sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+        "size_bytes": 145128207,
+        "expected_sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+        "matches_expected": true
+      },
+      "state_values_sha256": "e9813c5e8519de754b6a29156f65e4f5442b3afe854974908b425809ef74cca9",
+      "state_tensor_count": 337,
+      "parameter_count": 36237827
+    },
+    "A": {
+      "checkpoint": {
+        "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/training/A_control/checkpoint-2000/diffusion_pytorch_model.bin",
+        "sha256": "cfe4d1ee330fc090bf5f8fc655f0afcbb5b8b556e346443ebada51072b7ad2be",
+        "size_bytes": 145130255,
+        "expected_sha256": "cfe4d1ee330fc090bf5f8fc655f0afcbb5b8b556e346443ebada51072b7ad2be",
+        "matches_expected": true
+      },
+      "state_values_sha256": "359b158f8b679778d387a6ae389bfcf58cd7ef8fbdbba25472e6188e306cae01",
+      "state_tensor_count": 337,
+      "parameter_count": 36237827
+    },
+    "B": {
+      "checkpoint": {
+        "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/training/B_expertKD/checkpoint-2000/diffusion_pytorch_model.bin",
+        "sha256": "c6446f6ba2b3e2d53bb3ddaf52cecdd6a8da3a9afc358afd91a5abdf3c9a76da",
+        "size_bytes": 145130255,
+        "expected_sha256": "c6446f6ba2b3e2d53bb3ddaf52cecdd6a8da3a9afc358afd91a5abdf3c9a76da",
+        "matches_expected": true
+      },
+      "state_values_sha256": "eba12450d5579ff9227cc87a5c1173115c4b58ca494f8581d27791ed956d3830",
+      "state_tensor_count": 337,
+      "parameter_count": 36237827
+    }
+  },
+  "p11_to_endpoint": {
+    "A": {
+      "endpoint": "A",
+      "parameter_count": 36237827,
+      "delta_l2": 3.094807417144555,
+      "relative_delta_l2": 0.0032700118997612392,
+      "max_abs_delta": 0.0056119561195373535,
+      "cosine_to_P11": 0.9999946540302452,
+      "families": {
+        "backbone": {
+          "parameter_count": 35746307,
+          "delta_l2": 3.0727253757178934,
+          "relative_delta_l2": 0.00325032634505745
+        },
+        "projection": {
+          "parameter_count": 491520,
+          "delta_l2": 0.36904161639615163,
+          "relative_delta_l2": 0.008234117668280288
+        }
+      },
+      "non_parameter_state_differences": []
+    },
+    "B": {
+      "endpoint": "B",
+      "parameter_count": 36237827,
+      "delta_l2": 3.0657628758799653,
+      "relative_delta_l2": 0.0032393230772412435,
+      "max_abs_delta": 0.005490005016326904,
+      "cosine_to_P11": 0.9999947539271892,
+      "families": {
+        "backbone": {
+          "parameter_count": 35746307,
+          "delta_l2": 3.0440222494884064,
+          "relative_delta_l2": 0.003219964202021021
+        },
+        "projection": {
+          "parameter_count": 491520,
+          "delta_l2": 0.36445926486143876,
+          "relative_delta_l2": 0.008131875481876716
+        }
+      },
+      "non_parameter_state_differences": []
+    }
+  },
+  "module_count": 346,
+  "module_delta_csv": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P17_DEGRADATION_DIAG_P18_20261119/data/module_delta.csv",
+  "top20_modules": {
+    "A": [
+      {
+        "endpoint": "A",
+        "module": "up_blocks.1.resnets.0.conv1",
+        "family": "backbone",
+        "parameter_count": 1179904,
+        "delta_l2": 0.6089927902769773,
+        "relative_delta_l2": 0.003419353678240817,
+        "max_abs_delta": 0.0037075355648994446,
+        "cosine_to_P11": 0.5773699789918832
+      },
+      {
+        "endpoint": "A",
+        "module": "up_blocks.1.resnets.1.conv1",
+        "family": "backbone",
+        "parameter_count": 1179904,
+        "delta_l2": 0.6057158162549342,
+        "relative_delta_l2": 0.003301585082426805,
+        "max_abs_delta": 0.00305325910449028,
+        "cosine_to_P11": 0.5773687986025902
+      },
+      {
+        "endpoint": "A",
+        "module": "up_blocks.0.resnets.2.conv1",
+        "family": "backbone",
+        "parameter_count": 1179904,
+        "delta_l2": 0.6015574687244692,
+        "relative_delta_l2": 0.003337810133361621,
+        "max_abs_delta": 0.005483172833919525,
+        "cosine_to_P11": 0.5773616260045081
+      },
+      {
+        "endpoint": "A",
+        "module": "up_blocks.0.resnets.0.conv1",
+        "family": "backbone",
+        "parameter_count": 1179904,
+        "delta_l2": 0.5992391520385703,
+        "relative_delta_l2": 0.0036425798456275666,
+        "max_abs_delta": 0.004785187542438507,
+        "cosine_to_P11": 0.5773741755170637
+      },
+      {
+        "endpoint": "A",
+        "module": "up_blocks.0.resnets.1.conv1",
+        "family": "backbone",
+        "parameter_count": 1179904,
+        "delta_l2": 0.5953949127661098,
+        "relative_delta_l2": 0.0034245341672257145,
+        "max_abs_delta": 0.005125477910041809,
+        "cosine_to_P11": 0.5773665163904408
+      },
+      {
+        "endpoint": "A",
+        "module": "up_blocks.1.resnets.2.conv1",
+        "family": "backbone",
+        "parameter_count": 1179904,
+        "delta_l2": 0.5833304896148004,
+        "relative_delta_l2": 0.0031940177334918835,
+        "max_abs_delta": 0.0024768365547060966,
+        "cosine_to_P11": 0.5773626233108679
+      },
+      {
+        "endpoint": "A",
+        "module": "up_blocks.2.resnets.0.conv1",
+        "family": "backbone",
+        "parameter_count": 1179904,
+        "delta_l2": 0.5731279856252335,
+        "relative_delta_l2": 0.0031135690971354586,
+        "max_abs_delta": 0.002480350434780121,
+        "cosine_to_P11": 0.5773634770853207
+      },
+      {
+        "endpoint": "A",
+        "module": "up_blocks.2.resnets.1.conv1",
+        "family": "backbone",
+        "parameter_count": 1179904,
+        "delta_l2": 0.5473621844691604,
+        "relative_delta_l2": 0.0030063920756444834,
+        "max_abs_delta": 0.0024215281009674072,
+        "cosine_to_P11": 0.57735405220377
+      },
+      {
+        "endpoint": "A",
+        "module": "up_blocks.0.resnets.1.conv2",
+        "family": "backbone",
+        "parameter_count": 590080,
+        "delta_l2": 0.45102457239642024,
+        "relative_delta_l2": 0.00278049083084724,
+        "max_abs_delta": 0.003946617245674133,
+        "cosine_to_P11": 0.5773087587518667
+      },
+      {
+        "endpoint": "A",
+        "module": "up_blocks.0.resnets.0.conv2",
+        "family": "backbone",
+        "parameter_count": 590080,
+        "delta_l2": 0.4507410351522299,
+        "relative_delta_l2": 0.0029537904463026554,
+        "max_abs_delta": 0.004113741219043732,
+        "cosine_to_P11": 0.5773181176445115
+      },
+      {
+        "endpoint": "A",
+        "module": "up_blocks.2.resnets.2.conv1",
+        "family": "backbone",
+        "parameter_count": 884992,
+        "delta_l2": 0.447950978849735,
+        "relative_delta_l2": 0.002867295277723409,
+        "max_abs_delta": 0.0031388327479362488,
+        "cosine_to_P11": 0.5773557461962093
+      },
+      {
+        "endpoint": "A",
+        "module": "up_blocks.0.upsamplers.0.conv",
+        "family": "backbone",
+        "parameter_count": 590080,
+        "delta_l2": 0.43396244617742974,
+        "relative_delta_l2": 0.010067761218801062,
+        "max_abs_delta": 0.002812020480632782,
+        "cosine_to_P11": 0.5775235762452005
+      },
+      {
+        "endpoint": "A",
+        "module": "up_blocks.1.resnets.0.conv2",
+        "family": "backbone",
+        "parameter_count": 590080,
+        "delta_l2": 0.4309753485327899,
+        "relative_delta_l2": 0.002659502222440815,
+        "max_abs_delta": 0.0028202980756759644,
+        "cosine_to_P11": 0.5773360650453736
+      },
+      {
+        "endpoint": "A",
+        "module": "mid_block.resnets.1.conv1",
+        "family": "backbone",
+        "parameter_count": 590080,
+        "delta_l2": 0.4271879553580459,
+        "relative_delta_l2": 0.0033625552067233057,
+        "max_abs_delta": 0.00422590970993042,
+        "cosine_to_P11": 0.5773465485550127
+      },
+      {
+        "endpoint": "A",
+        "module": "up_blocks.1.resnets.1.conv2",
+        "family": "backbone",
+        "parameter_count": 590080,
+        "delta_l2": 0.4216907253984859,
+        "relative_delta_l2": 0.0027842767234669955,
+        "max_abs_delta": 0.0025074295699596405,
+        "cosine_to_P11": 0.5773410005305657
+      },
+      {
+        "endpoint": "A",
+        "module": "mid_block.resnets.1.conv2",
+        "family": "backbone",
+        "parameter_count": 590080,
+        "delta_l2": 0.4188512188078946,
+        "relative_delta_l2": 0.0030750832337939605,
+        "max_abs_delta": 0.00518789142370224,
+        "cosine_to_P11": 0.5773228627963729
+      },
+      {
+        "endpoint": "A",
+        "module": "down_blocks.2.resnets.0.conv2",
+        "family": "backbone",
+        "parameter_count": 590080,
+        "delta_l2": 0.41520064248455385,
+        "relative_delta_l2": 0.0036771627567831677,
+        "max_abs_delta": 0.0025571733713150024,
+        "cosine_to_P11": 0.5773856276393434
+      },
+      {
+        "endpoint": "A",
+        "module": "down_blocks.1.downsamplers.0.conv",
+        "family": "backbone",
+        "parameter_count": 590080,
+        "delta_l2": 0.41409375619631433,
+        "relative_delta_l2": 0.012332090379736012,
+        "max_abs_delta": 0.002640586346387863,
+        "cosine_to_P11": 0.5775176600501004
+      },
+      {
+        "endpoint": "A",
+        "module": "up_blocks.0.resnets.2.conv2",
+        "family": "backbone",
+        "parameter_count": 590080,
+        "delta_l2": 0.4131642313185626,
+        "relative_delta_l2": 0.00277972811939021,
+        "max_abs_delta": 0.002960421144962311,
+        "cosine_to_P11": 0.5773570621831998
+      },
+      {
+        "endpoint": "A",
+        "module": "down_blocks.2.downsamplers.0.conv",
+        "family": "backbone",
+        "parameter_count": 590080,
+        "delta_l2": 0.41269246013845035,
+        "relative_delta_l2": 0.009135240558777468,
+        "max_abs_delta": 0.0027141012251377106,
+        "cosine_to_P11": 0.5774861972193541
+      }
+    ],
+    "B": [
+      {
+        "endpoint": "B",
+        "module": "up_blocks.1.resnets.0.conv1",
+        "family": "backbone",
+        "parameter_count": 1179904,
+        "delta_l2": 0.6056144700173446,
+        "relative_delta_l2": 0.0034003851912726927,
+        "max_abs_delta": 0.0035921335220336914,
+        "cosine_to_P11": 0.5773706392008808
+      },
+      {
+        "endpoint": "B",
+        "module": "up_blocks.1.resnets.1.conv1",
+        "family": "backbone",
+        "parameter_count": 1179904,
+        "delta_l2": 0.6024214486216481,
+        "relative_delta_l2": 0.0032836284190176576,
+        "max_abs_delta": 0.002987075597047806,
+        "cosine_to_P11": 0.5773695684120271
+      },
+      {
+        "endpoint": "B",
+        "module": "up_blocks.0.resnets.2.conv1",
+        "family": "backbone",
+        "parameter_count": 1179904,
+        "delta_l2": 0.5994554969645095,
+        "relative_delta_l2": 0.0033261471036342863,
+        "max_abs_delta": 0.005377769470214844,
+        "cosine_to_P11": 0.5773619466508089
+      },
+      {
+        "endpoint": "B",
+        "module": "up_blocks.0.resnets.0.conv1",
+        "family": "backbone",
+        "parameter_count": 1179904,
+        "delta_l2": 0.5938115695128376,
+        "relative_delta_l2": 0.0036095873372918607,
+        "max_abs_delta": 0.004556275904178619,
+        "cosine_to_P11": 0.5773740986357668
+      },
+      {
+        "endpoint": "B",
+        "module": "up_blocks.0.resnets.1.conv1",
+        "family": "backbone",
+        "parameter_count": 1179904,
+        "delta_l2": 0.5920884465525996,
+        "relative_delta_l2": 0.003405516358577774,
+        "max_abs_delta": 0.004951760172843933,
+        "cosine_to_P11": 0.577366670574913
+      },
+      {
+        "endpoint": "B",
+        "module": "up_blocks.1.resnets.2.conv1",
+        "family": "backbone",
+        "parameter_count": 1179904,
+        "delta_l2": 0.5799203460903254,
+        "relative_delta_l2": 0.003175345541510082,
+        "max_abs_delta": 0.002504848875105381,
+        "cosine_to_P11": 0.5773632493150188
+      },
+      {
+        "endpoint": "B",
+        "module": "up_blocks.2.resnets.0.conv1",
+        "family": "backbone",
+        "parameter_count": 1179904,
+        "delta_l2": 0.5691463009356211,
+        "relative_delta_l2": 0.003091938238557527,
+        "max_abs_delta": 0.0024596191942691803,
+        "cosine_to_P11": 0.577363933776343
+      },
+      {
+        "endpoint": "B",
+        "module": "up_blocks.2.resnets.1.conv1",
+        "family": "backbone",
+        "parameter_count": 1179904,
+        "delta_l2": 0.5428026189085832,
+        "relative_delta_l2": 0.0029813486178415023,
+        "max_abs_delta": 0.002448931336402893,
+        "cosine_to_P11": 0.5773544613535392
+      },
+      {
+        "endpoint": "B",
+        "module": "up_blocks.0.resnets.1.conv2",
+        "family": "backbone",
+        "parameter_count": 590080,
+        "delta_l2": 0.44765082099906983,
+        "relative_delta_l2": 0.002759692219418934,
+        "max_abs_delta": 0.0037957094609737396,
+        "cosine_to_P11": 0.5773085698391517
+      },
+      {
+        "endpoint": "B",
+        "module": "up_blocks.0.resnets.0.conv2",
+        "family": "backbone",
+        "parameter_count": 590080,
+        "delta_l2": 0.44494686765194347,
+        "relative_delta_l2": 0.002915820181179483,
+        "max_abs_delta": 0.003928199410438538,
+        "cosine_to_P11": 0.577318298242522
+      },
+      {
+        "endpoint": "B",
+        "module": "up_blocks.2.resnets.2.conv1",
+        "family": "backbone",
+        "parameter_count": 884992,
+        "delta_l2": 0.4430338903686397,
+        "relative_delta_l2": 0.0028358214217711437,
+        "max_abs_delta": 0.003159724175930023,
+        "cosine_to_P11": 0.5773562849517566
+      },
+      {
+        "endpoint": "B",
+        "module": "up_blocks.0.upsamplers.0.conv",
+        "family": "backbone",
+        "parameter_count": 590080,
+        "delta_l2": 0.4326584730304851,
+        "relative_delta_l2": 0.010037509545194724,
+        "max_abs_delta": 0.002837337553501129,
+        "cosine_to_P11": 0.5775301553768118
+      },
+      {
+        "endpoint": "B",
+        "module": "up_blocks.1.resnets.0.conv2",
+        "family": "backbone",
+        "parameter_count": 590080,
+        "delta_l2": 0.4281192331683693,
+        "relative_delta_l2": 0.0026418774437032768,
+        "max_abs_delta": 0.0028305500745773315,
+        "cosine_to_P11": 0.5773357414880671
+      },
+      {
+        "endpoint": "B",
+        "module": "mid_block.resnets.1.conv1",
+        "family": "backbone",
+        "parameter_count": 590080,
+        "delta_l2": 0.42300908446660673,
+        "relative_delta_l2": 0.0033296617604124056,
+        "max_abs_delta": 0.004010289907455444,
+        "cosine_to_P11": 0.5773473215201163
+      },
+      {
+        "endpoint": "B",
+        "module": "up_blocks.1.resnets.1.conv2",
+        "family": "backbone",
+        "parameter_count": 590080,
+        "delta_l2": 0.41948488315633453,
+        "relative_delta_l2": 0.0027697123168046044,
+        "max_abs_delta": 0.002506248652935028,
+        "cosine_to_P11": 0.577341874008664
+      },
+      {
+        "endpoint": "B",
+        "module": "mid_block.resnets.1.conv2",
+        "family": "backbone",
+        "parameter_count": 590080,
+        "delta_l2": 0.4148488588724906,
+        "relative_delta_l2": 0.0030456990768897535,
+        "max_abs_delta": 0.00493554025888443,
+        "cosine_to_P11": 0.5773236164582081
+      },
+      {
+        "endpoint": "B",
+        "module": "up_blocks.0.resnets.2.conv2",
+        "family": "backbone",
+        "parameter_count": 590080,
+        "delta_l2": 0.41188665422394605,
+        "relative_delta_l2": 0.0027711327069478964,
+        "max_abs_delta": 0.00278317928314209,
+        "cosine_to_P11": 0.5773574249579893
+      },
+      {
+        "endpoint": "B",
+        "module": "down_blocks.1.downsamplers.0.conv",
+        "family": "backbone",
+        "parameter_count": 590080,
+        "delta_l2": 0.4109436225192359,
+        "relative_delta_l2": 0.012238276520838889,
+        "max_abs_delta": 0.0025635547935962677,
+        "cosine_to_P11": 0.5775206696751691
+      },
+      {
+        "endpoint": "B",
+        "module": "down_blocks.2.resnets.0.conv2",
+        "family": "backbone",
+        "parameter_count": 590080,
+        "delta_l2": 0.41060038678126703,
+        "relative_delta_l2": 0.0036364212761279806,
+        "max_abs_delta": 0.002553492784500122,
+        "cosine_to_P11": 0.5773867049729517
+      },
+      {
+        "endpoint": "B",
+        "module": "down_blocks.2.downsamplers.0.conv",
+        "family": "backbone",
+        "parameter_count": 590080,
+        "delta_l2": 0.4101582990504549,
+        "relative_delta_l2": 0.009079145104196676,
+        "max_abs_delta": 0.0026807785034179688,
+        "cosine_to_P11": 0.5774870862310636
+      }
+    ]
+  }
+}

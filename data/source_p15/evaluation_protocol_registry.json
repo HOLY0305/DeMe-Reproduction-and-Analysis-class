@@ -1,0 +1,606 @@
+{
+  "created_for": "P15 fixed evaluation supplement",
+  "gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+  "protocols": {
+    "P50_leading": {
+      "protocol_id": "P50_leading",
+      "sampler": "DDIM",
+      "spacing": "leading",
+      "num_inference_steps": 50,
+      "timesteps": [
+        980,
+        960,
+        940,
+        920,
+        900,
+        880,
+        860,
+        840,
+        820,
+        800,
+        780,
+        760,
+        740,
+        720,
+        700,
+        680,
+        660,
+        640,
+        620,
+        600,
+        580,
+        560,
+        540,
+        520,
+        500,
+        480,
+        460,
+        440,
+        420,
+        400,
+        380,
+        360,
+        340,
+        320,
+        300,
+        280,
+        260,
+        240,
+        220,
+        200,
+        180,
+        160,
+        140,
+        120,
+        100,
+        80,
+        60,
+        40,
+        20,
+        0
+      ],
+      "eta": 0.0,
+      "clip_sample": true,
+      "prediction_type": "epsilon",
+      "scheduler_config_sha256": "da5d9d26605d2aab854e8f2f2b26d3a407618de17b948bdb7d3846fb0561c7d3",
+      "sampler_source_sha256": "1d8b91e84f2b193f956140ce13241f4ef7bbdfb0b92dacb37f8acfaf0fc4eae7",
+      "sampler_wrapper_sha256": "bab83d68a24607214c74e022056b775532d572df8752f4cc318b82917abdb3a6",
+      "seed_rule": "CUDA generator seed = 20261024 + batch_index",
+      "batch_size": 16,
+      "batches": 3125,
+      "samples": 50000,
+      "fid_reference": "deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+      "fid_reference_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+      "fid_implementation": "pytorch-fid==0.3.0; InceptionV3 pool3/2048D",
+      "history_source_result": "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/result.json"
+    },
+    "P100_corrected": {
+      "protocol_id": "P100_corrected",
+      "sampler": "DDIM",
+      "spacing": "fixed endpoint list; adjacent-list previous timestep",
+      "num_inference_steps": 100,
+      "timesteps": [
+        999,
+        989,
+        979,
+        969,
+        959,
+        949,
+        938,
+        928,
+        918,
+        908,
+        898,
+        888,
+        878,
+        868,
+        858,
+        848,
+        838,
+        827,
+        817,
+        807,
+        797,
+        787,
+        777,
+        767,
+        757,
+        747,
+        737,
+        727,
+        716,
+        706,
+        696,
+        686,
+        676,
+        666,
+        656,
+        646,
+        636,
+        626,
+        616,
+        605,
+        595,
+        585,
+        575,
+        565,
+        555,
+        545,
+        535,
+        525,
+        515,
+        505,
+        494,
+        484,
+        474,
+        464,
+        454,
+        444,
+        434,
+        424,
+        414,
+        404,
+        394,
+        383,
+        373,
+        363,
+        353,
+        343,
+        333,
+        323,
+        313,
+        303,
+        293,
+        283,
+        272,
+        262,
+        252,
+        242,
+        232,
+        222,
+        212,
+        202,
+        192,
+        182,
+        172,
+        161,
+        151,
+        141,
+        131,
+        121,
+        111,
+        101,
+        91,
+        81,
+        71,
+        61,
+        50,
+        40,
+        30,
+        20,
+        10,
+        0
+      ],
+      "transitions": [
+        {
+          "t": 999,
+          "prev_timestep": 989
+        },
+        {
+          "t": 989,
+          "prev_timestep": 979
+        },
+        {
+          "t": 979,
+          "prev_timestep": 969
+        },
+        {
+          "t": 969,
+          "prev_timestep": 959
+        },
+        {
+          "t": 959,
+          "prev_timestep": 949
+        },
+        {
+          "t": 949,
+          "prev_timestep": 938
+        },
+        {
+          "t": 938,
+          "prev_timestep": 928
+        },
+        {
+          "t": 928,
+          "prev_timestep": 918
+        },
+        {
+          "t": 918,
+          "prev_timestep": 908
+        },
+        {
+          "t": 908,
+          "prev_timestep": 898
+        },
+        {
+          "t": 898,
+          "prev_timestep": 888
+        },
+        {
+          "t": 888,
+          "prev_timestep": 878
+        },
+        {
+          "t": 878,
+          "prev_timestep": 868
+        },
+        {
+          "t": 868,
+          "prev_timestep": 858
+        },
+        {
+          "t": 858,
+          "prev_timestep": 848
+        },
+        {
+          "t": 848,
+          "prev_timestep": 838
+        },
+        {
+          "t": 838,
+          "prev_timestep": 827
+        },
+        {
+          "t": 827,
+          "prev_timestep": 817
+        },
+        {
+          "t": 817,
+          "prev_timestep": 807
+        },
+        {
+          "t": 807,
+          "prev_timestep": 797
+        },
+        {
+          "t": 797,
+          "prev_timestep": 787
+        },
+        {
+          "t": 787,
+          "prev_timestep": 777
+        },
+        {
+          "t": 777,
+          "prev_timestep": 767
+        },
+        {
+          "t": 767,
+          "prev_timestep": 757
+        },
+        {
+          "t": 757,
+          "prev_timestep": 747
+        },
+        {
+          "t": 747,
+          "prev_timestep": 737
+        },
+        {
+          "t": 737,
+          "prev_timestep": 727
+        },
+        {
+          "t": 727,
+          "prev_timestep": 716
+        },
+        {
+          "t": 716,
+          "prev_timestep": 706
+        },
+        {
+          "t": 706,
+          "prev_timestep": 696
+        },
+        {
+          "t": 696,
+          "prev_timestep": 686
+        },
+        {
+          "t": 686,
+          "prev_timestep": 676
+        },
+        {
+          "t": 676,
+          "prev_timestep": 666
+        },
+        {
+          "t": 666,
+          "prev_timestep": 656
+        },
+        {
+          "t": 656,
+          "prev_timestep": 646
+        },
+        {
+          "t": 646,
+          "prev_timestep": 636
+        },
+        {
+          "t": 636,
+          "prev_timestep": 626
+        },
+        {
+          "t": 626,
+          "prev_timestep": 616
+        },
+        {
+          "t": 616,
+          "prev_timestep": 605
+        },
+        {
+          "t": 605,
+          "prev_timestep": 595
+        },
+        {
+          "t": 595,
+          "prev_timestep": 585
+        },
+        {
+          "t": 585,
+          "prev_timestep": 575
+        },
+        {
+          "t": 575,
+          "prev_timestep": 565
+        },
+        {
+          "t": 565,
+          "prev_timestep": 555
+        },
+        {
+          "t": 555,
+          "prev_timestep": 545
+        },
+        {
+          "t": 545,
+          "prev_timestep": 535
+        },
+        {
+          "t": 535,
+          "prev_timestep": 525
+        },
+        {
+          "t": 525,
+          "prev_timestep": 515
+        },
+        {
+          "t": 515,
+          "prev_timestep": 505
+        },
+        {
+          "t": 505,
+          "prev_timestep": 494
+        },
+        {
+          "t": 494,
+          "prev_timestep": 484
+        },
+        {
+          "t": 484,
+          "prev_timestep": 474
+        },
+        {
+          "t": 474,
+          "prev_timestep": 464
+        },
+        {
+          "t": 464,
+          "prev_timestep": 454
+        },
+        {
+          "t": 454,
+          "prev_timestep": 444
+        },
+        {
+          "t": 444,
+          "prev_timestep": 434
+        },
+        {
+          "t": 434,
+          "prev_timestep": 424
+        },
+        {
+          "t": 424,
+          "prev_timestep": 414
+        },
+        {
+          "t": 414,
+          "prev_timestep": 404
+        },
+        {
+          "t": 404,
+          "prev_timestep": 394
+        },
+        {
+          "t": 394,
+          "prev_timestep": 383
+        },
+        {
+          "t": 383,
+          "prev_timestep": 373
+        },
+        {
+          "t": 373,
+          "prev_timestep": 363
+        },
+        {
+          "t": 363,
+          "prev_timestep": 353
+        },
+        {
+          "t": 353,
+          "prev_timestep": 343
+        },
+        {
+          "t": 343,
+          "prev_timestep": 333
+        },
+        {
+          "t": 333,
+          "prev_timestep": 323
+        },
+        {
+          "t": 323,
+          "prev_timestep": 313
+        },
+        {
+          "t": 313,
+          "prev_timestep": 303
+        },
+        {
+          "t": 303,
+          "prev_timestep": 293
+        },
+        {
+          "t": 293,
+          "prev_timestep": 283
+        },
+        {
+          "t": 283,
+          "prev_timestep": 272
+        },
+        {
+          "t": 272,
+          "prev_timestep": 262
+        },
+        {
+          "t": 262,
+          "prev_timestep": 252
+        },
+        {
+          "t": 252,
+          "prev_timestep": 242
+        },
+        {
+          "t": 242,
+          "prev_timestep": 232
+        },
+        {
+          "t": 232,
+          "prev_timestep": 222
+        },
+        {
+          "t": 222,
+          "prev_timestep": 212
+        },
+        {
+          "t": 212,
+          "prev_timestep": 202
+        },
+        {
+          "t": 202,
+          "prev_timestep": 192
+        },
+        {
+          "t": 192,
+          "prev_timestep": 182
+        },
+        {
+          "t": 182,
+          "prev_timestep": 172
+        },
+        {
+          "t": 172,
+          "prev_timestep": 161
+        },
+        {
+          "t": 161,
+          "prev_timestep": 151
+        },
+        {
+          "t": 151,
+          "prev_timestep": 141
+        },
+        {
+          "t": 141,
+          "prev_timestep": 131
+        },
+        {
+          "t": 131,
+          "prev_timestep": 121
+        },
+        {
+          "t": 121,
+          "prev_timestep": 111
+        },
+        {
+          "t": 111,
+          "prev_timestep": 101
+        },
+        {
+          "t": 101,
+          "prev_timestep": 91
+        },
+        {
+          "t": 91,
+          "prev_timestep": 81
+        },
+        {
+          "t": 81,
+          "prev_timestep": 71
+        },
+        {
+          "t": 71,
+          "prev_timestep": 61
+        },
+        {
+          "t": 61,
+          "prev_timestep": 50
+        },
+        {
+          "t": 50,
+          "prev_timestep": 40
+        },
+        {
+          "t": 40,
+          "prev_timestep": 30
+        },
+        {
+          "t": 30,
+          "prev_timestep": 20
+        },
+        {
+          "t": 20,
+          "prev_timestep": 10
+        },
+        {
+          "t": 10,
+          "prev_timestep": 0
+        },
+        {
+          "t": 0,
+          "prev_timestep": -1
+        }
+      ],
+      "transition_mismatch_count": 0,
+      "legacy_fixed_stride_mismatch_count": 9,
+      "eta": 0.0,
+      "clip_sample": true,
+      "prediction_type": "epsilon",
+      "scheduler_config_sha256": "a016364e7700d50d4e6400cf3b3bc161ef65ad1fbd75fa32efb4a35d42286066",
+      "sampler_source_sha256": "65dd25b865a0ae339d900e353903afa0c4447eaf8981a04d910136068b2aacc9",
+      "P11_sampler_sha256": "a314e540d2e7ebf89092ab1efc191566249039add55c3e4f9469b29e50d8d545",
+      "P15_wrapper_sha256": "6cd2312f71210024583096d03a631eb7c2f1edb4bd513873280b48c0b77f9e92",
+      "seed_rule": "CUDA generator seed = 20261024 + batch_index",
+      "batch_size": 16,
+      "batches": 3125,
+      "samples": 50000,
+      "fid_reference": "deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+      "fid_reference_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+      "fid_implementation": "pytorch-fid==0.3.0; InceptionV3 pool3/2048D",
+      "terminal_alpha": "final_alpha_cumprod",
+      "history_source_result": "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/ema_raw_P100_corrected_confirm50000_seed20261024/result.json"
+    }
+  }
+}

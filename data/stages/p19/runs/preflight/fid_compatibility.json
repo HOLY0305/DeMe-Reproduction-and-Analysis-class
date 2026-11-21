@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "reused_read_only_P18_probe": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P17_DEGRADATION_DIAG_P18_20261119/evidence/evaluator_probe.json",
+    "size_bytes": 30680,
+    "sha256": "bea26c0e9778381675466300632aa2a54d0803774aa33b1ce528104c17797249",
+    "expected_sha256": null,
+    "matches_expected": true
+  },
+  "P18_probe_status": "PASS",
+  "fixed_forward_max_abs_difference": 0.0,
+  "two_fixed_batch_pngs_match": true,
+  "P50_noise_seed_rule": "20261024 + batch_index",
+  "historical_P11_noise_hash_file": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/noise_bank_hashes.json",
+    "size_bytes": 248926,
+    "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+    "expected_sha256": null,
+    "matches_expected": true
+  },
+  "historical_noise_batch_count": 3125,
+  "P11_historical_FID_result": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/result.json",
+    "size_bytes": 3733,
+    "sha256": "9f2bbee478380fbeee3ef4b8ebe38bba1767f3d18c40ba742ce337c97ff2af16",
+    "expected_sha256": null,
+    "matches_expected": true
+  },
+  "P50_reference": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+    "size_bytes": 32158496,
+    "sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+    "expected_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+    "matches_expected": true
+  },
+  "P50_protocol": "leading 50-step DDIM eta=0, batch 16, FID-50K",
+  "new_FID_calls_during_preflight": 0
+}

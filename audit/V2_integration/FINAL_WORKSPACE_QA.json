@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "imported_and_verified_entries": 806,
+  "p20_five_point_results_verified": true,
+  "selected_result_rows": 25,
+  "paired_images_verified": 112,
+  "paired_groups_and_models": {
+    "training_modification/P11_s0p5": 16,
+    "training_modification/P15_s0p5": 16,
+    "merge_scale/P8_EMA_raw": 16,
+    "merge_scale/P10_equal": 16,
+    "merge_scale/P11_s0p5": 16,
+    "merge_scale/P20_s0p25": 16,
+    "merge_scale/P20_s0p75": 16
+  },
+  "coverage_stages": 21,
+  "model_index_entries": 30,
+  "optional_MA_BA_features": 3,
+  "known_historical_gaps": [
+    "P0-P4 early run-level provenance incomplete",
+    "MA-BA seed20261032 partial follow-up",
+    "formal model checkpoint bytes absent"
+  ],
+  "errors": []
+}

@@ -1,0 +1,175 @@
+{
+  "status": "PASS",
+  "completed_utc": "2026-11-20T04:57:44Z",
+  "gpu_snapshot": {
+    "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+    "name": "Tesla V100-SXM2-32GB",
+    "memory_total_mib": 32768,
+    "memory_used_mib": 27538,
+    "memory_free_mib": 4955,
+    "utilization_percent": 0,
+    "compute_processes": [
+      {
+        "pid": 501644,
+        "process_name": "/raid/huanghonglin/qwen38/src/llama.cpp/build-v100/bin/llama-server",
+        "used_memory_mib": 11394
+      },
+      {
+        "pid": 362407,
+        "process_name": "/raid/litengjun/local/llama.cpp/build-cuda12/bin/llama-server",
+        "used_memory_mib": 16138
+      }
+    ],
+    "exclusive": false
+  },
+  "selected_gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+  "authorized_gpu_resource_gate_passed_before_cuda": true,
+  "shared_GPU0_at_start": true,
+  "fixed_input": {
+    "generator": "CPU torch.Generator",
+    "seed": 20261119,
+    "shape": [
+      2,
+      3,
+      32,
+      32
+    ],
+    "dtype": "float32"
+  },
+  "comparisons": {
+    "s0.5_rebuilt_vs_P11_t501": {
+      "max_abs_error": 0.0,
+      "allclose_at_1e-6": true,
+      "left_output_sha256": "e2074529c1518cc140466cbac355651859122afe3cc9ae7e6dcd0c8e143a78d3",
+      "right_output_sha256": "e2074529c1518cc140466cbac355651859122afe3cc9ae7e6dcd0c8e143a78d3"
+    },
+    "s1_rebuilt_vs_P10_equal_t501": {
+      "max_abs_error": 0.0,
+      "allclose_at_1e-6": true,
+      "left_output_sha256": "902e71df0efead4763dd695ed6390f355b7d03e59c0e2e553940ff6de86fd645",
+      "right_output_sha256": "902e71df0efead4763dd695ed6390f355b7d03e59c0e2e553940ff6de86fd645"
+    },
+    "s0_raw_vs_translated_base_identity_adapter_t501": {
+      "max_abs_error": 0.0,
+      "allclose_at_1e-6": true,
+      "left_output_sha256": "124a3111318b97a0d7ac6b6485f8ef6fd880634f5b9441303f41e4b906324152",
+      "right_output_sha256": "124a3111318b97a0d7ac6b6485f8ef6fd880634f5b9441303f41e4b906324152"
+    },
+    "s0.5_rebuilt_vs_P11_t0": {
+      "max_abs_error": 0.0,
+      "allclose_at_1e-6": true,
+      "left_output_sha256": "ffbba231fb8fc7af65f4d4d92893276263187a8f65fe851278a071331c8c1468",
+      "right_output_sha256": "ffbba231fb8fc7af65f4d4d92893276263187a8f65fe851278a071331c8c1468"
+    },
+    "s1_rebuilt_vs_P10_equal_t0": {
+      "max_abs_error": 0.0,
+      "allclose_at_1e-6": true,
+      "left_output_sha256": "727fa8ea006d41e64b5e08abc33dfb06ae872ec7e6a3a85fc358d1e84f644708",
+      "right_output_sha256": "727fa8ea006d41e64b5e08abc33dfb06ae872ec7e6a3a85fc358d1e84f644708"
+    },
+    "s0_raw_vs_translated_base_identity_adapter_t0": {
+      "max_abs_error": 0.0,
+      "allclose_at_1e-6": true,
+      "left_output_sha256": "edcc4ffb5228debf95496e2ac30ffbf36635cc343925f122d0b15bac449318fd",
+      "right_output_sha256": "edcc4ffb5228debf95496e2ac30ffbf36635cc343925f122d0b15bac449318fd"
+    }
+  },
+  "p8_raw_model_loader": {
+    "method": "historical VainF-to-pinned-Diffusers attention-key translation; strict=True",
+    "source_checkpoint": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_PROTOCOL_STUDY_20261106/验收/assets/ema_diffusers/ddpm_ema_cifar10/unet/diffusion_pytorch_model.bin",
+      "bytes": 143102129,
+      "sha256": "6a445c5ba3c6e6cf20a002be351cd813f6b81a1313cd77dfab03650439ee69f3",
+      "expected_sha256": "6a445c5ba3c6e6cf20a002be351cd813f6b81a1313cd77dfab03650439ee69f3",
+      "matches_expected": true
+    },
+    "hub_architecture_root": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/model/google-ddpm-cifar10-32-267b167",
+    "source_key_count": 328,
+    "mapped_key_count": 328,
+    "renamed_attention_key_count": 48,
+    "missing_keys": [],
+    "unexpected_keys": []
+  },
+  "timestep_grid": [
+    980,
+    960,
+    940,
+    920,
+    900,
+    880,
+    860,
+    840,
+    820,
+    800,
+    780,
+    760,
+    740,
+    720,
+    700,
+    680,
+    660,
+    640,
+    620,
+    600,
+    580,
+    560,
+    540,
+    520,
+    500,
+    480,
+    460,
+    440,
+    420,
+    400,
+    380,
+    360,
+    340,
+    320,
+    300,
+    280,
+    260,
+    240,
+    220,
+    200,
+    180,
+    160,
+    140,
+    120,
+    100,
+    80,
+    60,
+    40,
+    20,
+    0
+  ],
+  "scheduler": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/assets/ema_converted_base/scheduler_config.json",
+    "bytes": 256,
+    "sha256": "da5d9d26605d2aab854e8f2f2b26d3a407618de17b948bdb7d3846fb0561c7d3",
+    "expected_sha256": "da5d9d26605d2aab854e8f2f2b26d3a407618de17b948bdb7d3846fb0561c7d3",
+    "matches_expected": true
+  },
+  "reference": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+    "bytes": 32158496,
+    "sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+    "expected_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+    "matches_expected": true
+  },
+  "historical_noise_batches": 3125,
+  "p11_sampler": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/scripts/run_p11_sampling.py",
+    "bytes": 26056,
+    "sha256": "a314e540d2e7ebf89092ab1efc191566249039add55c3e4f9469b29e50d8d545",
+    "expected_sha256": "a314e540d2e7ebf89092ab1efc191566249039add55c3e4f9469b29e50d8d545",
+    "matches_expected": true
+  },
+  "model_sha256": {
+    "s0.5_rebuilt": "ac64889aa14de9c9b951c250af382d68aed4a07dd66425ad5cd1fce044027162",
+    "P11_s0.5": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+    "s1_rebuilt": "4fa31b026a32aa8d6b14c5a170788e06543d0cfa445e72560fa4d6cb7ed056a7",
+    "P10_equal": "6d2029a1893c694d1a46e19548cf636a576dda27b2f64122766afcfe780d91b1"
+  },
+  "new_P50_FID_calls": 0,
+  "optimizer_updates": 0
+}

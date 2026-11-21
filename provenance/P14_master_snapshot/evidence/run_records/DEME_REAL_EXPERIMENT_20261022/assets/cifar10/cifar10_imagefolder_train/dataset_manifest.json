@@ -1,0 +1,29 @@
+{
+  "dataset": "uoft-cs/cifar10",
+  "revision": "0b2714987fa478483af9968de7c934580d0bb9a2",
+  "source_file": "plain_text/train-00000-of-00001.parquet",
+  "source_file_size": 119705255,
+  "source_hub_file_oid": "f7a90262c7e6d4e1c9445f4a8d2da2e93e318b2d",
+  "source_sha256": "8428b53a88a11ac374111006708df51469e315a22ac6d66470afd9c78d2ae883",
+  "license": "unknown (as stated on the Hub dataset card)",
+  "split": "train",
+  "images": 50000,
+  "image_dimensions": [
+    32,
+    32
+  ],
+  "image_mode": "RGB",
+  "label_counts": {
+    "0": 5000,
+    "1": 5000,
+    "2": 5000,
+    "3": 5000,
+    "4": 5000,
+    "5": 5000,
+    "6": 5000,
+    "7": 5000,
+    "8": 5000,
+    "9": 5000
+  },
+  "output_format": "Hugging Face imagefolder, preserving original encoded image bytes"
+}

@@ -1,0 +1,190 @@
+{
+  "status": "completed",
+  "coarse_candidates": 17,
+  "fine_candidates": 0,
+  "candidate_results": [
+    {
+      "candidate_id": "coarse_11",
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "fid_5k": 14.29122707636401
+    },
+    {
+      "candidate_id": "coarse_10",
+      "weights": [
+        0.1,
+        0.1,
+        0.2,
+        0.5
+      ],
+      "fid_5k": 14.328956601292532
+    },
+    {
+      "candidate_id": "coarse_03",
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "fid_5k": 14.400398264333944
+    },
+    {
+      "candidate_id": "coarse_06",
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "fid_5k": 14.40924510231548
+    },
+    {
+      "candidate_id": "coarse_07",
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ],
+      "fid_5k": 14.707035869783795
+    },
+    {
+      "candidate_id": "coarse_13",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "fid_5k": 14.725029867613273
+    },
+    {
+      "candidate_id": "coarse_01",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "fid_5k": 14.738194997303367
+    },
+    {
+      "candidate_id": "coarse_12",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fid_5k": 14.836102093797933
+    },
+    {
+      "candidate_id": "coarse_14",
+      "weights": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "fid_5k": 14.854059963013185
+    },
+    {
+      "candidate_id": "coarse_08",
+      "weights": [
+        0.0,
+        0.5,
+        0.5,
+        0.0
+      ],
+      "fid_5k": 14.899099625875408
+    },
+    {
+      "candidate_id": "coarse_04",
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "fid_5k": 15.218300474338662
+    },
+    {
+      "candidate_id": "coarse_15",
+      "weights": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "fid_5k": 15.236379408021435
+    },
+    {
+      "candidate_id": "coarse_02",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "fid_5k": 16.301746063818314
+    },
+    {
+      "candidate_id": "coarse_05",
+      "weights": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "fid_5k": 16.344105389584513
+    },
+    {
+      "candidate_id": "coarse_16",
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fid_5k": 16.44109908238471
+    },
+    {
+      "candidate_id": "coarse_09",
+      "weights": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "fid_5k": 16.57551372321467
+    },
+    {
+      "candidate_id": "coarse_00",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fid_5k": 17.70893750646985
+    }
+  ],
+  "selected_candidate_id": "coarse_11",
+  "selected_weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "fid_50k": 9.64090943840506,
+  "merge_formula_max_abs_error": 4.76837158203125e-07,
+  "final_samples": 50000,
+  "final_sample_seed": 20261024,
+  "final_weights_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/final_merge/diffusion_pytorch_model.bin",
+  "final_weights_sha256": "3dc80ee8d85a2c3ff2ab859ce2695836684794f3a01731e531291c46612b206f"
+}

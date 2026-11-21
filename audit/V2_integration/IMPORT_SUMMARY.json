@@ -1,0 +1,19 @@
+{
+  "status": "IMPORT_FILES_SHA_VERIFIED",
+  "run_time_utc": "2026-11-21T09:05:34.109093+00:00",
+  "v2_delta_manifest_entries": 642,
+  "p20_final_files_integrated": 41,
+  "optional_large_feature_arrays": 3,
+  "paired_sample_pngs": 112,
+  "files_verified_or_copied_total": 806,
+  "new_copies": 806,
+  "identical_existing": 0,
+  "bytes_verified_total": 580412171,
+  "excluded_nested_archives": 2,
+  "input_directories_modified": false,
+  "known_historical_limits": [
+    "P0-P4 run-level assets incomplete",
+    "MA-BA seed20261032 partial only",
+    "model checkpoints and 50K PNG full sets not locally bundled"
+  ]
+}

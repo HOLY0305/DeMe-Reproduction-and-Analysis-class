@@ -1,0 +1,66 @@
+{
+  "protocol_id": "P19_STABLE_POSTMERGE_FOUR_EXPERT_KD_AB_V1",
+  "variant_order": [
+    "A",
+    "B"
+  ],
+  "student_sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+  "base_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+  "expert_sha256_by_bin": [
+    "80a563ec6f3d8cfb7746b87acbe7ddbc2562396af324dd7929d5213c32d4c0b5",
+    "ab8671905adb797d91cae373296444367559a7ba69013fe52907d7e049ad635d",
+    "5490ac591e1cae49cd56cd1675a78e193cb52c58424874521548db2aaca4716e",
+    "2339d4e543470ef71143494ae528e13484cf1576744d9642d268f9aa6305d3b5"
+  ],
+  "input_event_aggregate_sha256": "423f3cf9df733d0359273937b7ca11c9b78c740b846e23d7491cbed4f580c743",
+  "updates_each": 2000,
+  "optimizer": "AdamW",
+  "lr": 2e-06,
+  "betas": [
+    0.95,
+    0.999
+  ],
+  "eps": 1e-08,
+  "weight_decay": 1e-06,
+  "scheduler": "cosine",
+  "warmup_updates": 100,
+  "precision": "fp32",
+  "microbatch": 16,
+  "gradient_accumulation": 4,
+  "effective_batch": 64,
+  "gradient_clip_global_norm": 1.0,
+  "base_consistency_lambda": 1.0,
+  "expert_distillation_lambda": 0.25,
+  "seed": 20261118,
+  "ema_resolved_config_sha256": "35118b7015a15a987bb19ef082541ac6931c37bfe6ae7d936ff9d3603ef9f674",
+  "source_manifest_sha256": "930a9dcf09a76267d93f2fc044e9a953ecd562df8ad5711350e622ed3f9fab92",
+  "event_hash_manifest_sha256": "c0ee557eb1953920040f8a23f6e65b364e11f768487933186aecc44ac6cd3405",
+  "training_data_identity": {
+    "dataset_manifest_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_train/dataset_manifest.json",
+    "dataset_manifest_sha256": "595712979f9162fda38f9951011e4aa0f2cd868b663686bfbbe1eba9f618684c",
+    "pixel_tensor_shape": [
+      50000,
+      3,
+      32,
+      32
+    ],
+    "pixel_tensor_dtype": "torch.uint8",
+    "ordered_decoded_rgb_pixel_sha256": "28543e0281cbc3c16c0809c2c80100125231fb65d1164b3065bd2dda57476602",
+    "source_image_count": 50000,
+    "source_directory": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_train"
+  },
+  "ddpm_scheduler_config": {
+    "num_train_timesteps": 1000,
+    "beta_start": 0.0001,
+    "beta_end": 0.02,
+    "beta_schedule": "linear",
+    "trained_betas": null,
+    "variance_type": "fixed_small",
+    "clip_sample": true,
+    "prediction_type": "epsilon",
+    "thresholding": false,
+    "dynamic_thresholding_ratio": 0.995,
+    "clip_sample_range": 1.0,
+    "sample_max_value": 1.0
+  }
+}

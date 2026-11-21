@@ -1,0 +1,97 @@
+{
+  "created_images": false,
+  "sampled_or_regenerated": false,
+  "groups": [
+    {
+      "pair_group": "merge_scale",
+      "status": "AVAILABLE_PAIRED_16_EACH",
+      "model_ids": [
+        "P10_equal",
+        "P11_s0p5",
+        "P20_s0p25",
+        "P20_s0p75",
+        "P8_EMA_raw"
+      ],
+      "sample_counts_by_model": {
+        "P10_equal": 16,
+        "P11_s0p5": 16,
+        "P20_s0p25": 16,
+        "P20_s0p75": 16,
+        "P8_EMA_raw": 16
+      },
+      "checked_source_png_count_each": 50000,
+      "common_noise_batches_verified": 3125,
+      "noise_pairing_status": "MATCHED_FOR_ALL_3125_BATCHES"
+    },
+    {
+      "pair_group": "training_modification",
+      "status": "AVAILABLE_PAIRED_16_EACH",
+      "model_ids": [
+        "P11_s0p5",
+        "P15_s0p5"
+      ],
+      "sample_counts_by_model": {
+        "P11_s0p5": 16,
+        "P15_s0p5": 16
+      },
+      "checked_source_png_count_each": 50000,
+      "common_noise_batches_verified": 3125,
+      "noise_pairing_status": "MATCHED_FOR_ALL_3125_BATCHES"
+    },
+    {
+      "pair_group": "merge_scale",
+      "status": "AVAILABLE_PAIRED_16_EACH",
+      "model_ids": [
+        "P10_equal",
+        "P11_s0p5",
+        "P20_s0p25",
+        "P20_s0p75",
+        "P8_EMA_raw"
+      ],
+      "sample_counts_by_model": {
+        "P10_equal": 16,
+        "P11_s0p5": 16,
+        "P20_s0p25": 16,
+        "P20_s0p75": 16,
+        "P8_EMA_raw": 16
+      },
+      "checked_source_png_count_each": 50000,
+      "common_noise_batches_verified": 3125,
+      "noise_pairing_status": "MATCHED_FOR_ALL_3125_BATCHES"
+    },
+    {
+      "pair_group": "training_modification",
+      "status": "AVAILABLE_PAIRED_16_EACH",
+      "model_ids": [
+        "P11_s0p5",
+        "P15_s0p5"
+      ],
+      "sample_counts_by_model": {
+        "P11_s0p5": 16,
+        "P15_s0p5": 16
+      },
+      "checked_source_png_count_each": 50000,
+      "common_noise_batches_verified": 3125,
+      "noise_pairing_status": "MATCHED_FOR_ALL_3125_BATCHES"
+    }
+  ],
+  "available_sample_rows": 112,
+  "requested_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ]
+}

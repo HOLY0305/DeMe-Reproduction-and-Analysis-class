@@ -1,0 +1,1 @@
+COMPLETE exit_code=0 finished_utc=2026-10-22T16:26:25Z updates=20000 checkpoint=/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/branch_02/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin

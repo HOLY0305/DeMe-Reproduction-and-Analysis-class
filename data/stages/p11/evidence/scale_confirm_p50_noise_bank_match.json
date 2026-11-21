@@ -1,0 +1,27 @@
+{
+  "protocol": "P50 leading DDIM",
+  "new_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/result.json",
+  "new_fid": 5.408982766483007,
+  "new_seed": 20261024,
+  "new_noise_bank_count": 3125,
+  "p8_ema_raw": {
+    "result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_PROTOCOL_STUDY_20261106/\u9a8c\u6536/sampling_probe/ema50k.json",
+    "fid": 7.092783475037436,
+    "comparison": {
+      "hash_count": 3125,
+      "matching_count": 3125,
+      "exact_match": true
+    }
+  },
+  "p10_ema_equal": {
+    "result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/evaluation/ema_deme_equal_p50/result.json",
+    "fid": 6.673130405677625,
+    "comparison": {
+      "hash_count": 3125,
+      "matching_count": 3125,
+      "exact_match": true
+    }
+  },
+  "fid_reference_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+  "reference_hash_equal": true
+}

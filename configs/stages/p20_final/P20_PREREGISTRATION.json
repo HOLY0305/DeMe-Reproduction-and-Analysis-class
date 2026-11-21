@@ -1,0 +1,172 @@
+{
+  "protocol_id": "P20_EMA_TASK_VECTOR_SCALE_FIVE_POINT_P50_V1",
+  "task_name": "DeMe-P20 VainF EMA Task Vector Scale Sensitivity (fixed four experts)",
+  "status_at_issue": "NOT_RUN",
+  "project_root": "/raid/huanghonglin/workspace/Generative",
+  "output_root_relative": "deliverables/DEME_EMA_MERGE_SCALE_P20_20261119",
+  "authorized_gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+  "base": {
+    "path": "deliverables/DEME_BASE_SENSITIVITY_20261108/assets/ema_converted_base/diffusion_pytorch_model.bin",
+    "sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9"
+  },
+  "experts": {
+    "path_template": "deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_{index:02d}/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+    "count": 4,
+    "optimizer_updates_historical_each": 20000,
+    "sha256_by_bin": [
+      "80a563ec6f3d8cfb7746b87acbe7ddbc2562396af324dd7929d5213c32d4c0b5",
+      "ab8671905adb797d91cae373296444367559a7ba69013fe52907d7e049ad635d",
+      "5490ac591e1cae49cd56cd1675a78e193cb52c58424874521548db2aaca4716e",
+      "2339d4e543470ef71143494ae528e13484cf1576744d9642d268f9aa6305d3b5"
+    ]
+  },
+  "merge_formula": "theta(s)=theta_base+(s/4)*sum_{i=0..3}(theta_expert_i-theta_base)",
+  "scales_frozen": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "new_scale_candidates": [
+    0.25,
+    0.75
+  ],
+  "per_expert_merge_weights": {
+    "0.25": [
+      0.0625,
+      0.0625,
+      0.0625,
+      0.0625
+    ],
+    "0.75": [
+      0.1875,
+      0.1875,
+      0.1875,
+      0.1875
+    ]
+  },
+  "history_reuse_only": {
+    "0.0": {
+      "fid": 7.092783475,
+      "result_path": "deliverables/DEME_EMA_PROTOCOL_STUDY_20261106/验收/sampling_probe/ema50k.json"
+    },
+    "0.5": {
+      "fid": 5.408982766483007,
+      "checkpoint_path": "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/merge_models/ema_scale_0p5/diffusion_pytorch_model.bin",
+      "checkpoint_sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+      "result_path": "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/result.json"
+    },
+    "1.0": {
+      "fid": 6.673130405677625,
+      "result_path": "deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/evaluation/ema_deme_equal_p50/result.json"
+    }
+  },
+  "reference": {
+    "path": "deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+    "sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+    "fid_library": "pytorch-fid==0.3.0",
+    "inception": "pool3/2048D"
+  },
+  "p50": {
+    "sampling": "DDIM",
+    "num_inference_steps": 50,
+    "timestep_spacing": "leading",
+    "timesteps": [
+      980,
+      960,
+      940,
+      920,
+      900,
+      880,
+      860,
+      840,
+      820,
+      800,
+      780,
+      760,
+      740,
+      720,
+      700,
+      680,
+      660,
+      640,
+      620,
+      600,
+      580,
+      560,
+      540,
+      520,
+      500,
+      480,
+      460,
+      440,
+      420,
+      400,
+      380,
+      360,
+      340,
+      320,
+      300,
+      280,
+      260,
+      240,
+      220,
+      200,
+      180,
+      160,
+      140,
+      120,
+      100,
+      80,
+      60,
+      40,
+      20,
+      0
+    ],
+    "eta": 0.0,
+    "prediction_type": "epsilon",
+    "batch_size": 16,
+    "samples_per_cell": 50000,
+    "batches_per_cell": 3125,
+    "noise_seed_rule": "CUDA torch.Generator(device=cuda:0).manual_seed(20261024+batch_index)",
+    "scheduler_config_path": "deliverables/DEME_BASE_SENSITIVITY_20261108/assets/ema_converted_base/scheduler_config.json",
+    "scheduler_config_sha256": "da5d9d26605d2aab854e8f2f2b26d3a407618de17b948bdb7d3846fb0561c7d3",
+    "p11_sampler_path": "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/scripts/run_p11_sampling.py",
+    "p11_sampler_sha256": "a314e540d2e7ebf89092ab1efc191566249039add55c3e4f9469b29e50d8d545",
+    "historical_noise_baseline_path": "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/noise_bank_hashes.json"
+  },
+  "gate": {
+    "mandatory_historical_provenance_pass": true,
+    "mandatory_merge_identity_anchor_s05_pass": true,
+    "mandatory_p50_loader_sampler_smoke_pass": true,
+    "mandatory_existing_result_scan_before_new_fid": true,
+    "merge_formula_max_abs_error": 1e-06,
+    "fixed_forward_abs_tolerance": 1e-06,
+    "if_any_mandatory_check_fails": "STOP_AND_REPORT_WITHOUT_NEW_FID"
+  },
+  "budget": {
+    "optimizer_updates": 0,
+    "new_p50_fid_50k_max": 2,
+    "new_p100_fid_50k": 0,
+    "new_training_seeds": 0,
+    "new_model_training": false,
+    "new_scales_outside_frozen": false
+  },
+  "execution": {
+    "tmux_required": true,
+    "separate_work_dir": true,
+    "non_destructive": true,
+    "resume_only_from_audited_batch_boundary": true,
+    "do_not_restart_completed_cell": true,
+    "allowed_to_be_silent_after_verified_launch": true,
+    "no_automatic_p21": true
+  },
+  "scientific_claims": {
+    "fixed_experts_only": true,
+    "not_claiming_global_optimum": true,
+    "not_claiming_training_seed_stability": true,
+    "historical_s05_was_selected_from_p50": true,
+    "p100_only_existing_s05_vs_s10_as_external_protocol_confirmation": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "protocol_id": "P17_POSTMERGE_FOUR_EXPERT_KD_AB_V1",
+  "fid_base_historical_p11_student": 5.4089827665,
+  "fid_A_standard_continue_training": 8.250585481488883,
+  "fid_B_four_expert_kd": 8.099118476987769,
+  "signed_deltas": {
+    "B_minus_A": -0.1514670045011144,
+    "B_minus_historical_base": 2.690135710487769,
+    "A_minus_historical_base": 2.841602714988883
+  },
+  "simultaneous_superiority_B_over_A_and_historical_base": false,
+  "research_interpretation": "B 优于相同预算的 A，但没有优于历史 P11 s=0.5 基线。",
+  "single_training_seed": 20261118,
+  "evaluation_protocol": "P50 leading 50-step DDIM, eta=0, 50,000 generated images per model"
+}

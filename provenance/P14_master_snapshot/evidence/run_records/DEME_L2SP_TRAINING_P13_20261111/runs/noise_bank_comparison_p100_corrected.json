@@ -1,0 +1,47 @@
+{
+  "protocol": "P100 corrected endpoint DDIM; seed=20261024+batch_index; batch_size=16",
+  "manifests": {
+    "P13_L2SP_equal_P100_corrected": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/runs/evaluations/l2sp_deme_equal_p100_corrected_50000_seed20261024/noise_bank_hashes.json",
+      "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+      "batches": 3125
+    },
+    "P11_EMA_raw_P100_corrected": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/ema_raw_P100_corrected_confirm50000_seed20261024/noise_bank_hashes.json",
+      "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+      "batches": 3125
+    },
+    "P11_EMA_equal_P100_corrected": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s1p0_P100_corrected_confirm50000_seed20261024/noise_bank_hashes.json",
+      "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+      "batches": 3125
+    },
+    "P12_Pooled_P100_corrected": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_POOLED_CONTROL_P12_20261110/runs/evaluations/pooled80k_p100_corrected_50000_seed20261024/noise_bank_hashes.json",
+      "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+      "batches": 3125
+    }
+  },
+  "comparisons_to_P13_equal": {
+    "P13_L2SP_equal_P100_corrected": {
+      "common_batches": 3125,
+      "matching_hashes": 3125,
+      "mismatches": 0
+    },
+    "P11_EMA_raw_P100_corrected": {
+      "common_batches": 3125,
+      "matching_hashes": 3125,
+      "mismatches": 0
+    },
+    "P11_EMA_equal_P100_corrected": {
+      "common_batches": 3125,
+      "matching_hashes": 3125,
+      "mismatches": 0
+    },
+    "P12_Pooled_P100_corrected": {
+      "common_batches": 3125,
+      "matching_hashes": 3125,
+      "mismatches": 0
+    }
+  }
+}

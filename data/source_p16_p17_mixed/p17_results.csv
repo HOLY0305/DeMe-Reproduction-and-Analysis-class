@@ -1,0 +1,7 @@
+model,FID-50K,samples,checkpoint_sha256
+P11 historical DeMe s=0.5,5.408982766500,50000,49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2
+P17 A standard continuation,8.250585481489,50000,cfe4d1ee330fc090bf5f8fc655f0afcbb5b8b556e346443ebada51072b7ad2be
+P17 B four-expert KD,8.099118476988,50000,c6446f6ba2b3e2d53bb3ddaf52cecdd6a8da3a9afc358afd91a5abdf3c9a76da
+B_minus_A,-0.151467004501,signed FID difference,
+B_minus_historical_base,+2.690135710488,signed FID difference,
+A_minus_historical_base,+2.841602714989,signed FID difference,

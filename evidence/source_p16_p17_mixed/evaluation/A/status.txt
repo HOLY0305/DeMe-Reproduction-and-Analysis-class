@@ -1,0 +1,1 @@
+COMPLETE variant=A samples=50000 batches=3125 fid=8.250585481489 noise_match=3125/3125 checkpoint_sha256=cfe4d1ee330fc090bf5f8fc655f0afcbb5b8b556e346443ebada51072b7ad2be

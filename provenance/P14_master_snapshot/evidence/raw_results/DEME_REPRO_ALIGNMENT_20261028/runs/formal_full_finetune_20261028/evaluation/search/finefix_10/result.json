@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "phase": "fine_local_quarter_step",
+  "candidate_id": "finefix_10",
+  "weights": [
+    0.0,
+    0.25,
+    0.25,
+    0.5
+  ],
+  "weights_sum": 1.0,
+  "samples": 5000,
+  "ddim_steps": 50,
+  "seed": 20261023,
+  "fid_5k": 14.663369110824476,
+  "elapsed_seconds": 761.8566930294037,
+  "merged_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_10/merge/diffusion_pytorch_model.bin",
+  "merged_sha256": "c1b2d331ea4ea8d4b21f384f968d49963ff5bf406d1edf9daa4f1a4809268ba5",
+  "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_10/samples_5k"
+}

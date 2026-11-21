@@ -1,0 +1,72 @@
+{
+  "status": "COMPLETE",
+  "task": "P20 s=0.25 FID technical completion",
+  "scale": 0.25,
+  "recovery_call_number_for_cell": 1,
+  "prior_failed_call_preserved": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/evaluations/scale_s0p25_P50_confirm50000_seed20261024/fid_invocation.json",
+  "prior_failed_call_status": "FAILED_NO_SCORE",
+  "model_sha256": "9aa7796b01fc006e510923cb0d47e54a9b545657041c17ff2a0a4e33c975bd8b",
+  "sample_count": 50000,
+  "sample_ledger_rows": 3125,
+  "noise_map_sha256": "256bf89f5d1bbce901adba168af4c0ec5fda112fb116cbb232130df5c30b97a9",
+  "reference_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+  "fid_implementation": "pytorch-fid==0.3.0; InceptionV3 pool3/2048D",
+  "fid_batch_size": 32,
+  "num_workers": 2,
+  "fid_helper_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluate_and_merge.py",
+  "fid_helper_sha256": "1d8b91e84f2b193f956140ce13241f4ef7bbdfb0b92dacb37f8acfaf0fc4eae7",
+  "temporary_directory": "/dev/shm/p20_tmp",
+  "temporary_directory_path_length": 16,
+  "started_utc": "2026-11-21T07:29:32Z",
+  "attempt": 1,
+  "gpu_before_fid": {
+    "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+    "name": "Tesla V100-SXM2-32GB",
+    "memory_total_mib": 32768,
+    "memory_used_mib": 27538,
+    "memory_free_mib": 4955,
+    "utilization_percent": 0,
+    "compute_processes": [
+      {
+        "pid": 501644,
+        "process_name": "/raid/huanghonglin/qwen38/src/llama.cpp/build-v100/bin/llama-server",
+        "used_memory_mib": 11394
+      },
+      {
+        "pid": 362407,
+        "process_name": "/raid/litengjun/local/llama.cpp/build-cuda12/bin/llama-server",
+        "used_memory_mib": 16138
+      }
+    ],
+    "exclusive": false
+  },
+  "fid": 5.775697082257238,
+  "completed_utc": "2026-11-21T07:30:43Z",
+  "elapsed_seconds": 69.93565487861633,
+  "gpu_after_fid": {
+    "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+    "name": "Tesla V100-SXM2-32GB",
+    "memory_total_mib": 32768,
+    "memory_used_mib": 27914,
+    "memory_free_mib": 4579,
+    "utilization_percent": 22,
+    "compute_processes": [
+      {
+        "pid": 501644,
+        "process_name": "/raid/huanghonglin/qwen38/src/llama.cpp/build-v100/bin/llama-server",
+        "used_memory_mib": 11394
+      },
+      {
+        "pid": 362407,
+        "process_name": "/raid/litengjun/local/llama.cpp/build-cuda12/bin/llama-server",
+        "used_memory_mib": 16138
+      },
+      {
+        "pid": 669471,
+        "process_name": "/raid/huanghonglin/workspace/Generative/P06_20261020_01/env/bin/python3.9",
+        "used_memory_mib": 376
+      }
+    ],
+    "exclusive": false
+  }
+}

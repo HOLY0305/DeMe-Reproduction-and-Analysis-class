@@ -1,0 +1,100 @@
+{
+  "status": "completed",
+  "purpose": "Three-arm 10K FID decomposition using matched initial noise; Equal-20.1K sample PNGs are reused, with no new generation or training.",
+  "training_seed": 20261031,
+  "sample_seed": 20261401,
+  "samples_per_arm": 10000,
+  "fid_dims": 2048,
+  "reference_stats": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+  "updates_per_branch": {
+    "equal_20.1k": [
+      20100,
+      20100,
+      20100,
+      20100
+    ],
+    "equal_14k": [
+      14000,
+      14000,
+      14000,
+      14000
+    ],
+    "merge_aware_56k": [
+      14500,
+      17500,
+      12000,
+      12000
+    ]
+  },
+  "total_updates": {
+    "equal_20.1k": 80400,
+    "equal_14k": 56000,
+    "merge_aware_56k": 56000
+  },
+  "fid_10k": {
+    "equal_20.1k": 12.833733134101351,
+    "equal_14k": 13.01533605927284,
+    "merge_aware_56k": 12.953794793392944
+  },
+  "decomposition": {
+    "allocation_at_56k": {
+      "contrast": "merge_aware_56k minus equal_14k; negative favors the first arm",
+      "point_fid_difference": -0.061541265879895946,
+      "bootstrap_mean": -0.0646763591162744,
+      "bootstrap_se": 0.05404111585711986,
+      "percentile_95_ci": [
+        -0.16154953351110207,
+        0.029662713244398738
+      ],
+      "probability_difference_below_zero": 0.88
+    },
+    "update_count_equal_allocation": {
+      "contrast": "equal_14k minus equal_20.1k; negative favors the first arm",
+      "point_fid_difference": 0.18160292517148946,
+      "bootstrap_mean": 0.18634100229628842,
+      "bootstrap_se": 0.07749305148667383,
+      "percentile_95_ci": [
+        0.04747103117064171,
+        0.3346629500121878
+      ],
+      "probability_difference_below_zero": 0.01
+    },
+    "observed_ma_vs_equal_20.1k": {
+      "contrast": "merge_aware_56k minus equal_20.1k; negative favors the first arm",
+      "point_fid_difference": 0.12006165929159351,
+      "bootstrap_mean": 0.12166464318001402,
+      "bootstrap_se": 0.07372680533402938,
+      "percentile_95_ci": [
+        -0.017325201780941765,
+        0.2576440076836179
+      ],
+      "probability_difference_below_zero": 0.055
+    },
+    "point_identity_check": 0.0
+  },
+  "bootstrap": {
+    "method": "paired image-index bootstrap, same resampled indices for the three fixed models",
+    "replicates": 200,
+    "seed": 20261029,
+    "scope": "sampling uncertainty conditional on these checkpoints and reference; not training-seed uncertainty"
+  },
+  "sample_paths": {
+    "equal_20.1k": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/equal/evaluation/samples_50k_seed20261401",
+    "equal_14k": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/evaluation/update_matched_56k_20261028/equal_14k/samples_10k_seed20261401",
+    "merge_aware_56k": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/evaluation/update_matched_56k_20261028/merge_aware_56k/samples_10k_seed20261401"
+  },
+  "equal_20.1k_feature_cache": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/evaluation/update_matched_56k_20261028/features_equal_20.1k.npy",
+    "sha256": "4e2bf78ea0df2346cb80c3dd2fa4c5069175d3b3cdb1a9f1eeaaf3e29e80153b",
+    "shape": [
+      10000,
+      2048
+    ]
+  },
+  "elapsed_wall_seconds": 83.42914843559265,
+  "limitations": [
+    "Exploratory 10K FID; not numerically compared with the pre-existing 50K FID.",
+    "Equal-20.1K images are reused and paired by identical RNG batch markers.",
+    "Equal update count does not equal equal GPU cost because Merge-aware signal cost is excluded from this checkpoint contrast."
+  ]
+}

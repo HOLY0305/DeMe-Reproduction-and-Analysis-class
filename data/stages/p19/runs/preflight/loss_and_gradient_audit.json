@@ -1,0 +1,134 @@
+{
+  "status": "PASS",
+  "input_event_index": 0,
+  "input_event_sha256": "391c9fb212097211046d735fa5456d775fda6a3ad0b1d4ab808e93b1b97ae992",
+  "training_data_identity": {
+    "dataset_manifest_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_train/dataset_manifest.json",
+    "dataset_manifest_sha256": "595712979f9162fda38f9951011e4aa0f2cd868b663686bfbbe1eba9f618684c",
+    "pixel_tensor_shape": [
+      50000,
+      3,
+      32,
+      32
+    ],
+    "pixel_tensor_dtype": "torch.uint8",
+    "ordered_decoded_rgb_pixel_sha256": "28543e0281cbc3c16c0809c2c80100125231fb65d1164b3065bd2dda57476602",
+    "source_image_count": 50000,
+    "source_directory": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_train"
+  },
+  "A_loss": 0.02175224758684635,
+  "B_lambda_zero_loss": 0.02175224758684635,
+  "loss_abs_difference": 0.0,
+  "loss_tolerance": 1e-06,
+  "all_trainable_parameter_gradients_compared": 337,
+  "maximum_absolute_gradient_difference": 1.5570549294352531e-09,
+  "gradient_tolerance": 1e-06,
+  "gradient_difference_rows_over_tolerance": [],
+  "student_state_tensors": 337,
+  "student_state_schema_sha256": "a6fcf842fb5c0ee1b923f192ff786b1ec294d2b01852b4edd784b51774708c5b",
+  "student_initial_state_digest": "e9813c5e8519de754b6a29156f65e4f5442b3afe854974908b425809ef74cca9",
+  "student_initial_forward": {
+    "input_seed_cpu": 2026111903,
+    "timesteps": [
+      0,
+      999
+    ],
+    "output_shape": [
+      2,
+      3,
+      32,
+      32
+    ],
+    "output_finite": true,
+    "output_sha256": "9bbefb389ac187f0cb6184920980e097aa27f6c686f0b90a980c18f9a4ee0775"
+  },
+  "B_lambda_0_25_expert_loss": 0.0002719317562878132,
+  "B_lambda_0_25_route_counts": [
+    4,
+    4,
+    4,
+    4
+  ],
+  "B_lambda_0_25_all_four_teachers_used": true,
+  "isolated_expert_kd_student_gradient_norm": 0.009015814677121287,
+  "isolated_expert_kd_gradient_finite": true,
+  "microbatch_split_fp32_equivalence": {
+    "status": "PASS",
+    "microbatch16_B_loss": 0.12975643575191498,
+    "microbatch8x2_B_loss": 0.12975641712546349,
+    "absolute_loss_difference": 1.862645149230957e-08,
+    "maximum_absolute_parameter_gradient_difference": 5.797483026981354e-08,
+    "gradient_tolerance": 1e-05,
+    "loss_tolerance": 1e-05,
+    "parameters_over_tolerance": []
+  },
+  "teacher_gradients_absent": true,
+  "base_teacher_state_digest_before_after": [
+    "de5e225424abd797b7faf747dd834475b3dba21dddc2a406ee4abd19099469e8",
+    "de5e225424abd797b7faf747dd834475b3dba21dddc2a406ee4abd19099469e8"
+  ],
+  "expert_state_digests_before": [
+    "754627ddfec93271aa4708eaa1516d87ab56d02c0749bb38bd70858624a197b4",
+    "068a1ad2bcfd5294cb15c4cd8e7f5967f38edb5642e9814046f80bd18b97a44a",
+    "f2f687091df53abb7d90053cc33693f5f8f24781614926e6a0e567d55e8cc13a",
+    "9c9552f0596d420be20cffc461c659581453d435ce7b5708ced55f6ba2b2c6f9"
+  ],
+  "expert_state_digests_after": [
+    "754627ddfec93271aa4708eaa1516d87ab56d02c0749bb38bd70858624a197b4",
+    "068a1ad2bcfd5294cb15c4cd8e7f5967f38edb5642e9814046f80bd18b97a44a",
+    "f2f687091df53abb7d90053cc33693f5f8f24781614926e6a0e567d55e8cc13a",
+    "9c9552f0596d420be20cffc461c659581453d435ce7b5708ced55f6ba2b2c6f9"
+  ],
+  "route_boundaries": {
+    "timesteps": [
+      0,
+      249,
+      250,
+      499,
+      500,
+      749,
+      750,
+      999
+    ],
+    "route_indices": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3
+    ],
+    "expected_route_indices": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3
+    ],
+    "ranges": [
+      [
+        0,
+        250
+      ],
+      [
+        250,
+        500
+      ],
+      [
+        500,
+        750
+      ],
+      [
+        750,
+        1000
+      ]
+    ],
+    "passed": true
+  },
+  "loss_formula": "per-sample CHW mean then batch mean; A=noise+base; B=noise+base+0.25*expert"
+}

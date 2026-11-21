@@ -1,0 +1,6 @@
+experiment=L2-SP-DeMe preflight; B0 [0,250)
+anchor_lambda=1e-6; penalty=0.5*lambda*sum((student_parameter-initial_student_parameter)^2)
+preflight_total_optimizer_updates=200; phase_1=100; phase_2=resume+100; no FID
+base=VainF EMA P10; base_sha256=7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9
+seed=20261028; microbatch=16; gradient_accumulation=4; FP32
+scheduler_horizon=200 for both phases; warmup=500

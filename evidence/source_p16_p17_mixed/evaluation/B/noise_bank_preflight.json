@@ -1,0 +1,16 @@
+{
+  "variant": "B",
+  "batches": 3125,
+  "historical_batches": 3125,
+  "exact_matches": 3125,
+  "mismatching_batches": [],
+  "all_expected_initial_noise_hashes_match_historical": true,
+  "gpu_before_probe": {
+    "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+    "name": "Tesla V100-SXM2-32GB",
+    "memory_used_mib": 27538,
+    "memory_free_mib": 4955,
+    "utilization_percent": 0
+  },
+  "noise_seed_rule": "20261024 + batch_index"
+}

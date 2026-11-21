@@ -1,0 +1,77 @@
+{
+  "status": "COMPLETE",
+  "variant": "A",
+  "protocol_id": "P17_POSTMERGE_FOUR_EXPERT_KD_AB_V1",
+  "started_utc": "2026-11-18T12:39:53Z",
+  "completed_utc": "2026-11-18T12:49:20Z",
+  "elapsed_seconds": 566.9620897322893,
+  "optimizer_updates": 2000,
+  "valid_optimizer_update_rows": 2000,
+  "effective_samples": 128000,
+  "input_microbatches": 8000,
+  "input_event_stream_sha256": "423f3cf9df733d0359273937b7ca11c9b78c740b846e23d7491cbed4f580c743",
+  "input_event_hashes_file_sha256": "edcd39f6410f2888d3f3f0a8a7487b89500676aa140afa6bd4c9b55f8c74cb3a",
+  "all_input_events_match_frozen_manifest": true,
+  "input_manifest_sha256": "94a11adc21240c77e5c6b04ea5346b478c7d8b11eb2322e4a5417dfa6a459951",
+  "student_initial_state_digest": "e9813c5e8519de754b6a29156f65e4f5442b3afe854974908b425809ef74cca9",
+  "student_final_state_digest": "359b158f8b679778d387a6ae389bfcf58cd7ef8fbdbba25472e6188e306cae01",
+  "parameter_delta_l2": 3.0948074147447167,
+  "parameter_delta_relative_l2": 0.003270011887260897,
+  "parameter_family_deltas": {
+    "backbone": {
+      "changed_tensor_count": 328,
+      "delta_l2": 3.072725372721401,
+      "relative_l2": 0.00325032633196511
+    },
+    "projection": {
+      "changed_tensor_count": 9,
+      "delta_l2": 0.36904162122043077,
+      "relative_l2": 0.008234117771113521
+    }
+  },
+  "final_checkpoint": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/training/A_control/checkpoint-2000/diffusion_pytorch_model.bin",
+    "sha256": "cfe4d1ee330fc090bf5f8fc655f0afcbb5b8b556e346443ebada51072b7ad2be",
+    "size_bytes": 145130255,
+    "model_state_digest": "359b158f8b679778d387a6ae389bfcf58cd7ef8fbdbba25472e6188e306cae01",
+    "step": 2000,
+    "raw_student_only": true,
+    "forward_sha256": "ad2181b6120464df7e6cab749e5270ad04edb471662a6c9266671e111e352f00",
+    "forward_shape": [
+      2,
+      3,
+      32,
+      32
+    ]
+  },
+  "gpu_peak_allocated_mib": 1494.65283203125,
+  "gpu_peak_reserved_mib": 1662.0,
+  "authorized_gpu_before": {
+    "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+    "name": "Tesla V100-SXM2-32GB",
+    "memory_used_mib": 27538,
+    "memory_free_mib": 4955,
+    "utilization_percent": 0
+  },
+  "authorized_gpu_after": {
+    "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+    "name": "Tesla V100-SXM2-32GB",
+    "memory_used_mib": 29604,
+    "memory_free_mib": 2889,
+    "utilization_percent": 0
+  },
+  "teacher_state_before": [],
+  "teacher_state_after": [],
+  "teacher_state_unchanged": null,
+  "teacher_parameters_frozen": null,
+  "training_log_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/training/A_control/update_log.jsonl",
+  "training_log_sha256": "9b1b301af93ced1245268fa7661cbb725605af26188f32417c6915eb3eb67a25",
+  "input_events_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/training/A_control/input_events.jsonl",
+  "run_config_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/training/A_control/run_config.json",
+  "code_sha256": {
+    "p17_common.py": "22f081814ee08c1d3973be3ba1a8e948afc77b546682f80b606ab5b04624d10b",
+    "prepare_p17_preflight.py": "b64babcd238e861fac31909ea8bc333df87b3b630be5583e2a6114779d8d26a1",
+    "run_p17_fid50k.py": "e25de246fcae40c463d4158497d84a0fb6da6dfd208208bd9a92b8e12b659b4a",
+    "train_p17.py": "d1a6769d9e98139938f1d68028323992a6b40793549767f93c668dda51be2d0e"
+  }
+}

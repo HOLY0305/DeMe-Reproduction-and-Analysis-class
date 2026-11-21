@@ -1,0 +1,59 @@
+{
+  "stage": "P16",
+  "run_root": "/raid/huanghonglin/workspace/Generative",
+  "new_deliverables": "deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118",
+  "authorized_gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+  "student_p11_scale05_sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+  "base_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+  "baseline_p50_fid_50k": 5.4089827665,
+  "gate": {
+    "dataset": "CIFAR10 test",
+    "images": 512,
+    "noise_repeats_per_image": 2,
+    "indices_seed": 20261118,
+    "timestep_seed": 20261119,
+    "noise_seed": 20261120,
+    "active_bin_min_relative_gain": 0.01,
+    "min_active_bins": 2,
+    "min_disagreement_mse": 1e-10
+  },
+  "training": {
+    "A_updates": 2000,
+    "B_updates": 2000,
+    "seed": 20261118,
+    "microbatch": 16,
+    "accumulate": 4,
+    "lr": 2e-05,
+    "warmup_updates": 100,
+    "optimizer": "AdamW",
+    "betas": [
+      0.95,
+      0.999
+    ],
+    "weight_decay": 1e-06,
+    "eps": 1e-08,
+    "precision": "fp32",
+    "ema": false,
+    "KD_lambda": 0.25,
+    "gradient_accumulation_fallback": {
+      "microbatch": 8,
+      "accumulate": 8
+    }
+  },
+  "evaluation": {
+    "method": "P50 leading DDIM",
+    "samples": 50000,
+    "num_batches": 3125,
+    "batch_size": 16,
+    "seed_per_batch": "20261024+batch_index",
+    "fid_ref_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+    "max_new_fid50k": 2
+  },
+  "limits": {
+    "no_hyperparameter_search": true,
+    "no_additional_training_seeds": true,
+    "no_mid_training_fid": true,
+    "no_extra_P100": true,
+    "no_P17": true
+  }
+}

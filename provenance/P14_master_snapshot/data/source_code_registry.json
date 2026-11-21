@@ -1,0 +1,204 @@
+{
+  "local_project_code_copies": [
+    {
+      "archive_path": "code/official_patched_train_adapter_only.py",
+      "role": "official_patched_train_adapter_only.py",
+      "sha256": "aaa91a01940a919906d90eaf39470f191c1816d5cf85598058376c744936cb33",
+      "size_bytes": 42708,
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/train_unconditional_deme.py",
+      "status": "copied"
+    },
+    {
+      "archive_path": "code/official_patched_unet_2d.py",
+      "role": "official_patched_unet_2d.py",
+      "sha256": "64eadf1134428e50e01e92ce8aeeed9e7de10af16b33081b5abdd8bbbfa80659",
+      "size_bytes": 17698,
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/diffusers/models/unet_2d.py",
+      "status": "copied"
+    },
+    {
+      "archive_path": "code/official_patched_task_vectors.py",
+      "role": "official_patched_task_vectors.py",
+      "sha256": "4b3e6bf03ccd5ac7519e488d4586154df3caa0231dd9717cb4010eb1d51c5601",
+      "size_bytes": 7953,
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/task_vectors.py",
+      "status": "copied"
+    },
+    {
+      "archive_path": "code/official_patched_merge.py",
+      "role": "official_patched_merge.py",
+      "sha256": "bd02a47374e41e4782910c12e792e8846bb5c53fd7318f861449abddd86a0daf",
+      "size_bytes": 2505,
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/merge.py",
+      "status": "copied"
+    },
+    {
+      "archive_path": "code/full_finetune_train.py",
+      "role": "full_finetune_train.py",
+      "sha256": "33cb0ae2a5a0279bb2ed215621a3facc9d2b666b4a48fd58dc4aa63ed607faed",
+      "size_bytes": 44755,
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/scripts/train_unconditional_deme_full.py",
+      "status": "copied"
+    },
+    {
+      "archive_path": "code/full_finetune_launch.sh",
+      "role": "full_finetune_launch.sh",
+      "sha256": "ca8d983b86eba04d2f7502d63c94f5fa7b48064fb0ef262f06d832d21cd40014",
+      "size_bytes": 9499,
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/scripts/run_full_finetune_baseline.sh",
+      "status": "copied"
+    },
+    {
+      "archive_path": "code/ema_full_deme_launch.sh",
+      "role": "ema_full_deme_launch.sh",
+      "sha256": "a60c65a7af4bac240b29545811c8dcd09625779af8243968dab342c0f21d23d2",
+      "size_bytes": 7473,
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/scripts/run_ema_full_deme.sh",
+      "status": "copied"
+    },
+    {
+      "archive_path": "code/raw_evaluate.py",
+      "role": "raw_evaluate.py",
+      "sha256": "c982f52df5408ffeac5e0e446486501dd9fd767d8b6585ac15a699377cbbd25d",
+      "size_bytes": 9052,
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/scripts/evaluate_raw_ddpm_control.py",
+      "status": "copied"
+    },
+    {
+      "archive_path": "code/cifar_imagefolder_prepare.py",
+      "role": "cifar_imagefolder_prepare.py",
+      "sha256": "320708fa47c3e1c6b98231b23368b1be93b4c458091255ca6640ed1bcc969b10",
+      "size_bytes": 5266,
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/scripts/prepare_cifar10_imagefolder.py",
+      "status": "copied"
+    },
+    {
+      "archive_path": "code/base_merge_evaluate.py",
+      "role": "base_merge_evaluate.py",
+      "sha256": "1d8b91e84f2b193f956140ce13241f4ef7bbdfb0b92dacb37f8acfaf0fc4eae7",
+      "size_bytes": 19035,
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluate_and_merge.py",
+      "status": "copied"
+    },
+    {
+      "archive_path": "code/ema_base_conversion.py",
+      "role": "ema_base_conversion.py",
+      "sha256": "158731be68fa926599106b2421341269ce3175e0643c1d6943aa60e6a40f1ecc",
+      "size_bytes": 6726,
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/scripts/prepare_ema_base.py",
+      "status": "copied"
+    },
+    {
+      "archive_path": "code/public_ema_ddim100.py",
+      "role": "public_ema_ddim100.py",
+      "sha256": "65dd25b865a0ae339d900e353903afa0c4447eaf8981a04d910136068b2aacc9",
+      "size_bytes": 22014,
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_100STEP_REPRO_20261108/验收/scripts/run_public_ema_ddim100.py",
+      "status": "copied"
+    },
+    {
+      "archive_path": "code/p100_corrected_sampler.py",
+      "role": "p100_corrected_sampler.py",
+      "sha256": "a314e540d2e7ebf89092ab1efc191566249039add55c3e4f9469b29e50d8d545",
+      "size_bytes": 26056,
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/scripts/run_p11_sampling.py",
+      "status": "copied"
+    },
+    {
+      "archive_path": "code/pooled_train.py",
+      "role": "pooled_train.py",
+      "sha256": "f74c72fcc270537d2cd494765bdf29f06f286205582cfafdb7da9f8e12cb1e20",
+      "size_bytes": 47039,
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_POOLED_CONTROL_P12_20261110/scripts/train_pooled_deme.py",
+      "status": "copied"
+    },
+    {
+      "archive_path": "code/pooled_launch.sh",
+      "role": "pooled_launch.sh",
+      "sha256": "b941277f8895ceb00d760a34a5c4952349d5f4742b0a031bed753b5f8ab16c26",
+      "size_bytes": 7241,
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_POOLED_CONTROL_P12_20261110/scripts/run_pooled_80k.sh",
+      "status": "copied"
+    },
+    {
+      "archive_path": "code/pooled_evaluator.py",
+      "role": "pooled_evaluator.py",
+      "sha256": "f9009fed04bf3a5358821015d172e9c713a6fd52630c9e80af82c18c204b3bbf",
+      "size_bytes": 13115,
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_POOLED_CONTROL_P12_20261110/scripts/evaluate_pooled_50k.py",
+      "status": "copied"
+    },
+    {
+      "archive_path": "code/l2sp_train.py",
+      "role": "l2sp_train.py",
+      "sha256": "532b469af876d8650395257c6131d3992306eb56d02791d57a6b7b86d0f0a4f5",
+      "size_bytes": 53032,
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/scripts/train_l2sp_deme.py",
+      "status": "copied"
+    },
+    {
+      "archive_path": "code/l2sp_launch.sh",
+      "role": "l2sp_launch.sh",
+      "sha256": "e9b7111021422d4089826cdc548fb2390e9c686bf6d16baf43b4055f7d3b0af3",
+      "size_bytes": 7676,
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/scripts/run_l2sp_formal.sh",
+      "status": "copied"
+    },
+    {
+      "archive_path": "code/l2sp_merge.py",
+      "role": "l2sp_merge.py",
+      "sha256": "1f29ef42500f0d98bf26d9372ef19f155099ff3e5d83bf9287a30d4479624710",
+      "size_bytes": 7376,
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/scripts/merge_l2sp_experts.py",
+      "status": "copied"
+    },
+    {
+      "archive_path": "code/l2sp_evaluator.py",
+      "role": "l2sp_evaluator.py",
+      "sha256": "5eb042249055d1ec838a6e08987838d6eef0525d8b172218e27a8e84b27068d9",
+      "size_bytes": 14408,
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/scripts/evaluate_l2sp_50k.py",
+      "status": "copied"
+    }
+  ],
+  "upstream": {
+    "fixed_commit": "13d74a81b73706ec1dfea8c0ad08f395acba24f3",
+    "fixed_source_archive_path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/DeMe-13d74a81b73706ec1dfea8c0ad08f395acba24f3.tar.gz",
+    "fixed_source_archive_sha256": "a40e9d5282b45338ad4a471e870624a8a5fe468c2325ee4d610484b5c69f881b",
+    "repository": "https://github.com/MqLeet/DeMe",
+    "upstream_files": [
+      {
+        "commit": "13d74a81b73706ec1dfea8c0ad08f395acba24f3",
+        "repository": "https://github.com/MqLeet/DeMe",
+        "role": "official_source_for_method_comparison",
+        "sha256": "0e70363d468248e1360691d03b774a1478f3e38b45bfecb15cbfe453720dfc74",
+        "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/original/train_unconditional_deme.py",
+        "status": "fixed_upstream_snapshot_not_duplicated"
+      },
+      {
+        "commit": "13d74a81b73706ec1dfea8c0ad08f395acba24f3",
+        "repository": "https://github.com/MqLeet/DeMe",
+        "role": "official_source_for_method_comparison",
+        "sha256": "c54c014b00f1a5a6106acb4f37416a03755af92bba51226dcd923894c8d6f60f",
+        "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/original/diffusers/models/unet_2d.py",
+        "status": "fixed_upstream_snapshot_not_duplicated"
+      },
+      {
+        "commit": "13d74a81b73706ec1dfea8c0ad08f395acba24f3",
+        "repository": "https://github.com/MqLeet/DeMe",
+        "role": "official_source_for_method_comparison",
+        "sha256": "e0b099efb1652905b45af01c255d9d6218c1b2d8fe9459d84ea84aea673ea71c",
+        "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/original/task_vectors.py",
+        "status": "fixed_upstream_snapshot_not_duplicated"
+      },
+      {
+        "commit": "13d74a81b73706ec1dfea8c0ad08f395acba24f3",
+        "repository": "https://github.com/MqLeet/DeMe",
+        "role": "official_source_for_method_comparison",
+        "sha256": "88bafadc9c39578946b8d2f08f7078c3ae4cb3046bb478f9574376d44f768415",
+        "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/original/merge.py",
+        "status": "fixed_upstream_snapshot_not_duplicated"
+      }
+    ]
+  }
+}

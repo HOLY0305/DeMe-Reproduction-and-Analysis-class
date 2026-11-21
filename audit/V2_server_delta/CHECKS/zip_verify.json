@@ -1,0 +1,13 @@
+{
+  "primary_zip": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_WORKSPACE_COMPLETION_V2_20261121_DELTA.zip",
+  "crc_check": "PASS — Python zipfile.testzip checked every member after archive write",
+  "sha256": "See adjacent .sha256 sidecar",
+  "manifest_rows": "See DELTA_FILES.csv (which excludes itself to avoid recursive hashing)",
+  "primary_zip_under_200mb": true,
+  "optional_archive": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_WORKSPACE_COMPLETION_V2_20261121_OPTIONAL_MABA_FEATURES.zip",
+  "optional_sha256": "See adjacent .sha256 sidecar",
+  "training_updates": 0,
+  "fid_calls": 0,
+  "new_images_generated": 0,
+  "p21_started": false
+}

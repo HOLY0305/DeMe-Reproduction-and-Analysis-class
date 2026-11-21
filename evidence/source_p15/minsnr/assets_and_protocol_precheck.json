@@ -1,0 +1,615 @@
+{
+  "status": "prechecked",
+  "authorized_gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+  "base_assets": {
+    "google_nonema": {
+      "dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/model/google-ddpm-cifar10-32-267b167",
+      "unet_config_sha256": "49579448cd5728fb83f14186de12464eee143d2f5dccb11b8e13744d712eae9d",
+      "raw_safetensors_sha256": "1558dbe3fb093b0857d473e376b711eeda1b186c557be5e85b3a56300cd49f0f",
+      "scheduler_config_sha256": "da5d9d26605d2aab854e8f2f2b26d3a407618de17b948bdb7d3846fb0561c7d3"
+    },
+    "vainf_ema": {
+      "dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/assets/ema_converted_base",
+      "translated_unet_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+      "scheduler_config_sha256": "da5d9d26605d2aab854e8f2f2b26d3a407618de17b948bdb7d3846fb0561c7d3"
+    },
+    "nonema_equal_checkpoint": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/final_merge/diffusion_pytorch_model.bin",
+      "sha256": "3dc80ee8d85a2c3ff2ab859ce2695836684794f3a01731e531291c46612b206f"
+    },
+    "ema_scale_0p5_checkpoint": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/merge_models/ema_scale_0p5/diffusion_pytorch_model.bin",
+      "sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2"
+    }
+  },
+  "p100_corrected_protocol": {
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/ema_raw_P100_corrected_confirm50000_seed20261024/result.json",
+    "timestep_count": 100,
+    "timesteps": [
+      999,
+      989,
+      979,
+      969,
+      959,
+      949,
+      938,
+      928,
+      918,
+      908,
+      898,
+      888,
+      878,
+      868,
+      858,
+      848,
+      838,
+      827,
+      817,
+      807,
+      797,
+      787,
+      777,
+      767,
+      757,
+      747,
+      737,
+      727,
+      716,
+      706,
+      696,
+      686,
+      676,
+      666,
+      656,
+      646,
+      636,
+      626,
+      616,
+      605,
+      595,
+      585,
+      575,
+      565,
+      555,
+      545,
+      535,
+      525,
+      515,
+      505,
+      494,
+      484,
+      474,
+      464,
+      454,
+      444,
+      434,
+      424,
+      414,
+      404,
+      394,
+      383,
+      373,
+      363,
+      353,
+      343,
+      333,
+      323,
+      313,
+      303,
+      293,
+      283,
+      272,
+      262,
+      252,
+      242,
+      232,
+      222,
+      212,
+      202,
+      192,
+      182,
+      172,
+      161,
+      151,
+      141,
+      131,
+      121,
+      111,
+      101,
+      91,
+      81,
+      71,
+      61,
+      50,
+      40,
+      30,
+      20,
+      10,
+      0
+    ],
+    "transitions": [
+      {
+        "t": 999,
+        "prev_timestep": 989
+      },
+      {
+        "t": 989,
+        "prev_timestep": 979
+      },
+      {
+        "t": 979,
+        "prev_timestep": 969
+      },
+      {
+        "t": 969,
+        "prev_timestep": 959
+      },
+      {
+        "t": 959,
+        "prev_timestep": 949
+      },
+      {
+        "t": 949,
+        "prev_timestep": 938
+      },
+      {
+        "t": 938,
+        "prev_timestep": 928
+      },
+      {
+        "t": 928,
+        "prev_timestep": 918
+      },
+      {
+        "t": 918,
+        "prev_timestep": 908
+      },
+      {
+        "t": 908,
+        "prev_timestep": 898
+      },
+      {
+        "t": 898,
+        "prev_timestep": 888
+      },
+      {
+        "t": 888,
+        "prev_timestep": 878
+      },
+      {
+        "t": 878,
+        "prev_timestep": 868
+      },
+      {
+        "t": 868,
+        "prev_timestep": 858
+      },
+      {
+        "t": 858,
+        "prev_timestep": 848
+      },
+      {
+        "t": 848,
+        "prev_timestep": 838
+      },
+      {
+        "t": 838,
+        "prev_timestep": 827
+      },
+      {
+        "t": 827,
+        "prev_timestep": 817
+      },
+      {
+        "t": 817,
+        "prev_timestep": 807
+      },
+      {
+        "t": 807,
+        "prev_timestep": 797
+      },
+      {
+        "t": 797,
+        "prev_timestep": 787
+      },
+      {
+        "t": 787,
+        "prev_timestep": 777
+      },
+      {
+        "t": 777,
+        "prev_timestep": 767
+      },
+      {
+        "t": 767,
+        "prev_timestep": 757
+      },
+      {
+        "t": 757,
+        "prev_timestep": 747
+      },
+      {
+        "t": 747,
+        "prev_timestep": 737
+      },
+      {
+        "t": 737,
+        "prev_timestep": 727
+      },
+      {
+        "t": 727,
+        "prev_timestep": 716
+      },
+      {
+        "t": 716,
+        "prev_timestep": 706
+      },
+      {
+        "t": 706,
+        "prev_timestep": 696
+      },
+      {
+        "t": 696,
+        "prev_timestep": 686
+      },
+      {
+        "t": 686,
+        "prev_timestep": 676
+      },
+      {
+        "t": 676,
+        "prev_timestep": 666
+      },
+      {
+        "t": 666,
+        "prev_timestep": 656
+      },
+      {
+        "t": 656,
+        "prev_timestep": 646
+      },
+      {
+        "t": 646,
+        "prev_timestep": 636
+      },
+      {
+        "t": 636,
+        "prev_timestep": 626
+      },
+      {
+        "t": 626,
+        "prev_timestep": 616
+      },
+      {
+        "t": 616,
+        "prev_timestep": 605
+      },
+      {
+        "t": 605,
+        "prev_timestep": 595
+      },
+      {
+        "t": 595,
+        "prev_timestep": 585
+      },
+      {
+        "t": 585,
+        "prev_timestep": 575
+      },
+      {
+        "t": 575,
+        "prev_timestep": 565
+      },
+      {
+        "t": 565,
+        "prev_timestep": 555
+      },
+      {
+        "t": 555,
+        "prev_timestep": 545
+      },
+      {
+        "t": 545,
+        "prev_timestep": 535
+      },
+      {
+        "t": 535,
+        "prev_timestep": 525
+      },
+      {
+        "t": 525,
+        "prev_timestep": 515
+      },
+      {
+        "t": 515,
+        "prev_timestep": 505
+      },
+      {
+        "t": 505,
+        "prev_timestep": 494
+      },
+      {
+        "t": 494,
+        "prev_timestep": 484
+      },
+      {
+        "t": 484,
+        "prev_timestep": 474
+      },
+      {
+        "t": 474,
+        "prev_timestep": 464
+      },
+      {
+        "t": 464,
+        "prev_timestep": 454
+      },
+      {
+        "t": 454,
+        "prev_timestep": 444
+      },
+      {
+        "t": 444,
+        "prev_timestep": 434
+      },
+      {
+        "t": 434,
+        "prev_timestep": 424
+      },
+      {
+        "t": 424,
+        "prev_timestep": 414
+      },
+      {
+        "t": 414,
+        "prev_timestep": 404
+      },
+      {
+        "t": 404,
+        "prev_timestep": 394
+      },
+      {
+        "t": 394,
+        "prev_timestep": 383
+      },
+      {
+        "t": 383,
+        "prev_timestep": 373
+      },
+      {
+        "t": 373,
+        "prev_timestep": 363
+      },
+      {
+        "t": 363,
+        "prev_timestep": 353
+      },
+      {
+        "t": 353,
+        "prev_timestep": 343
+      },
+      {
+        "t": 343,
+        "prev_timestep": 333
+      },
+      {
+        "t": 333,
+        "prev_timestep": 323
+      },
+      {
+        "t": 323,
+        "prev_timestep": 313
+      },
+      {
+        "t": 313,
+        "prev_timestep": 303
+      },
+      {
+        "t": 303,
+        "prev_timestep": 293
+      },
+      {
+        "t": 293,
+        "prev_timestep": 283
+      },
+      {
+        "t": 283,
+        "prev_timestep": 272
+      },
+      {
+        "t": 272,
+        "prev_timestep": 262
+      },
+      {
+        "t": 262,
+        "prev_timestep": 252
+      },
+      {
+        "t": 252,
+        "prev_timestep": 242
+      },
+      {
+        "t": 242,
+        "prev_timestep": 232
+      },
+      {
+        "t": 232,
+        "prev_timestep": 222
+      },
+      {
+        "t": 222,
+        "prev_timestep": 212
+      },
+      {
+        "t": 212,
+        "prev_timestep": 202
+      },
+      {
+        "t": 202,
+        "prev_timestep": 192
+      },
+      {
+        "t": 192,
+        "prev_timestep": 182
+      },
+      {
+        "t": 182,
+        "prev_timestep": 172
+      },
+      {
+        "t": 172,
+        "prev_timestep": 161
+      },
+      {
+        "t": 161,
+        "prev_timestep": 151
+      },
+      {
+        "t": 151,
+        "prev_timestep": 141
+      },
+      {
+        "t": 141,
+        "prev_timestep": 131
+      },
+      {
+        "t": 131,
+        "prev_timestep": 121
+      },
+      {
+        "t": 121,
+        "prev_timestep": 111
+      },
+      {
+        "t": 111,
+        "prev_timestep": 101
+      },
+      {
+        "t": 101,
+        "prev_timestep": 91
+      },
+      {
+        "t": 91,
+        "prev_timestep": 81
+      },
+      {
+        "t": 81,
+        "prev_timestep": 71
+      },
+      {
+        "t": 71,
+        "prev_timestep": 61
+      },
+      {
+        "t": 61,
+        "prev_timestep": 50
+      },
+      {
+        "t": 50,
+        "prev_timestep": 40
+      },
+      {
+        "t": 40,
+        "prev_timestep": 30
+      },
+      {
+        "t": 30,
+        "prev_timestep": 20
+      },
+      {
+        "t": 20,
+        "prev_timestep": 10
+      },
+      {
+        "t": 10,
+        "prev_timestep": 0
+      },
+      {
+        "t": 0,
+        "prev_timestep": -1
+      }
+    ],
+    "transition_mismatch_count": 0,
+    "eta": 0.0,
+    "terminal_alpha": "scheduler.final_alpha_cumprod",
+    "scheduler_fields": {
+      "num_train_timesteps": {
+        "google_raw": 1000,
+        "ema_p100_source": 1000,
+        "effective_p15": 1000
+      },
+      "beta_start": {
+        "google_raw": 0.0001,
+        "ema_p100_source": 0.0001,
+        "effective_p15": 0.0001
+      },
+      "beta_end": {
+        "google_raw": 0.02,
+        "ema_p100_source": 0.02,
+        "effective_p15": 0.02
+      },
+      "beta_schedule": {
+        "google_raw": "linear",
+        "ema_p100_source": "linear",
+        "effective_p15": "linear"
+      },
+      "trained_betas": {
+        "google_raw": null,
+        "ema_p100_source": null,
+        "effective_p15": null
+      },
+      "clip_sample": {
+        "google_raw": true,
+        "ema_p100_source": true,
+        "effective_p15": true
+      },
+      "prediction_type": {
+        "google_raw": "diffusers default",
+        "ema_p100_source": "epsilon",
+        "effective_p15": "epsilon"
+      },
+      "clip_sample_range": {
+        "google_raw": "diffusers default",
+        "ema_p100_source": 1.0,
+        "effective_p15": 1.0
+      },
+      "thresholding": {
+        "google_raw": "diffusers default",
+        "ema_p100_source": false,
+        "effective_p15": false
+      },
+      "steps_offset": {
+        "google_raw": "diffusers default",
+        "ema_p100_source": "diffusers default",
+        "effective_p15": 0
+      },
+      "set_alpha_to_one": {
+        "google_raw": "diffusers default",
+        "ema_p100_source": "diffusers default",
+        "effective_p15": true
+      }
+    },
+    "seed": 20261024,
+    "seed_rule": "CUDA generator seed = seed + batch_index; batch_size=16; 3125 batches",
+    "fid_reference_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+    "fid_implementation": "pytorch-fid==0.3.0; InceptionV3 pool3/2048D",
+    "transition_audit_source": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/ema_raw_P100_corrected_confirm50000_seed20261024/result.json",
+    "legacy_endpoint_mismatch_count": 9,
+    "legacy_mismatch_timesteps": [
+      949,
+      838,
+      727,
+      616,
+      505,
+      394,
+      283,
+      172,
+      61
+    ],
+    "transitions_verified_from_P11_result": true,
+    "terminal_step": {
+      "t": 0,
+      "prev_timestep": -1
+    }
+  }
+}

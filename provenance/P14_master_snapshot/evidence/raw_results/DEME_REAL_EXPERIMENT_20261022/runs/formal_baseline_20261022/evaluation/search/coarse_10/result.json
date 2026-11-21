@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "phase": "coarse",
+  "candidate_id": "coarse_10",
+  "weights": [
+    0.1,
+    0.1,
+    0.2,
+    0.5
+  ],
+  "weights_sum": 0.9,
+  "samples": 5000,
+  "ddim_steps": 50,
+  "seed": 20261023,
+  "fid_5k": 15.220481912707726,
+  "elapsed_seconds": 766.3404595851898,
+  "merged_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/coarse_10/merge/diffusion_pytorch_model.bin",
+  "merged_sha256": "d107a67ccd054a53c65ced05b89b621604d05c2a05ae4bf4991c01f601c42f1f",
+  "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/coarse_10/samples_5k"
+}

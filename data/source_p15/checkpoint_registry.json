@@ -1,0 +1,138 @@
+{
+  "checkpoint_registry": [
+    {
+      "checkpoint_id": "google_nonema_raw",
+      "role": "base",
+      "path": "deliverables/DEME_REAL_EXPERIMENT_20261022/assets/model/google-ddpm-cifar10-32-267b167/diffusion_pytorch_model.safetensors",
+      "sha256": "1558dbe3fb093b0857d473e376b711eeda1b186c557be5e85b3a56300cd49f0f",
+      "status": "verified"
+    },
+    {
+      "checkpoint_id": "vainf_ema_base",
+      "role": "base",
+      "path": "deliverables/DEME_BASE_SENSITIVITY_20261108/assets/ema_converted_base/diffusion_pytorch_model.bin",
+      "sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+      "status": "verified"
+    },
+    {
+      "checkpoint_id": "A1_nonema_raw",
+      "role": "P100 raw",
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/model/google-ddpm-cifar10-32-267b167/diffusion_pytorch_model.safetensors",
+      "sha256": "1558dbe3fb093b0857d473e376b711eeda1b186c557be5e85b3a56300cd49f0f",
+      "base_weight_sha256": "1558dbe3fb093b0857d473e376b711eeda1b186c557be5e85b3a56300cd49f0f",
+      "protocol_evidence_result": "deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/ema_raw_P100_corrected_confirm50000_seed20261024/result.json",
+      "status": "completed"
+    },
+    {
+      "checkpoint_id": "A2_nonema_equal",
+      "role": "P100 DeMe equal",
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/final_merge/diffusion_pytorch_model.bin",
+      "sha256": "3dc80ee8d85a2c3ff2ab859ce2695836684794f3a01731e531291c46612b206f",
+      "base_weight_sha256": "1558dbe3fb093b0857d473e376b711eeda1b186c557be5e85b3a56300cd49f0f",
+      "protocol_evidence_result": "deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s1p0_P100_corrected_confirm50000_seed20261024/result.json",
+      "status": "completed"
+    },
+    {
+      "checkpoint_id": "A3_ema_scale05",
+      "role": "P100 DeMe scale 0.5",
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/merge_models/ema_scale_0p5/diffusion_pytorch_model.bin",
+      "sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+      "base_weight_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+      "protocol_evidence_result": "deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s0p5_P100_corrected_confirm50000_seed20261024/result.json",
+      "status": "completed"
+    },
+    {
+      "checkpoint_id": "minsnr5_branch_0",
+      "role": "trained EMA expert",
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/minsnr5_full_finetune/branch_00/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "253784ef913d177fcd1f17e64ae3d5d3c71d5b8bf29f573a142372c07d4944c1",
+      "status": "completed",
+      "base_weight_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+      "updates": 20000,
+      "seed": 20261028,
+      "source_log_sha256": "760a15ca3a31109e0ff78d99b7e76321531c980389f4dc8948cef9539f345e8a",
+      "checkpoint_status_hash_match": true
+    },
+    {
+      "checkpoint_id": "minsnr5_branch_1",
+      "role": "trained EMA expert",
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/minsnr5_full_finetune/branch_01/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "27d751c2fe552e303b984e8d15288c0d411350fadae2eb246c6ff6f368503162",
+      "status": "completed",
+      "base_weight_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+      "updates": 20000,
+      "seed": 20261028,
+      "source_log_sha256": "14d3226187f4eb20fcdf616202959c3ab84009127be85b16223a000e83e676b8",
+      "checkpoint_status_hash_match": true
+    },
+    {
+      "checkpoint_id": "minsnr5_branch_2",
+      "role": "trained EMA expert",
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/minsnr5_full_finetune/branch_02/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "a230b442650ae6413f9d76974eb7948ca574af99e2dfa00f42e56a891563fd50",
+      "status": "completed",
+      "base_weight_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+      "updates": 20000,
+      "seed": 20261028,
+      "source_log_sha256": "4827307eaad812261c89252d2d41ea6a76e77a6baa6fe39acdc92fe246909c8b",
+      "checkpoint_status_hash_match": true
+    },
+    {
+      "checkpoint_id": "minsnr5_branch_3",
+      "role": "trained EMA expert",
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/minsnr5_full_finetune/branch_03/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "5926576b26e10f2deb6a3c3287bda3f13480e9e3bd0e52c6ba9ffa70b42067c4",
+      "status": "completed",
+      "base_weight_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+      "updates": 20000,
+      "seed": 20261028,
+      "source_log_sha256": "913dde28f01bf7184794f4a53a3ed07c960522e2ceef951d7f000d4b69d98460",
+      "checkpoint_status_hash_match": true
+    },
+    {
+      "checkpoint_id": "minsnr5_merged_scale_1p0",
+      "role": "Task Vector merge",
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/merge_models/minsnr5_scale_1p0/diffusion_pytorch_model.bin",
+      "sha256": "355c257d196d853d50b68ddbdaddbe93dd0c200e8c70313bbd78282563b602b9",
+      "status": "completed",
+      "merged_state_sha256": "59567235f73e1937d2aa21bd7af6bf391d02a0ef85df90ededb66f069e6048ae",
+      "base_weight_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+      "branch_checkpoint_sha256": [
+        "253784ef913d177fcd1f17e64ae3d5d3c71d5b8bf29f573a142372c07d4944c1",
+        "27d751c2fe552e303b984e8d15288c0d411350fadae2eb246c6ff6f368503162",
+        "a230b442650ae6413f9d76974eb7948ca574af99e2dfa00f42e56a891563fd50",
+        "5926576b26e10f2deb6a3c3287bda3f13480e9e3bd0e52c6ba9ffa70b42067c4"
+      ],
+      "merge_weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "formula_max_abs_error": 4.76837158203125e-07
+    },
+    {
+      "checkpoint_id": "minsnr5_merged_scale_0p5",
+      "role": "Task Vector merge",
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/merge_models/minsnr5_scale_0p5/diffusion_pytorch_model.bin",
+      "sha256": "a478281811ed154df3e419f6d5253fbf96a5ce26fdb64d28e66065bc4d6bfd2d",
+      "status": "completed",
+      "merged_state_sha256": "eddecdc6187798b7fd1104fa93fee016b6184df5db1efd374d2ae7bde8cc9331",
+      "base_weight_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+      "branch_checkpoint_sha256": [
+        "253784ef913d177fcd1f17e64ae3d5d3c71d5b8bf29f573a142372c07d4944c1",
+        "27d751c2fe552e303b984e8d15288c0d411350fadae2eb246c6ff6f368503162",
+        "a230b442650ae6413f9d76974eb7948ca574af99e2dfa00f42e56a891563fd50",
+        "5926576b26e10f2deb6a3c3287bda3f13480e9e3bd0e52c6ba9ffa70b42067c4"
+      ],
+      "merge_weights": [
+        0.125,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "formula_max_abs_error": 4.76837158203125e-07
+    }
+  ],
+  "note": "Hashes for trained branch and merge models are populated only after their actual files exist; no estimated values."
+}

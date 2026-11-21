@@ -1,0 +1,175 @@
+{
+  "question": "Do merge-aware finite-difference FID utilities for branch training horizon rank consistently across independent latent banks?",
+  "training_performed": false,
+  "new_samples_generated": true,
+  "method": "preserved DeMe TaskVector.learn_addition",
+  "merge_formula": "theta_0 + sum_i 0.25 * (theta_i - theta_0)",
+  "gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+  "gpu_name": "Tesla V100-SXM2-32GB",
+  "ddim_steps": 50,
+  "samples_per_candidate_per_bank": 4096,
+  "batch_size": 16,
+  "calibration_seed": 20261029,
+  "validation_seed": 20261030,
+  "seed_rule": "seed + batch_index, shared by every candidate within a bank; eta=0",
+  "fid_reference": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+  "fid_implementation": "pytorch-fid==0.3.0 InceptionV3 pool3 2048D",
+  "training_cost_denominator": "wall seconds between logged checkpoint saves for 8K->12K updates; branch 2 sums two uninterrupted intervals across resume; not attributable per-process GPU-active seconds on the shared device",
+  "training_cost_interval_wall_seconds": {
+    "0": 1184,
+    "1": 1168,
+    "2": 1153,
+    "3": 1132
+  },
+  "branch_checkpoints": {
+    "branch_00_8000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/branch_00/output/checkpoint-8000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "c6a9c6b062a0b0f476de80b94464f680e4083943a9769a557e0a1a0c695576e8"
+    },
+    "branch_00_10000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/branch_00/output/checkpoint-10000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "dfc105a379e95c66e0131c17069e0216e8819ee6f71d3a488a2e4d4877bc6f40"
+    },
+    "branch_00_12000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/branch_00/output/checkpoint-12000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "291606e4e1ab518f206a287fda0cea38dd3a8a3aef53c9351761ab51560d09cc"
+    },
+    "branch_01_8000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/branch_01/output/checkpoint-8000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "45f85db3d8158c26b5c733632179be4181c5bc89d888787740f77e91840d1b55"
+    },
+    "branch_01_10000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/branch_01/output/checkpoint-10000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "2269fab4df87006f62001abbf674fc52d9bacbe9db143e43093589d05097fb2a"
+    },
+    "branch_01_12000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/branch_01/output/checkpoint-12000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "b1515d8dadbcdf0aec26b03ad4d07b4afccf503e0b7dda95ca710edba2221ef5"
+    },
+    "branch_02_8000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/branch_02/output/checkpoint-8000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "91d37a7e99e467a957faa81d3f9efd3b8b9d61702e68f88011b26fe09eb39106"
+    },
+    "branch_02_10000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/branch_02/output/checkpoint-10000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "51aea392378b19efc3bda46eb0f818c320745c3f9c46d7c1cf864ef1d5d1fed9"
+    },
+    "branch_02_12000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/branch_02/output/checkpoint-12000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "b6bdb5185269de3f9456f388af93221437cf53373c7096278a9e591e4d7b691c"
+    },
+    "branch_03_8000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/branch_03/output/checkpoint-8000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "99e880f4b4cacc23c335681b456247ff12d4fb212d4b94170aa5ee3a1f6bbbda"
+    },
+    "branch_03_10000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/branch_03/output/checkpoint-10000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "83a1060a73bb4988bdb02dcc8a8ee92e50a1ce07774dc36ea3522aacb39d2e45"
+    },
+    "branch_03_12000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/branch_03/output/checkpoint-12000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "9fd54512e1c28a6d55c03c4330e32956c93748cc75519d0c93b24f02d6233760"
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "equal_10k",
+      "changed_branch": null,
+      "checkpoint_steps": [
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "candidate_id": "branch0_minus2k",
+      "changed_branch": 0,
+      "direction": "minus2k",
+      "checkpoint_steps": [
+        8000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "candidate_id": "branch0_plus2k",
+      "changed_branch": 0,
+      "direction": "plus2k",
+      "checkpoint_steps": [
+        12000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "candidate_id": "branch1_minus2k",
+      "changed_branch": 1,
+      "direction": "minus2k",
+      "checkpoint_steps": [
+        10000,
+        8000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "candidate_id": "branch1_plus2k",
+      "changed_branch": 1,
+      "direction": "plus2k",
+      "checkpoint_steps": [
+        10000,
+        12000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "candidate_id": "branch2_minus2k",
+      "changed_branch": 2,
+      "direction": "minus2k",
+      "checkpoint_steps": [
+        10000,
+        10000,
+        8000,
+        10000
+      ]
+    },
+    {
+      "candidate_id": "branch2_plus2k",
+      "changed_branch": 2,
+      "direction": "plus2k",
+      "checkpoint_steps": [
+        10000,
+        10000,
+        12000,
+        10000
+      ]
+    },
+    {
+      "candidate_id": "branch3_minus2k",
+      "changed_branch": 3,
+      "direction": "minus2k",
+      "checkpoint_steps": [
+        10000,
+        10000,
+        10000,
+        8000
+      ]
+    },
+    {
+      "candidate_id": "branch3_plus2k",
+      "changed_branch": 3,
+      "direction": "plus2k",
+      "checkpoint_steps": [
+        10000,
+        10000,
+        10000,
+        12000
+      ]
+    }
+  ],
+  "interpretation": "Exploratory proxy calibration only; neither bank estimates training-seed uncertainty or establishes online allocator benefit."
+}

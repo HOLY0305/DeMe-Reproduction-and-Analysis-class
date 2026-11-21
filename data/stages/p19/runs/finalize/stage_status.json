@@ -1,0 +1,8 @@
+{
+  "stage": "finalize",
+  "status": "COMPLETE",
+  "updated_utc": "2026-11-19T12:51:40Z",
+  "pid": 247777,
+  "archive_sha256": "23296b1405ad686261aad3e1d23eac0230f5cc26854f994538d084f8d93d0cf8",
+  "acceptance_outcome": "DUAL_IMPROVEMENT_NOT_OBSERVED"
+}

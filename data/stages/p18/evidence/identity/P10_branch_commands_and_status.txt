@@ -1,0 +1,63 @@
+## B0 command.txt
+path=/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_00/command.txt
+sha256=494b011ddab8ce063c54b5b7a619396b0a1ebb84124f53c5c7719e0b362dcaaa
+GPU_UUID=GPU-a413347d-e341-ea31-7b08-2edac0221c5b
+BRANCH=0
+TIMESTEP_RANGE=[0,250)
+SEED=20261028
+EFFECTIVE_BATCH_SIZE=64
+BASE_SHA256=7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9
+/raid/huanghonglin/workspace/Generative/P06_20261020_01/env/bin/python /raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/scripts/train_unconditional_deme_full.py --train_data_dir /raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_train --model_config_name_or_path /raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/assets/ema_converted_base --resolution 32 --num_iters 20000 --train_batch_size 16 --gradient_accumulation_steps 4 --learning_rate 0.0002 --lr_scheduler cosine --lr_warmup_steps 500 --seed 20261028 --ddpm_num_steps 1000 --ddpm_beta_schedule linear --prediction_type epsilon --kd_low 0 --kd_high 250 --kd_global_ratio 0.4 --checkpointing_steps 1000 --checkpoints_total_limit 2 --smoke_test --use_ema --add_lora_layer --full_unet_finetune --logger none --dataloader_num_workers 0 --output_dir /raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_00/output
+
+## B0 status.txt
+path=/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_00/status.txt
+sha256=5d0230cd04794cf17a607f645b7a622cba92bac19c5dd022fd1ab6e07abdb11c
+COMPLETE updates=20000 started_utc=2026-11-08T12:58:57Z finished_utc=2026-11-08T15:07:10Z seed=20261028 checkpoint_sha256=80a563ec6f3d8cfb7746b87acbe7ddbc2562396af324dd7929d5213c32d4c0b5
+
+## B1 command.txt
+path=/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_01/command.txt
+sha256=a6ec5505a8c023b4231da142f4607fa363029ddfc02274459db48cec0052e458
+GPU_UUID=GPU-a413347d-e341-ea31-7b08-2edac0221c5b
+BRANCH=1
+TIMESTEP_RANGE=[250,500)
+SEED=20261028
+EFFECTIVE_BATCH_SIZE=64
+BASE_SHA256=7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9
+/raid/huanghonglin/workspace/Generative/P06_20261020_01/env/bin/python /raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/scripts/train_unconditional_deme_full.py --train_data_dir /raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_train --model_config_name_or_path /raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/assets/ema_converted_base --resolution 32 --num_iters 20000 --train_batch_size 16 --gradient_accumulation_steps 4 --learning_rate 0.0002 --lr_scheduler cosine --lr_warmup_steps 500 --seed 20261028 --ddpm_num_steps 1000 --ddpm_beta_schedule linear --prediction_type epsilon --kd_low 250 --kd_high 500 --kd_global_ratio 0.4 --checkpointing_steps 1000 --checkpoints_total_limit 2 --smoke_test --use_ema --add_lora_layer --full_unet_finetune --logger none --dataloader_num_workers 0 --output_dir /raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_01/output
+
+## B1 status.txt
+path=/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_01/status.txt
+sha256=0dba1d541b1674baf6c9e371a37f5e09d3c83e6917bb44016815048fd2bb21f0
+COMPLETE updates=20000 started_utc=2026-11-08T15:07:10Z finished_utc=2026-11-08T17:15:52Z seed=20261028 checkpoint_sha256=ab8671905adb797d91cae373296444367559a7ba69013fe52907d7e049ad635d
+
+## B2 command.txt
+path=/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_02/command.txt
+sha256=0a350f967177442eb6a852a1aeef8248a9e9183d7304bc014ec18ccc54b7b2b1
+GPU_UUID=GPU-a413347d-e341-ea31-7b08-2edac0221c5b
+BRANCH=2
+TIMESTEP_RANGE=[500,750)
+SEED=20261028
+EFFECTIVE_BATCH_SIZE=64
+BASE_SHA256=7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9
+/raid/huanghonglin/workspace/Generative/P06_20261020_01/env/bin/python /raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/scripts/train_unconditional_deme_full.py --train_data_dir /raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_train --model_config_name_or_path /raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/assets/ema_converted_base --resolution 32 --num_iters 20000 --train_batch_size 16 --gradient_accumulation_steps 4 --learning_rate 0.0002 --lr_scheduler cosine --lr_warmup_steps 500 --seed 20261028 --ddpm_num_steps 1000 --ddpm_beta_schedule linear --prediction_type epsilon --kd_low 500 --kd_high 750 --kd_global_ratio 0.4 --checkpointing_steps 1000 --checkpoints_total_limit 2 --smoke_test --use_ema --add_lora_layer --full_unet_finetune --logger none --dataloader_num_workers 0 --output_dir /raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_02/output
+
+## B2 status.txt
+path=/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_02/status.txt
+sha256=1c2094b4ddcc17343fa85d30f8e6ca782c8dd702cdcab55565b84d5123eca6b1
+COMPLETE updates=20000 started_utc=2026-11-08T17:15:52Z finished_utc=2026-11-08T19:23:56Z seed=20261028 checkpoint_sha256=5490ac591e1cae49cd56cd1675a78e193cb52c58424874521548db2aaca4716e
+
+## B3 command.txt
+path=/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_03/command.txt
+sha256=ec274ca1891b6b13cae24d363ac1b97d6200e8f10584ebccda15b61996a64e3c
+GPU_UUID=GPU-a413347d-e341-ea31-7b08-2edac0221c5b
+BRANCH=3
+TIMESTEP_RANGE=[750,1000)
+SEED=20261028
+EFFECTIVE_BATCH_SIZE=64
+BASE_SHA256=7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9
+/raid/huanghonglin/workspace/Generative/P06_20261020_01/env/bin/python /raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/scripts/train_unconditional_deme_full.py --train_data_dir /raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_train --model_config_name_or_path /raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/assets/ema_converted_base --resolution 32 --num_iters 20000 --train_batch_size 16 --gradient_accumulation_steps 4 --learning_rate 0.0002 --lr_scheduler cosine --lr_warmup_steps 500 --seed 20261028 --ddpm_num_steps 1000 --ddpm_beta_schedule linear --prediction_type epsilon --kd_low 750 --kd_high 1000 --kd_global_ratio 0.4 --checkpointing_steps 1000 --checkpoints_total_limit 2 --smoke_test --use_ema --add_lora_layer --full_unet_finetune --logger none --dataloader_num_workers 0 --output_dir /raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_03/output
+
+## B3 status.txt
+path=/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_03/status.txt
+sha256=ca28c6d49524344d2870d6eda140fdd598a130f3a58a8ef67e6e331d028dcc63
+COMPLETE updates=20000 started_utc=2026-11-08T19:23:56Z finished_utc=2026-11-08T21:35:33Z seed=20261028 checkpoint_sha256=2339d4e543470ef71143494ae528e13484cf1576744d9642d268f9aa6305d3b5

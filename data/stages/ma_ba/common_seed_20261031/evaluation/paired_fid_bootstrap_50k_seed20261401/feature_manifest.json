@@ -1,0 +1,54 @@
+{
+  "sample_seed": 20261401,
+  "sample_count": 50000,
+  "arms": {
+    "equal": {
+      "feature_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/evaluation/paired_fid_bootstrap_50k_seed20261401/features_equal.npy",
+      "feature_sha256": "a5609cbf4f2882bc6618677ca45c20fbd0c0e69aacea7aca1dcdc7f4ee7dc2c8",
+      "shape": [
+        50000,
+        2048
+      ],
+      "dtype": "float32",
+      "recomputed_fid_50k": 10.73121413090621,
+      "saved_fid_50k": 10.73121413090621,
+      "fid_recompute_error": 0.0
+    },
+    "fixed_skew": {
+      "feature_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/evaluation/paired_fid_bootstrap_50k_seed20261401/features_fixed_skew.npy",
+      "feature_sha256": "67d7c5448950d86eb167fe30798f54e40381d58bfe9e42efd8f283d44ee914b2",
+      "shape": [
+        50000,
+        2048
+      ],
+      "dtype": "float32",
+      "recomputed_fid_50k": 10.748534113009327,
+      "saved_fid_50k": 10.748534113009327,
+      "fid_recompute_error": 0.0
+    },
+    "local_loss": {
+      "feature_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/evaluation/paired_fid_bootstrap_50k_seed20261401/features_local_loss.npy",
+      "feature_sha256": "ebf861e5c2016f92f9bd2d992c4ba5803092d72f1f390248df638d4d517b543f",
+      "shape": [
+        50000,
+        2048
+      ],
+      "dtype": "float32",
+      "recomputed_fid_50k": 10.837487877482545,
+      "saved_fid_50k": 10.837487877482545,
+      "fid_recompute_error": 0.0
+    },
+    "merge_aware": {
+      "feature_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/evaluation/paired_fid_bootstrap_50k_seed20261401/features_merge_aware.npy",
+      "feature_sha256": "07a0eaa21c6a18261b2f8bb7fca0500c050806a8a44bee6540f8e6f293542576",
+      "shape": [
+        50000,
+        2048
+      ],
+      "dtype": "float32",
+      "recomputed_fid_50k": 10.79940742027486,
+      "saved_fid_50k": 10.79940742027486,
+      "fid_recompute_error": 0.0
+    }
+  }
+}

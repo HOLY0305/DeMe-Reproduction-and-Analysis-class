@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "candidate_id": "scale_matched",
+  "weights": [
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875
+  ],
+  "weights_sum": 0.75,
+  "samples": 50000,
+  "ddim_steps": 50,
+  "seed": 20261024,
+  "fid_50k": 9.151351012042824,
+  "elapsed_seconds": 7833.954032659531,
+  "reference_stats": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+  "merged_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_CLOSURE_20261104/merge_control_5k/confirmation_50k/scale_matched/merge/diffusion_pytorch_model.bin",
+  "merged_sha256": "b11cb4996833b1ad3990984818e041f36a3cbb41fa136414da57c25d4eedea32",
+  "merge_formula_max_abs_error": 4.76837158203125e-07,
+  "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_CLOSURE_20261104/merge_control_5k/confirmation_50k/scale_matched/samples_50k_seed20261024",
+  "paired_with_existing_equal_selected": true
+}

@@ -1,0 +1,7 @@
+GPU_UUID=GPU-a413347d-e341-ea31-7b08-2edac0221c5b
+BRANCH=2
+TIMESTEP_RANGE=[500,750)
+SEED=20261028
+ANCHOR_LAMBDA=1e-6
+BASE_SHA256=7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9
+/raid/huanghonglin/workspace/Generative/P06_20261020_01/env/bin/python -u /raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/scripts/train_l2sp_deme.py --train_data_dir /raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_train --model_config_name_or_path /raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/assets/ema_converted_base --resolution 32 --num_iters 20000 --train_batch_size 16 --gradient_accumulation_steps 4 --learning_rate 0.0002 --lr_scheduler cosine --lr_warmup_steps 500 --adam_beta1 0.95 --adam_beta2 0.999 --adam_weight_decay 1e-6 --adam_epsilon 1e-8 --seed 20261028 --ddpm_num_steps 1000 --ddpm_beta_schedule linear --prediction_type epsilon --kd_low 500 --kd_high 750 --kd_global_ratio 0.4 --anchor_lambda 1e-6 --checkpointing_steps 1000 --checkpoints_total_limit 2 --smoke_test --use_ema --add_lora_layer --full_unet_finetune --mixed_precision no --logger none --dataloader_num_workers 0 --output_dir /raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/runs/formal_l2sp_baseline/branch_02/output 

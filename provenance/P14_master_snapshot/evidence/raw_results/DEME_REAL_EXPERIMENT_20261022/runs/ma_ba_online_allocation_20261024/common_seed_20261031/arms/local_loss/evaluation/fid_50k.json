@@ -1,0 +1,48 @@
+{
+  "status": "completed",
+  "training_seed": 20261031,
+  "allocation_arm": "local_loss",
+  "updates_per_branch": [
+    19000,
+    18900,
+    18900,
+    18900
+  ],
+  "merge_weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "merge_formula": "theta_0 + sum_i 0.25 * (theta_i - theta_0)",
+  "merge_formula_max_abs_error": 2.384185791015625e-07,
+  "samples": 50000,
+  "ddim_steps": 50,
+  "sample_seed": 20261401,
+  "fid_50k": 10.837487877482545,
+  "reference_stats": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+  "branch_checkpoints": [
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/local_loss/branch_00/output/checkpoint-19000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "ea9de5570ade120f3d7c21ead686e05e123220ae8071e98a952d53ac6fbe0d66"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/local_loss/branch_01/output/checkpoint-18900/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "de3d0728580e30911adbf5766bc2f3a32f29df71dcc5fdb41f008414d98737e2"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/local_loss/branch_02/output/checkpoint-18900/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "ebc505043f7e390c24043f074ec4eb1e9127bd49d069b9202c85ec24b368029e"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/local_loss/branch_03/output/checkpoint-18900/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "f13d94550adc018d30ed4527de5e7c4806ba10377aba385d589337806282395c"
+    }
+  ],
+  "merged_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/local_loss/evaluation/merge/diffusion_pytorch_model.bin",
+  "merged_sha256": "79b345362b6641d2cbb4eb54c658fd44d9d1de13fa2ef9422fecceccc36f4273",
+  "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/local_loss/evaluation/samples_50k_seed20261401",
+  "gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+  "gpu_name": "Tesla V100-SXM2-32GB",
+  "evaluation_elapsed_wall_seconds_including_merge": 7654.373038768768
+}

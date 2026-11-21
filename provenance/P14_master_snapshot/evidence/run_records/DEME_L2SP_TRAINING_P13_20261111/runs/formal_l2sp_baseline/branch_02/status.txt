@@ -1,0 +1,1 @@
+COMPLETE updates=20000 branch=2 range=[500,750) seed=20261028 lambda=1e-6 final_ema_sha256=83305fa92b9a1c5c85689c1c9b1ab432dcc4894a968a0dce233f3aef837f4f03 anchor_sha256=c0899726ad165d2120cf506b81d81b54fdbf8365c92195e540ac64fb24005dbb finished_utc=2026-11-11T15:06:39Z

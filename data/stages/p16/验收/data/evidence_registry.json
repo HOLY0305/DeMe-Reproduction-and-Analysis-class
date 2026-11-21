@@ -1,0 +1,299 @@
+{
+  "task": "P16 evidence registry",
+  "gate_decision": "FAIL",
+  "items_count": 41,
+  "items": [
+    {
+      "archive_path": "00_INDEX_AND_STATUS.md",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/验收/00_INDEX_AND_STATUS.md",
+      "source_kind": "generated_during_P16",
+      "sha256": "a6f09894e45bfd3b8d00545b48005ce79750984d76c8aa64fee826ef4042b3d1",
+      "size_bytes": 2204
+    },
+    {
+      "archive_path": "01_ASSET_IDENTITY_AND_FORWARD_AUDIT.md",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/验收/01_ASSET_IDENTITY_AND_FORWARD_AUDIT.md",
+      "source_kind": "generated_during_P16",
+      "sha256": "54c9ed0ac6901c32dfd1ca178799cec662711e6755c94c7295f9b75318884745",
+      "size_bytes": 3742
+    },
+    {
+      "archive_path": "02_GATE_DIAGNOSTIC.md",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/验收/02_GATE_DIAGNOSTIC.md",
+      "source_kind": "generated_during_P16",
+      "sha256": "a101b7a241925b2186dedd7a12d0d10f52ab1a0342975c8956455def2094945f",
+      "size_bytes": 3046
+    },
+    {
+      "archive_path": "03_METHOD_IMPLEMENTATION.md",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/验收/03_METHOD_IMPLEMENTATION.md",
+      "source_kind": "generated_during_P16",
+      "sha256": "94d9ab9680fdcfedb8411c34ee6fd51c3465c451be986c5f80ead888e295468b",
+      "size_bytes": 1778
+    },
+    {
+      "archive_path": "04_CONTROLLED_TRAINING.md",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/验收/04_CONTROLLED_TRAINING.md",
+      "source_kind": "generated_during_P16",
+      "sha256": "336a931aba5f1b08d74849341cadd43968d1f757df323ad74c5ab2cc1bb3d802",
+      "size_bytes": 1300
+    },
+    {
+      "archive_path": "05_FID50K_RESULT.md",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/验收/05_FID50K_RESULT.md",
+      "source_kind": "generated_during_P16",
+      "sha256": "279655d6793253f8da06ddeea12409487aabcbe29706f6bc3d62365be4c2a599",
+      "size_bytes": 1301
+    },
+    {
+      "archive_path": "06_FINAL_RESEARCH_DECISION_AND_WORK_HANDOFF.md",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/验收/06_FINAL_RESEARCH_DECISION_AND_WORK_HANDOFF.md",
+      "source_kind": "generated_during_P16",
+      "sha256": "05b2ff2bfb3e6fcbfee85eeb64f78c12c651ca9657998cb39e85a51255051b29",
+      "size_bytes": 1582
+    },
+    {
+      "archive_path": "code/run_gate_diagnostic.py",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/code/run_gate_diagnostic.py",
+      "source_kind": "original_source_copy",
+      "sha256": "0abc9e017de5894d64124aecf5222f36248de87f2cb523f3a1a4fd44fe99f2e3",
+      "size_bytes": 35769
+    },
+    {
+      "archive_path": "code/verify_gate_evidence.py",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/验收/code/verify_gate_evidence.py",
+      "source_kind": "generated_during_P16",
+      "sha256": "ea609a35c54d591696c3483649c8683ad126973ba88c9aafec7a09613d834b94",
+      "size_bytes": 8168
+    },
+    {
+      "archive_path": "data/asset_registry.json",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/验收/data/asset_registry.json",
+      "source_kind": "generated_during_P16",
+      "sha256": "38309facc0654ca486a247badf7455389c19585e83f46613862e89d6b42c3934",
+      "size_bytes": 361322
+    },
+    {
+      "archive_path": "data/evidence_integrity_check.json",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/验收/data/evidence_integrity_check.json",
+      "source_kind": "generated_during_P16",
+      "sha256": "bbb9873ac2d9ba0bb6a88944ef7d6ff9da38bfb836521eda76ce901bf59fcf8a",
+      "size_bytes": 1163
+    },
+    {
+      "archive_path": "data/fid_comparison.csv",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/验收/data/fid_comparison.csv",
+      "source_kind": "generated_during_P16",
+      "sha256": "4e368b48ba8e42ea0614ae411b932f059b53223edce281e1f6d05eb1d53ab1e2",
+      "size_bytes": 349
+    },
+    {
+      "archive_path": "data/fid_results.json",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/验收/data/fid_results.json",
+      "source_kind": "generated_during_P16",
+      "sha256": "7b2d2e408c267f3b70bdf1f07a4c6030ab4bbaee0ecadded635da8106272bbc8",
+      "size_bytes": 1638
+    },
+    {
+      "archive_path": "data/gate_decision.json",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/runs/gate/gate_decision.json",
+      "source_kind": "original_source_copy",
+      "sha256": "ec51608f41416a91629b133977f3f7977fdc01651783c4c7ea0730b69b86193c",
+      "size_bytes": 2757
+    },
+    {
+      "archive_path": "data/gate_decision.sha256",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/runs/gate/gate_decision.sha256",
+      "source_kind": "original_source_copy",
+      "sha256": "a83c9508febcd940905e5786ea64f38a037f30c98ef3d142f925763943ffe905",
+      "size_bytes": 85
+    },
+    {
+      "archive_path": "data/gate_diagnostic.json",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/runs/gate/gate_diagnostic.json",
+      "source_kind": "original_source_copy",
+      "sha256": "0e73ca604408ad62ade1207ad67f8455ddba23a2074bdd7f1651958e2505f28d",
+      "size_bytes": 529537
+    },
+    {
+      "archive_path": "data/paired_input_audit.json",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/验收/data/paired_input_audit.json",
+      "source_kind": "generated_during_P16",
+      "sha256": "72b203f982ec7eb5dc41da8e98e28580a8b61a53f35eb3d53c0131af5e53b76c",
+      "size_bytes": 397
+    },
+    {
+      "archive_path": "data/train_summary.json",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/验收/data/train_summary.json",
+      "source_kind": "generated_during_P16",
+      "sha256": "827e9277c2fbc5dfa688b90ff40543a450ab5256d8d940b88678edee9c31c903",
+      "size_bytes": 646
+    },
+    {
+      "archive_path": "data/training_protocol.json",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/验收/data/training_protocol.json",
+      "source_kind": "generated_during_P16",
+      "sha256": "e84b34178082180cdd98c5929f0554b9f3a7f302ce639dc1a6eb4efd0927dc3f",
+      "size_bytes": 1803
+    },
+    {
+      "archive_path": "evidence/assets/P10_B0/command.txt",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_00/command.txt",
+      "source_kind": "original_source_copy",
+      "sha256": "494b011ddab8ce063c54b5b7a619396b0a1ebb84124f53c5c7719e0b362dcaaa",
+      "size_bytes": 1269
+    },
+    {
+      "archive_path": "evidence/assets/P10_B0/status.txt",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_00/status.txt",
+      "source_kind": "original_source_copy",
+      "sha256": "5d0230cd04794cf17a607f645b7a622cba92bac19c5dd022fd1ab6e07abdb11c",
+      "size_bytes": 187
+    },
+    {
+      "archive_path": "evidence/assets/P10_B1/command.txt",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_01/command.txt",
+      "source_kind": "original_source_copy",
+      "sha256": "a6ec5505a8c023b4231da142f4607fa363029ddfc02274459db48cec0052e458",
+      "size_bytes": 1273
+    },
+    {
+      "archive_path": "evidence/assets/P10_B1/status.txt",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_01/status.txt",
+      "source_kind": "original_source_copy",
+      "sha256": "0dba1d541b1674baf6c9e371a37f5e09d3c83e6917bb44016815048fd2bb21f0",
+      "size_bytes": 187
+    },
+    {
+      "archive_path": "evidence/assets/P10_B2/command.txt",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_02/command.txt",
+      "source_kind": "original_source_copy",
+      "sha256": "0a350f967177442eb6a852a1aeef8248a9e9183d7304bc014ec18ccc54b7b2b1",
+      "size_bytes": 1273
+    },
+    {
+      "archive_path": "evidence/assets/P10_B2/status.txt",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_02/status.txt",
+      "source_kind": "original_source_copy",
+      "sha256": "1c2094b4ddcc17343fa85d30f8e6ca782c8dd702cdcab55565b84d5123eca6b1",
+      "size_bytes": 187
+    },
+    {
+      "archive_path": "evidence/assets/P10_B3/command.txt",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_03/command.txt",
+      "source_kind": "original_source_copy",
+      "sha256": "ec274ca1891b6b13cae24d363ac1b97d6200e8f10584ebccda15b61996a64e3c",
+      "size_bytes": 1275
+    },
+    {
+      "archive_path": "evidence/assets/P10_B3/status.txt",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_03/status.txt",
+      "source_kind": "original_source_copy",
+      "sha256": "ca28c6d49524344d2870d6eda140fdd598a130f3a58a8ef67e6e331d028dcc63",
+      "size_bytes": 187
+    },
+    {
+      "archive_path": "evidence/assets/dataset_manifest.json",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/dataset_manifest.json",
+      "source_kind": "original_source_copy",
+      "sha256": "36cfb59c4edb1ff7642fa47914354ec4f31c8144742c34dbbea7079a5fd9762a",
+      "size_bytes": 651
+    },
+    {
+      "archive_path": "evidence/assets/merge_registry.json",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/merge_models/merge_registry.json",
+      "source_kind": "original_source_copy",
+      "sha256": "bcbc0d88cf8486c84d2c001a622c9acc2e66cebe91ddc6723cd92831578c2cce",
+      "size_bytes": 6331
+    },
+    {
+      "archive_path": "evidence/assets/p10_base_manifest.json",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/assets/ema_converted_base/p10_base_manifest.json",
+      "source_kind": "original_source_copy",
+      "sha256": "fea499c059f2ade7dc2682362cdcf5c04afbc9c5cec833c2373173f448606a5c",
+      "size_bytes": 1374
+    },
+    {
+      "archive_path": "evidence/assets/p11_historical_s05_P50_result.json",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/result.json",
+      "source_kind": "original_source_copy",
+      "sha256": "9f2bbee478380fbeee3ef4b8ebe38bba1767f3d18c40ba742ce337c97ff2af16",
+      "size_bytes": 3733
+    },
+    {
+      "archive_path": "evidence/assets/run_config.txt",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/run_config.txt",
+      "source_kind": "original_source_copy",
+      "sha256": "8bfb5f9291efe004cf7abab9bd6fd4f1faeae5ea53f98dc04525daa3e07f6d2c",
+      "size_bytes": 930
+    },
+    {
+      "archive_path": "evidence/gate_attempt_001_diagnostic_failure.json",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/验收/evidence/gate_attempt_001_diagnostic_failure.json",
+      "source_kind": "generated_during_P16",
+      "sha256": "390eb68a9b0d73db28e3f9f661fcbaeae0019c6285f8a5ddd56f56834d0871f2",
+      "size_bytes": 464
+    },
+    {
+      "archive_path": "evidence/gate_attempt_001_technical_failure.json",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/验收/evidence/gate_attempt_001_technical_failure.json",
+      "source_kind": "generated_during_P16",
+      "sha256": "790677ca3e8a1c03283cbded0769b5745012203502352bd74fca67efff9db088",
+      "size_bytes": 353
+    },
+    {
+      "archive_path": "evidence/gate_command.txt",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/验收/evidence/gate_command.txt",
+      "source_kind": "generated_during_P16",
+      "sha256": "fecfe83aab454769077b04f5cd0d73b2c414c1116ea85efd2d30e5058d3963b6",
+      "size_bytes": 330
+    },
+    {
+      "archive_path": "evidence/gate_decision.json",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/runs/gate/gate_decision.json",
+      "source_kind": "original_source_copy",
+      "sha256": "ec51608f41416a91629b133977f3f7977fdc01651783c4c7ea0730b69b86193c",
+      "size_bytes": 2757
+    },
+    {
+      "archive_path": "evidence/gate_decision.sha256",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/runs/gate/gate_decision.sha256",
+      "source_kind": "original_source_copy",
+      "sha256": "a83c9508febcd940905e5786ea64f38a037f30c98ef3d142f925763943ffe905",
+      "size_bytes": 85
+    },
+    {
+      "archive_path": "evidence/gate_diagnostic.json",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/runs/gate/gate_diagnostic.json",
+      "source_kind": "original_source_copy",
+      "sha256": "0e73ca604408ad62ade1207ad67f8455ddba23a2074bdd7f1651958e2505f28d",
+      "size_bytes": 529537
+    },
+    {
+      "archive_path": "evidence/preregistration/P16_服务器端Luna完整执行任务书.md",
+      "source_path": "/raid/huanghonglin/workspace/Generative/DEME_P16_TASK_PACKAGE/DEME_P16_TASK_PACKAGE/P16_服务器端Luna完整执行任务书.md",
+      "source_kind": "original_source_copy",
+      "sha256": "13f157ef6a63c4b6982a4149d9b57ac06ba4def92c396644c39ac23a2921eb12",
+      "size_bytes": 25868
+    },
+    {
+      "archive_path": "evidence/preregistration/P16_预注册参数摘要.json",
+      "source_path": "/raid/huanghonglin/workspace/Generative/DEME_P16_TASK_PACKAGE/DEME_P16_TASK_PACKAGE/P16_预注册参数摘要.json",
+      "source_kind": "original_source_copy",
+      "sha256": "b0279907bde8441c7c26173016c18be964e0a72abb0087d85fd283b5b46661d1",
+      "size_bytes": 1653
+    },
+    {
+      "archive_path": "evidence/source_hashes.json",
+      "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/验收/evidence/source_hashes.json",
+      "source_kind": "generated_during_P16",
+      "sha256": "3142fa2512c480062c6f289b9ca954b4d66e410bc9db8580c8d8fc3e115e8e36",
+      "size_bytes": 1676
+    }
+  ],
+  "notes": [
+    "Model weights and 50K PNG outputs are excluded.",
+    "The P16 gate diagnostic is included as JSON; no P16 training or FID output exists because the gate failed.",
+    "The gate attempt 001 technical failure is preserved as a pre-forward script incident record."
+  ]
+}

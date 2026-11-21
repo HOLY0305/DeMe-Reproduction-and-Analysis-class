@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "comparison": "A1 vs A2 Google non-EMA corrected P100",
+      "left": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/ema_raw_P100_corrected_confirm50000_seed20261024/noise_bank_hashes.json",
+      "right": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s1p0_P100_corrected_confirm50000_seed20261024/noise_bank_hashes.json",
+      "left_batches": 3125,
+      "right_batches": 3125,
+      "missing_batch_keys": [],
+      "mismatch_count": 0,
+      "exact_match": true
+    },
+    {
+      "comparison": "A3 vs P11 ema_raw_P100_corrected_confirm50000_seed20261024",
+      "left": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s0p5_P100_corrected_confirm50000_seed20261024/noise_bank_hashes.json",
+      "right": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/ema_raw_P100_corrected_confirm50000_seed20261024/noise_bank_hashes.json",
+      "left_batches": 3125,
+      "right_batches": 3125,
+      "missing_batch_keys": [],
+      "mismatch_count": 0,
+      "exact_match": true
+    },
+    {
+      "comparison": "A3 vs P11 scale_s1p0_P100_corrected_confirm50000_seed20261024",
+      "left": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s0p5_P100_corrected_confirm50000_seed20261024/noise_bank_hashes.json",
+      "right": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s1p0_P100_corrected_confirm50000_seed20261024/noise_bank_hashes.json",
+      "left_batches": 3125,
+      "right_batches": 3125,
+      "missing_batch_keys": [],
+      "mismatch_count": 0,
+      "exact_match": true
+    }
+  ]
+}

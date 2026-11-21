@@ -1,0 +1,141 @@
+{
+  "status": "completed",
+  "question": "Does a reciprocal 2K horizon transfer between the probe-extreme branches change merged quality?",
+  "branch_schedules_updates": {
+    "equal_10k": [
+      10000,
+      10000,
+      10000,
+      10000
+    ],
+    "branch0_plus2k_branch2_minus2k": [
+      12000,
+      10000,
+      8000,
+      10000
+    ],
+    "branch2_plus2k_branch0_minus2k": [
+      8000,
+      10000,
+      12000,
+      10000
+    ]
+  },
+  "merge_weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "screen_samples": 5000,
+  "screen_seed": 20261025,
+  "confirm_samples": 50000,
+  "confirm_seed": 20261026,
+  "active_training_time_delta_seconds_vs_equal": {
+    "equal_10k": 0.0,
+    "branch0_plus2k_branch2_minus2k": 13.0,
+    "branch2_plus2k_branch0_minus2k": -103.0
+  },
+  "reference_stats": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+  "screen_results": {
+    "equal_10k": {
+      "status": "completed",
+      "phase": "posthoc_horizon_sensitivity_5k",
+      "candidate_id": "horizon_equal_10k",
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "weights_sum": 1.0,
+      "samples": 5000,
+      "ddim_steps": 50,
+      "seed": 20261025,
+      "fid_5k": 15.163545312603674,
+      "elapsed_seconds": 758.27334856987,
+      "merged_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/horizon_equal_10k/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "cba801a5e9ec3cd6dae4c7a695606078516a90b561d5af1ab0dde1527968d689",
+      "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/horizon_equal_10k/samples_5k"
+    },
+    "branch0_plus2k_branch2_minus2k": {
+      "status": "completed",
+      "phase": "posthoc_horizon_sensitivity_5k",
+      "candidate_id": "horizon_branch0_plus2k_branch2_minus2k",
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "weights_sum": 1.0,
+      "samples": 5000,
+      "ddim_steps": 50,
+      "seed": 20261025,
+      "fid_5k": 15.246626799245746,
+      "elapsed_seconds": 754.4606099128723,
+      "merged_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/horizon_branch0_plus2k_branch2_minus2k/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "033f88316096c54647ad769d3e0ba78729ee001caa333efeefc24dd37165773a",
+      "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/horizon_branch0_plus2k_branch2_minus2k/samples_5k"
+    },
+    "branch2_plus2k_branch0_minus2k": {
+      "status": "completed",
+      "phase": "posthoc_horizon_sensitivity_5k",
+      "candidate_id": "horizon_branch2_plus2k_branch0_minus2k",
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "weights_sum": 1.0,
+      "samples": 5000,
+      "ddim_steps": 50,
+      "seed": 20261025,
+      "fid_5k": 15.08221655527177,
+      "elapsed_seconds": 770.5157859325409,
+      "merged_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/horizon_branch2_plus2k_branch0_minus2k/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "ec7cd22b941019c2d34b1dca60c58e515960e8f7f862560dee856705a2e59206",
+      "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/horizon_branch2_plus2k_branch0_minus2k/samples_5k"
+    }
+  },
+  "best_skew_name": "branch2_plus2k_branch0_minus2k",
+  "best_skew_fid_5k": 15.08221655527177,
+  "equal_fid_5k": 15.163545312603674,
+  "best_skew_delta_fid_5k_vs_equal": -0.08132875733190303,
+  "confirmations": {
+    "equal_10k": {
+      "fid_50k": 10.521879858449893,
+      "samples": 50000,
+      "ddim_steps": 50,
+      "seed": 20261026,
+      "merge_weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "merged_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/horizon_sensitivity_20261023/equal_10k/merge_50k/diffusion_pytorch_model.bin",
+      "merged_sha256": "cba801a5e9ec3cd6dae4c7a695606078516a90b561d5af1ab0dde1527968d689",
+      "merge_formula_max_abs_error": 2.384185791015625e-07,
+      "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/horizon_sensitivity_20261023/equal_10k/samples_50k_seed20261026"
+    },
+    "branch2_plus2k_branch0_minus2k": {
+      "fid_50k": 10.470780780702398,
+      "samples": 50000,
+      "ddim_steps": 50,
+      "seed": 20261026,
+      "merge_weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "merged_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/horizon_sensitivity_20261023/branch2_plus2k_branch0_minus2k/merge_50k/diffusion_pytorch_model.bin",
+      "merged_sha256": "ec7cd22b941019c2d34b1dca60c58e515960e8f7f862560dee856705a2e59206",
+      "merge_formula_max_abs_error": 2.384185791015625e-07,
+      "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/horizon_sensitivity_20261023/branch2_plus2k_branch0_minus2k/samples_50k_seed20261026"
+    }
+  },
+  "confirm_fid_50k_delta_skew_vs_equal": -0.05109907774749445
+}

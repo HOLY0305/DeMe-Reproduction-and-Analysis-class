@@ -1,0 +1,3033 @@
+{
+  "task": "P11 held-out CIFAR-10 timestep noise-prediction MSE",
+  "test_split": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test",
+  "unique_test_images": 512,
+  "test_image_manifest": [
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06366.png",
+      "sha256": "97d3e8e12f2ef2b278e7620a7606886d7ce96919125b2715d42e0f7094bee72c"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01703.png",
+      "sha256": "2ebf96a05fbc9092be7c921e2305ec6a3d2a31b8d6add5943045922046035e0f"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09756.png",
+      "sha256": "0db69f6ae462b0975abebcb3465f0434130c08a710418b7f3de3e9a6b3a20d72"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07184.png",
+      "sha256": "37a929f12c8616cf9e8e1e78438c4353b20846c1295f8836fb85e32e962863a5"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08258.png",
+      "sha256": "4f55bc0597b229386760262fddfd6e23cbca20f8e3142b146be606c2f2b990ac"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01674.png",
+      "sha256": "1ef0792822fc2518d585923932f5ee9de673809fe428b983b892dad56e926a7a"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09775.png",
+      "sha256": "e3f17dc3470d21bcc463270f1be159159b2eed1c72c6e10c2fbae952d923b76a"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01024.png",
+      "sha256": "a67cba61621a888a06438f415e357493ed1bc7fe6e9a2afe8bec37ca9bb85af1"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00456.png",
+      "sha256": "a14d34e5da3ac0c98eaf7aeab2a495e8dd5dc154d69ffe9fb00f286275d11e3b"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01340.png",
+      "sha256": "f65fdafb84da6aa4cd0d06fb47e23a52c35ae9190c0b798e16bf132c24161101"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08911.png",
+      "sha256": "7d8efe3f6260e924d5f9ed6330723b27ec5c68477bb7a8021480fcf294eca7bd"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00619.png",
+      "sha256": "9939d7571a3d7ff125df6b8208448cb7073501d9c0cb7c713881ec97c0eabef5"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02206.png",
+      "sha256": "ef506eeafbc8403395e596be904b321f3dbd6a74c0e2dd8f05875144983650f3"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09669.png",
+      "sha256": "01b0049e1266aae9f5a5b48a47bef0b724d797e5513df7ef3626effcf3544bfa"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00786.png",
+      "sha256": "93c02fe05bf76347aa20cc28f3746f94b7f15fc33afe0a860dcba35dcdc50a2a"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00047.png",
+      "sha256": "8fb13c3342576f459486fb1280970955cd8d6657f401ad18a93457010612a8ee"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03531.png",
+      "sha256": "9a790c280881da516361f78058c36de5cdfb262aab60a3b227a62985d5878f9f"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08093.png",
+      "sha256": "50e2d2c9e12ddf042e5ae4043d283477402d12d5842220b36d1043c29d0d48e5"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00708.png",
+      "sha256": "6e537c6905e3c573c898fc6ac145d25791edd7bb0ef5d5a9c9d6317e7844f304"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02397.png",
+      "sha256": "f88d23270fe478d757482536ec1a26ed8d7305721a0af229f903144fffec2520"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07999.png",
+      "sha256": "0ef18f6a5b4ead34c32fab0c638a10765e4aa41eddefd82a0d56ba46216bb711"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02889.png",
+      "sha256": "dc8056c4899ae299fe92f38c611327d22c81b8737e9ca8bfa90f3f2734020588"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01883.png",
+      "sha256": "0c70d4573019e06f19e523febd68a14623facb55e452c75c57bd44372e9bba0b"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08158.png",
+      "sha256": "eeeb53b10430243c713e7b901c5b41783cdae1b5ece35bb5a48f1120b55d5ab4"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06708.png",
+      "sha256": "c9539271e6ef82272b637ee9a85277bc205958009248a4e0c83b47bceeec2554"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06864.png",
+      "sha256": "358ef2d9fd9f19ef53e15f7276a8fc0e78152b43e472f83e79c72cde39d97b39"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02145.png",
+      "sha256": "6a37c1f523473afb08cfbe64da18e9217537de7809ebb777cc86b7f064c83af1"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03388.png",
+      "sha256": "e8db376d86e171c4796c3a1c409462edba45c185fa553121d72a7041a3a5405a"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00789.png",
+      "sha256": "41552d7e78e23d269bd4b6cbab9af57f89bb6a918075d0aadad6e78275d8fa9c"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01501.png",
+      "sha256": "d97e355b2834e148f5253f96c2f0d86c77fea9396f177a68bf9052e555accd38"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05210.png",
+      "sha256": "a6677ec5df6d2589d9171ac32c8c5e154943c7e144624f651c3a168e439d2447"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02804.png",
+      "sha256": "4a73578e1d1ca8bbb4baf70b0468d127eb5bd179934c13e388b16a5adc93a2b3"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05131.png",
+      "sha256": "39649119a4c704974771dadab7164d039b1a30dfcef2b486df1caf05814ecfff"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06845.png",
+      "sha256": "fa78d80ba7a3d0da5ea7a5c336d6907d3885f7b4b2e77d7be148173a9a7cc5fb"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00316.png",
+      "sha256": "03e2995b9d948c85e4330b5d0c8952fdc866667cb08ee2993ca7c3b0ec9e2986"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02887.png",
+      "sha256": "eb1a1ab5e1f7d046f351b7c406b3abc2d9a9dd97e461ed0c54f059052d94fd97"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03020.png",
+      "sha256": "82fee512582205bf4fa0d68710f4f09763d18d38d8018c64f57a12ba1049561a"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02087.png",
+      "sha256": "658b6ebb5b4659cfdc6adae63d17e5431e87ec2a31d4bd43f32e1a2fda34f589"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06697.png",
+      "sha256": "834b567247ad9a5101cde424b5a42c4ce5b7e1c5a9fbd98bf0943fb6457909b4"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05583.png",
+      "sha256": "eda1fc55003f7742791db425b8ac37edd8786309304a3f47771d221c1de259c1"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07219.png",
+      "sha256": "34947956af0eaa3861ccf12b7d635165824079579493be642994bec1c6a48c59"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08298.png",
+      "sha256": "af1e3af620be0061de0ddb47948a047ef16371fbb24a7055fc0b56dcb1974161"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09218.png",
+      "sha256": "06d1b23f6df4a4021a20c818a655aed06bd66979c99b15d7faa9e3840a2ea38a"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06348.png",
+      "sha256": "7878192ba98a311fce60de5793e4c885a11d501aa81f3966b7857337142d62e4"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01395.png",
+      "sha256": "9957e3c47d69219870b30db3d1242ff05b716f3304b50127c1cce4a1ddd86af4"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00266.png",
+      "sha256": "2ea616ecdc0466ac09956f37060b8c2d155c2dd9499268a1401f6dad9c85d20f"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00106.png",
+      "sha256": "48a295e6136756c052072e6e445c586bfd1f9f0434ab08f2ef0e58a09922208b"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05152.png",
+      "sha256": "20dd67af16b3d9270fbef118f93161235a158a4bfbf11069f90277545fe6c198"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02093.png",
+      "sha256": "7107a17a6be1cf9df550ad084fd53f411035c0a98593e058da2bd6e78d41efc8"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09968.png",
+      "sha256": "a22fec910730fe80a1dcc4ee4663acff28af530926b694e4730307adaa3120c3"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03609.png",
+      "sha256": "c33c64f54a88f1189f22a5c2bd9d23f7e9b4c4e8993435019b6733b88720bf70"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01507.png",
+      "sha256": "cfc90f48dd148573a9e08ca760e4106d1966953ed7ab32c293be6682ad8d17c7"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04188.png",
+      "sha256": "614b2d707a617457265cfada25eefb11b660a15d7c8e1a38fa39cf59528d8209"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07052.png",
+      "sha256": "f4505698455eeb4b49c3d94f16e9ee26e6902f666141b093dd750b8e4ded47d0"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04052.png",
+      "sha256": "de1d0006f9e857878e2dcab938b073a49ca2113048af6939138d79130127d458"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01462.png",
+      "sha256": "5c355e22f61c678dab8a573de63eee70ed1ecde119333f4dc9245a403dc699b4"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01879.png",
+      "sha256": "f7230f3e8470a4cc81364e38f57cf489884ed57dec507d79db224b6d16328498"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09901.png",
+      "sha256": "9aa8bd522967a48e4411bda87bf0fc44ccdb891ed2cb06ac9e6924466233be98"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05602.png",
+      "sha256": "2a6c723bbe7cf75f04d0eed6324cba48a2dbd775949ae0a3263fb794ddde0188"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03150.png",
+      "sha256": "36b0fbdb183b45cf7c8bdaa9f7608042947004e243d19096f15cf1a15ca51a4d"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03827.png",
+      "sha256": "a611b98a5f5bb6720e226378ab27a2cb614b0f5974036bbb4420308b0f341bc6"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05345.png",
+      "sha256": "141cfd9b4c50d45d311da6524c439857eaa68bdfb102632d4f5af12c0394c278"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06919.png",
+      "sha256": "ea019fc7461cce5b9b01b8b2b3f57ac9afdbbd1996be61d92731d842e653106b"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07056.png",
+      "sha256": "a179df2edc246906d6f01a8fce97b1666eb3d7a612f6ab50e12b08e0f96dc143"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08815.png",
+      "sha256": "143e279440154bc9ab05388b324fc520adee169d8527a25bb89f2bb79271e577"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06601.png",
+      "sha256": "123eeff24fa45325f35229ccf43096d5bd8364f2f6c3b89566591266aafd7639"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00492.png",
+      "sha256": "bd35fb8d8b0903689f2bf5ecfd60bb485a7dc11330d2648f160a2bb6ff650870"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02182.png",
+      "sha256": "4e14acdd0b6ebf627d2a6ffb34b9de63872ab412cfe26b10bf7209cd6b11ebab"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07072.png",
+      "sha256": "23825eb2b7a22d7e905e2847f32158b01d14895c42cf3de20733b46a7e4980fc"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03116.png",
+      "sha256": "73a9c24e55e2da3bf5913bdbf2e7d2f5e3c82ee530a6b34cd1f81323e952ca98"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07226.png",
+      "sha256": "945eafe635be26056144d645e1c5b76b44d0bc8c6e40290fd5ba0489d416a555"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04750.png",
+      "sha256": "5c021cb40c62f4771560cf929266b78c2a5c86f1a54a990842d57eade7f33e5d"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08803.png",
+      "sha256": "f15e080703a5d70f599d64a4dd06767b86fc4c00a414cf60b02707ef61f226c8"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00250.png",
+      "sha256": "e82c2c9d54585d10544d17de39ed3c86b3098c7123c227c46bc804263f173ca1"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05974.png",
+      "sha256": "319ec4b69a817294f87f5abe89dcb3dd6bec6b5469e3455bbc001e898df8e3db"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06731.png",
+      "sha256": "cad0a58fdec4ddf00f7c2ba899d02ffd4aac5f018d70b22e22e33d110a376c58"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07566.png",
+      "sha256": "ca7c2404a472f391529315903dc66c73383634ac04b290ea8dc1d34c42c62cf2"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05616.png",
+      "sha256": "9d60e5535b8ac5bdaa81aa46c779ae72f96f1710a4643b7a2053f2ebe624e4cb"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02667.png",
+      "sha256": "e9983ea47b80bd58fccf18d0ce20512d2803f9c2b0d27df7e748f7efb91c541b"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04732.png",
+      "sha256": "e56373d74ae2ff198e2428e521f4d25724443b02ad3d30b199038f167e585f2d"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07972.png",
+      "sha256": "fe5b9ac41ef74d2a5c117eda317b9dd0c9ea8197638f8606f2ce461b7887836c"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09602.png",
+      "sha256": "9ac5ff1ce449d76f5b2201303b97059e21121344c2860f29b1fe75b964550bcd"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00180.png",
+      "sha256": "ad8a3415c1b8c17d7297ab883aa32fed001a4475b19f98095a343088a10f921d"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09792.png",
+      "sha256": "3b443c248fae6dafd331c23212acc2987b9f2320ae0d765262b3cb1f40a282fc"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09714.png",
+      "sha256": "0f79be9ad0035e12c5001e60efa8ed40c6bb405ca3f4aed7759ea0548890bcb0"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05335.png",
+      "sha256": "05cb9be3ef698607d9f0fbb102bfe0eb37cc5695b2b547927385ded795d4a30c"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08092.png",
+      "sha256": "c661c44a6d9ccd57a218442a5b816825e638a823d2ba538d05e96c8608984d6b"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02890.png",
+      "sha256": "d3dd990e52bf564b2964f4610b1776268f6aedb25180d08992b5fb4ba0ab03c5"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07781.png",
+      "sha256": "8896c4be2f1a1e5317f94791c195525b866017366b1e2ebbd0c269120392a646"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05624.png",
+      "sha256": "3f8613ff546e819e71a92f22a6a77ca0414056e3a1219e656e1a715e0909ae89"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09475.png",
+      "sha256": "ab4554b57e0669ca3451699e9c7a7e5c811f6fe615307470b137d1bc1690734e"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04783.png",
+      "sha256": "609f09d71dcefc7ad009e10c7a5d492b45b3100cbcea74ad360e6fe35462a917"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08863.png",
+      "sha256": "2901a6ceae9a2323abee9dbeb9bf7d4154535dd520218eba43619c7805cf8224"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05260.png",
+      "sha256": "0c79bc43aab00d5c1698980ef97c24781f3f7252064cddc5e61a9b7466540fea"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06770.png",
+      "sha256": "3e3199c243b50a93f75917e7241f309aa4170fd2455c8639ed76d0f1116b67f6"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06739.png",
+      "sha256": "2f692b2463f1b5da83feeebf1b95411f998360ab8a5b4f22c62f051feb62c875"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03887.png",
+      "sha256": "dd51ec6b0ee2cac87426589af0371fd1f1fe8e6e28721b91c3396a735cf5bab0"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05631.png",
+      "sha256": "cf3d6d76da90716e91ce132cbb80b949021ce0acd448f168bae61f2198f7e4c6"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06942.png",
+      "sha256": "9f45e10e7b487eec83441d520baee9e125f05c17e9b222f098c37d3e07ed57c7"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00936.png",
+      "sha256": "c852e96d48ff806099a3dbb544c292fe246ee386eb88b14ffaa42e040b452f8b"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03892.png",
+      "sha256": "9f6a9cd87f053b43c97b04bf77350bf887caaba4907b90e2d4cbb3d92e51ce8f"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05193.png",
+      "sha256": "916a61c62949ecca190871268646b9c3c3a2c5ee86086ae86a1f370b33f633aa"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06337.png",
+      "sha256": "dbb60211a432b569891c79201f573bd1495ef1aaaa5a01b0c63b6d47029ef5ef"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05216.png",
+      "sha256": "95cce5be8a7a8c633ec42335c221c72fff6dccddf3f9e6e2d77b65c8ee4a47b5"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09120.png",
+      "sha256": "209898916a70392c295d4dd572d54936750e4c6133c7bba38d173cd79bc85250"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03501.png",
+      "sha256": "ae4cd2d9bfe14c00c74fdd662dffadf4a6ffa55e3469e2bafdebae40a2f3da10"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09089.png",
+      "sha256": "b7c5a200d57fa8262cb994fabfd22d203bd0133212888b9cf6b87f181812033b"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06038.png",
+      "sha256": "f42adbfa1456cbd9db797abce61d03023ba53bc5ecb85dba13c27c50357daff0"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00052.png",
+      "sha256": "3b5caff315cb5cd0c290b5424dca129b31cd2a0da5e0023cd392ddbb0b2381f4"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06351.png",
+      "sha256": "2f000a731c081bbfb7ef88e3be4d6fb47ffbb4dddeb15561ad79ff1d7013b324"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03740.png",
+      "sha256": "7ca012fc5eefb7b9b892b3bff86388346ac8afe48cda8ef9760c46613531541f"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09962.png",
+      "sha256": "2b89c4dfe987a552201cc2044e2067f67a6e24a5983f9bc6b673856d84079046"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03720.png",
+      "sha256": "d771bc94acb16980590b1e77d8ae3d782419e5e9bf84a412849f433d22c38619"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01271.png",
+      "sha256": "7267c95d96b6774faaa1742f3213bba5f46965bc5f5898919060bdae97bb0936"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01332.png",
+      "sha256": "0d8d381047aed1443ad8b464e3f236f37c248d618f58b59240433e46ea858633"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02938.png",
+      "sha256": "0a808db44d534adccdce42adab268d012c712815edabeb6f306e9dfa0c0ca8e1"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08947.png",
+      "sha256": "90e5e768eda1b4679e7446ca3b0c197193a563fce257912efb5d7c2873f59b96"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00094.png",
+      "sha256": "cc8d361fcf7cf317f6d7d75068c503011028a6148d0d5c79a561e6d87c5f97f0"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07565.png",
+      "sha256": "129e9214aa35d74627a2615c342586d1bacbe39704857b2aabad9cd5174e3fae"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09264.png",
+      "sha256": "2a13f2845ac6d00f64b7158f88460dbe438436472c6a6eeeb475a8fbc8f7366a"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01438.png",
+      "sha256": "aa3b135a3b1ed664c9053db2b71b76d295f01b1e0545430e9bb5be330170cb1a"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09801.png",
+      "sha256": "3b17cbb5568d05826dadb92a3e3800b5ce39635609b63ad591973fb2599a0e03"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06056.png",
+      "sha256": "f375a50051a0003f7a35f829a9cd3563a7fb7fd59c51e1592ab3ef18fa98b6f0"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07463.png",
+      "sha256": "62587c7a021bcd39fdf15962caad54030ba49b5dc4aa9da9df89a435ff8f6d8a"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08140.png",
+      "sha256": "47e80b1db14dd26570ce3f71e33880472dfbb1c863771ebdf775ee779ca803d0"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08173.png",
+      "sha256": "f5581f2b69bf123923004ff67942b018c55676cf630ec1159f27c9276aebacb7"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00976.png",
+      "sha256": "aa39e1c13279e942324823ff93d0cd02a16b9681a57773a789c98bf2f1abfc05"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03029.png",
+      "sha256": "bd5445641f1712eabdc095b819ee460da87177e3d3f368ff8537d762c1a216bd"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02028.png",
+      "sha256": "10d28a5821a297af9e1900a76ac2a6c212d6806e373d22d5f0eadeaa496d5353"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07717.png",
+      "sha256": "d4e0e897db13b5bee70512171461980d3448e1331bf6655cc581e974fa390e16"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00692.png",
+      "sha256": "940d6206dcf2fd6684f99c281404603839116c0e7307ea588003c6f746663309"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06519.png",
+      "sha256": "e06fdcf5902f09f057bedc74dab1a9fd8dafc8e299c3697bae26a40da2a4e093"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00827.png",
+      "sha256": "d9bcf2049b69853279e81ba39b0f2969a10c8b61b61c7b495e23e29d45dfafe1"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02189.png",
+      "sha256": "1b85922ff5550ed87728542efe527a069aae8879409a7e5903f319dbf02bca23"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05746.png",
+      "sha256": "af3c925f2e0deae97a7478942c2efe2047a1b0ca0ae1cabf83d32c63ec5cfe76"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02644.png",
+      "sha256": "d2b3f939e82e36add6e878064b2e96e8ac91fe1ebbe64119fed645b5b6f58033"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06457.png",
+      "sha256": "cd02801b813e1480cfa1cbf3e69e7efe8b2c0faa4cbb990134683beeb6880403"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00964.png",
+      "sha256": "7c590401e4e88231802734fb8d79929c20cba00ab6e3fe714c139c318bc95d27"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07912.png",
+      "sha256": "92c8cb6e4cd90286e2ca0ba3706312440bacf4abca75a7d3572cad63142f35cf"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07173.png",
+      "sha256": "c68e30259b535e2ce3184e523ab6fd4b6459b2d9e3caf304a502952edb2557b4"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04907.png",
+      "sha256": "c5f55ea4dd9579a8e051cddac711a8a9a1cece062e9545acc6c842bfa4a88015"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01469.png",
+      "sha256": "bfeb0b007cc1d6b4a259b820b2512d1028a70330440bae13d2ca3490a1423889"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05517.png",
+      "sha256": "cdf5d2a35a8de6f88ee028f802525fc3e5d2ba20688229d493e27cad1fe15218"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05563.png",
+      "sha256": "73ca68fd4cd91ddfafb97e6c85b5839bfd61719eecac4c278c7409f7347fe61d"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04153.png",
+      "sha256": "3ba7d9141a48e362a1f9fe1a183fca144cf7f4d0032fb5456146091d05fe8059"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03014.png",
+      "sha256": "ad8e1486e941c7d6fb7c6d05d3b9c167faa237073255bce9ddd1fe4f2ed14db8"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06168.png",
+      "sha256": "b3d8789c0c8e5ab40dfefe6011a0b52bc2098d47938d4d2484917e1597be5072"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06345.png",
+      "sha256": "2a23d6d0fe683ee69146800c5a356e9e1b3fd5974acd9daf0bbd45b404f22671"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07844.png",
+      "sha256": "4107335e231f58f38c65cacf64ac708b6a13adc71220d6543bde5547d4b312ab"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04747.png",
+      "sha256": "ea70899d8de743922efda4a508bfe8b4c21e15af13bf8c3663a5bd8dfd382332"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02580.png",
+      "sha256": "8a1554c45995f11665aa56d7500f6b2dbd60ea06555566c55977c4a5b6473098"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02006.png",
+      "sha256": "e1e12a29e99f1f8a3c314512c4940f9bbdbb487ddb164997f1b243c5f0f71210"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00912.png",
+      "sha256": "a63986609b970b958dd65fba19ae015d5289211abfea8b597819510ce5863add"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02999.png",
+      "sha256": "370fc10d9916db64169e2ce52d499db49748346cbf047ef55af6cc3edc225e8e"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07707.png",
+      "sha256": "af1c6d600c4aa72729377b0bbd67572cce5f2f9dbf587f692228e22177d349d7"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07988.png",
+      "sha256": "a6dd5185593818cd0fa344f1053d1cb7faa28b414c9da885992a2497d7167d27"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00323.png",
+      "sha256": "70acd2dcbcbd0a1200d1c1e246d84deae51e8eceb8f5742e9aafc83d06031b3f"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06692.png",
+      "sha256": "e7c7b47f1c0e4ddbc8710fa094c0bac523d3a9eba82bb34fb3217eefb323d39a"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03229.png",
+      "sha256": "7d72cf62d49d0b6f90d50560363f27b81f354456737f05f7e279c2b0502fc14d"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05255.png",
+      "sha256": "7c92cc673330a8fd98ea70f8d90bea89fa80705d4e4257050494859342add4f6"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01809.png",
+      "sha256": "63e6401b9b417a2d2b248bc398e08fd8f3895c520f3494078f8d42faa73c9d51"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02979.png",
+      "sha256": "5500d5a0eca8f454a1690ae88590821fd1b95a47d0f16dba6257952965dd5a67"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08606.png",
+      "sha256": "0760dc5cdd846ea59d1e4239d7bc2e5bd72a4f254e622619376cb0ec243050e8"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09639.png",
+      "sha256": "f5c280c8c64507ab020a485c11ece09f1853e3ec1ac61271c11403c5982810a8"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08407.png",
+      "sha256": "9b7fe289d33cd2eecdde067f90a2600401c6618b16b80730ec639a4ba33a1f8b"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01919.png",
+      "sha256": "e58a771bb770474fc9d94f0c5250f3b924df521be76bf6c424c5058d7c75e0a6"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05765.png",
+      "sha256": "8df1fd1196dbb2d649195ca242f7a1faba6a54fefd45d854ecba4eb5e6e90315"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04541.png",
+      "sha256": "3b851e032ee443cb4ee36ee7657542c4e15abb5de8d8884e81189dea226c87a8"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01657.png",
+      "sha256": "2781aaf17685f1e1afe8e588fd8d267b091e06126697ace4b0e1d45a7e924ff9"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02972.png",
+      "sha256": "9dd6f3e6d68bca6932a2021960a95c9a18b735c2e8d6303eb448313157aeef31"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09721.png",
+      "sha256": "86eb95e1f64a20ea230990441d20b4c3cf8eba363a591958fb133b1b078195ac"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01808.png",
+      "sha256": "ded012322e50c997cf48672ed5bc2abd4f550b08b92a57440bc798e4ca4739e7"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05485.png",
+      "sha256": "e87324e23e238580f8c64e705725c53ffcc2ae85c027d3451f3fb301d4b79ce1"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01489.png",
+      "sha256": "8ad6abf7dc37972434f67ecfe56769e46643cf80da59c53ad00c0721bcd05f48"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08434.png",
+      "sha256": "250b711d250a7df72cfb2c79aa7a70dc27016909e3f95dc0e89944afbcf5a034"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03498.png",
+      "sha256": "11ad613cfee2508f34f3dd0337407caa8d3f29592eda7afb46a9ed246d0cb6bc"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05582.png",
+      "sha256": "43b7a39414424f82ba5649af9aecaa619ea7447d295900253ce455d2307d979e"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02836.png",
+      "sha256": "c1142cdcb3b834086ef50b0149cf8d63d373f1962124a7c8a49abc80372963ce"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02775.png",
+      "sha256": "484c3c22a855dc39761be0f3988c567bf5e02f8c8c4239da54442cbf64d5005e"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09740.png",
+      "sha256": "c0098ddd381da54048d3a5a749030d25dc59b321b75a5caf5354ba688aec9546"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07711.png",
+      "sha256": "4ef96444edd308e85648d8e00e302618a668d8cb1cda984ff7008f997c3ff2d6"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06660.png",
+      "sha256": "0871bd55821c6ab6b0bf4d435f725d38fa59aa1eebfb1a550a0af5beb49aaef2"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05183.png",
+      "sha256": "51ad994f06e1552d90347e4672371e0a6cadad38fd411f789263f64daa18d88d"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06801.png",
+      "sha256": "f52f0c07590bc0cfbd8142c56a2e324e995e6bea83d01e4df181cb8c22d8928d"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08042.png",
+      "sha256": "c9ab6e631b6817bb9517e9c18ab4e40459a6a0b43bccc87edc3a671039b930f9"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01753.png",
+      "sha256": "3dec0bf8249b63aaba71e72c1c41222c51ed921f9861867dcea1d7d6c1aa8f46"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03055.png",
+      "sha256": "60ac30083676b1d2a8714a4716b75a7a46d99cccc113dcd1dcb6425b2f7edbae"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04172.png",
+      "sha256": "aa96c6a8770d5943f3b322647bb89cf36987af5f502524ca905160f4c04bb765"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07728.png",
+      "sha256": "0d658b2c43871832bff26a0e79b0fbd8489c3274ce5ce2db460fad220a3f0637"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03608.png",
+      "sha256": "8930e7a0b6211201fe9a5f7467427c411d07bab90382df7f597af6977df05490"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09683.png",
+      "sha256": "73d5f5fa054962fb2a59a1ef297fac389519c92e0c34f355f5db3c029e343445"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07309.png",
+      "sha256": "86e39d958feead795494e0657d4e5e6b11a164bad5723646729c903df54fcf73"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07526.png",
+      "sha256": "00f130fe63de50588c0d3d5de28129f4ca37b2dbed319f089676d92d6808a1f2"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04792.png",
+      "sha256": "a8cade92cb6be551c70057419aa37fa4d681ce26c8c8de2744e1cbca2fe8fe8b"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08136.png",
+      "sha256": "72c3270b79c790bae2369d4758b139290e2ef2c490d05405dee586a04569fbb5"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03165.png",
+      "sha256": "0a613e016a0d37b8c43fc93437f46ba3cce7126ab06475614469cf850e76e576"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05823.png",
+      "sha256": "10ecdc6bb3c7ab3dbec131a1b7f1ecddf385c3fd462e78e2d827b91220849e2b"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06279.png",
+      "sha256": "278b68656af7d74685644c3f5ba6605dcb2547b7c1dda993e3b8fcf0bcedc1c2"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00695.png",
+      "sha256": "f1e054cb5ae75900f2ade28071dd5103c90c2f000b3bf2d5ed8d9ae2e1c57a31"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06122.png",
+      "sha256": "acb0b7df1a30738b43a5e36ad04656729c0f1afc0c0f0bffec963a12df0cef44"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08483.png",
+      "sha256": "64a75ac5f9b3b9522c371564ac39461171f544967c2d95c518cf74ce61432bc7"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02115.png",
+      "sha256": "594d29ecd56ffd7c5e152280e560e2fecb50d1d026ea6c8b02745fc66bfc71ba"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09119.png",
+      "sha256": "6e02f718e6f418145d584e22fdb5bc97ba3dd1a5402f64933600039f384e5ba0"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07654.png",
+      "sha256": "77f7584ee03396ec4653a2aad5a442616b97da0d724bd5f9bbae276228a66037"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07204.png",
+      "sha256": "d86e83770ec3486cf702e88127e0cbb34371dda8966b779e1e823acd9fba4f53"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02659.png",
+      "sha256": "1ccb8a6606a8b52d856e2c292330a132d2fb7b21ac04eba2ca9bab95b2d249c1"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07260.png",
+      "sha256": "10e6db0ed00bd8986be55db56f21a4d14f76a4ab7013702dc4ea1992b02cd3f6"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00096.png",
+      "sha256": "94fb7254eca27889f61afdd6b788c7548ab77a5a19fff62d3989a3d0a259e29b"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04844.png",
+      "sha256": "871f62f4c442b76834590e479055b70cc088bb68cb6e09e491c0244f6ab491ca"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03825.png",
+      "sha256": "a194a70873364cf4a194d884a7943bfa3e78a4bebb2b3583711ef27449f02ceb"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06849.png",
+      "sha256": "fb93795863060692d5d83c7a2e21a0060bdffacbc7d6752af013ff3774088349"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06464.png",
+      "sha256": "5296ab321a3a153e3b397cfe28fce9c8b7e2e5d3e5142d0bf07f85a096543897"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09924.png",
+      "sha256": "4cb752248ddafdbc73d6324bfa589279ad39ea8d95eacf328da2e6ded3d13085"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00152.png",
+      "sha256": "1c909a676d8b53638c6b9b3a9f18303c622d23a35204e5126c15191c3e717a3a"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01468.png",
+      "sha256": "bf0ad7f0cf697f34b91c6a8c0b587fa7fd4f3792776519f901b5dbf136732ab6"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02542.png",
+      "sha256": "6a330aadd4b2d4eb6f550c982b8a9c86729d4c784565851a503486112d8f5565"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05691.png",
+      "sha256": "3f5f7336b3aabf001fb6452a136ae67a6e8f1f93a6a09b2b86db9a68e2ef75e1"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01326.png",
+      "sha256": "4499167d54c1ae5985fe7e08cab29a37045c5d93c298c5201faa55e4c893cb2e"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03880.png",
+      "sha256": "4db77bbbbb18a75745c142e6b814552bb886a34d4fd2f095c0998af3877f558b"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05698.png",
+      "sha256": "985dd59b62c353eb80a09929dfedfcdec8ed4cf1054d47ddd75e20f6d2c0543f"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05153.png",
+      "sha256": "cf7adff66314fd7f68b2aaf126a70757223ab4240c108d67a1e65c319648c23d"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01963.png",
+      "sha256": "dbd68eef8ebfb46d8cc4b0dc9434c8f43704aff3fa0a313738460e5ebb2f6692"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00130.png",
+      "sha256": "6734a47f4e861386ca11b128cbe0aeed38f9e8862d8278b4a0ae392dc68c5d4d"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01270.png",
+      "sha256": "94e831478a49cb79c40571ab7bdc6fe6157c17d61e20e0d86921eb1a4bcffe1f"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04868.png",
+      "sha256": "c2e5efc66eea7394c45369accb437e35a1e9b1d47e61755a3ff9a9c2f5bc2cd1"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04157.png",
+      "sha256": "630456d2cf33344dc23b5e72e34ef328af538554ee0eecfda2e9674f0b7a2349"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07553.png",
+      "sha256": "5b2e820fb7707d49fe29622c3d6f13a7376bd5c72c9ce18f3dc4c2e151eb8fff"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01837.png",
+      "sha256": "40d6ab01241398ffa0c45a6ec4b41b2bba9423f84eed33b13e3f06f155a4b98e"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08520.png",
+      "sha256": "3cf7831aedb7b3e7e0b3fd1931bc8dae9c61f5456c5897aacade508dd277e6c7"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00601.png",
+      "sha256": "5aebd00a1b79a363e225a89450fca971988115d7c3180d5d51dd4b9830f63d6d"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01016.png",
+      "sha256": "2d6ffb5717f09e391b2a9cae88c3e73b6e638b15a67ae948b6109b3eb85a9d59"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05665.png",
+      "sha256": "c4912d8568e1de127c48d342732b951e009c3d282695afa8cb4548f655a3586f"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06848.png",
+      "sha256": "8dfcdfacef2e88e2520cc01e64fe9f371a8f56781332242ff89ae18c2ce630cb"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02774.png",
+      "sha256": "42ca67c1e8178c94699a08d83a1cea313b17094d0e0bf78b4dd0c1896eb2fb41"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07358.png",
+      "sha256": "57eaecb3a313eaa6009b95cae4378369119e94bb2bb174f8b3a4677224215195"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05264.png",
+      "sha256": "39a8c4de2984d7757223a96de71bc84f115fadd956ceacaa175230a83ca8a765"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04956.png",
+      "sha256": "355a7444fde8031df15ecd34e7daaa67d6dae1bb2132d2e9272f976a98d279a6"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03473.png",
+      "sha256": "50cb73b8d478ca55966b94cef6dfac03d57fcfd2eec1fafdeb8099e0ff4cd4bb"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09195.png",
+      "sha256": "9fa606f31dc1ac611b330e120c1dc1931e4e010f528bf9373d50b5c511fcca5f"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01895.png",
+      "sha256": "52020f7739abdd67a2a2ce5a408b746f341bd2ec3ceef506bdf66cbc37eb53d4"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04899.png",
+      "sha256": "55241e6f7c2b9a3c691837d4e0971b519a06004a3ef896035d0515df9f1cda71"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06818.png",
+      "sha256": "c255402ece8adc730dafd153b96eb64cf1caa10b807f27df4bed39d4fea32e94"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05167.png",
+      "sha256": "34d0804352c23eef71e7849f22fd4729eba3be93bde8d9502b1cb0cfa84d8a5e"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01276.png",
+      "sha256": "98a067a11436298efb9d804280dfa0023ac451b8e073fe6960497838b9aa0c93"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03972.png",
+      "sha256": "68fed6b9bb5563c1df04e06c1dfe8a9523b015caedf256b40a1d82f7f8785b0c"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01035.png",
+      "sha256": "303687fd09cd26643e71f218ab6071c69f3ee1b8f78ccfae01e36413cfc23412"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00213.png",
+      "sha256": "a2ca0aa4d7c49a6e1856dc5a29baa61a07c49262523c04ddce2caf072934d4e9"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01816.png",
+      "sha256": "4dae6c9c872846aef9c05745fe85570f86a6eaff0fd334793c4e7ba5151bfc59"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06238.png",
+      "sha256": "17580b4beb1ab806e666842acac83283b7e780b2ed824982e79cfe37a166b152"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00331.png",
+      "sha256": "7d3791265cb01b8760ad1b1bac77ef4a3f6e2be4073cd93e8dac439c0d9ecae0"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05966.png",
+      "sha256": "267845c6fefb272e499a2efc5202682a0daaec9d6912db118aa0f9d7f4a3a8c7"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02248.png",
+      "sha256": "8653d27942bdf51916ae8a256bfed1ce903ed10714c531dce6f60aac0b481b80"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01116.png",
+      "sha256": "ee0f82df905466cfbdf8cd52dfe25771c28b94976ce3af6bb967aa987eeb54e7"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08126.png",
+      "sha256": "0adf075f159b77691c6adadda896d4fceec741770957f64a4203b0e2268e43bb"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05699.png",
+      "sha256": "ef573b9bae222d6c499f74f92d692e699b21c0aa68e18967165f1e9287eec139"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01195.png",
+      "sha256": "791ddee57f6600a369a19339f6ab48d20c2888795809e2dfa5b60537196e05fb"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09103.png",
+      "sha256": "478895b3677841a170a515a3d61f63620453c9f599b9fc75d29a333d180618d0"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06588.png",
+      "sha256": "1113869d0f1a8507d1674710b0374321521d6150532aba3165baa917642546a0"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08505.png",
+      "sha256": "7ee3553c26bf04ef870a7fcec96f0595e7e884e65b17f9c45739a0da017e1b46"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07652.png",
+      "sha256": "2289ea8e5efdefacd0d182782737ad404c7592aef58f9d599be9bc8f91fd7d1a"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03893.png",
+      "sha256": "b2137b5ea08a9aee1c32d76bc9b521f40bbfc10f25e8b0262e4fb50a64f350ac"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08227.png",
+      "sha256": "967837e77e10a9900adf9fba4fb75facc1c778d30994d18328823153aa2f8943"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03973.png",
+      "sha256": "efb725366a24e9f03ea0b30ddd3115a1e459005227ce6d1b606d9c0b5b062a33"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06088.png",
+      "sha256": "4c25fc3b2023229be287057b611edad617e46d65d5de06cf67e643c3597b1554"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04407.png",
+      "sha256": "eb2a58f7f7fd13b58007961d3a8b738c16a83f1184870512c365b678ad67de66"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05222.png",
+      "sha256": "93bf7b4f1a22f080968c0d041cfab27c66dc829c92ea3d21e9a2b75c06759f91"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06010.png",
+      "sha256": "732883e9d8e3c75b15aa77196983469c74367d51e248a966ea55c434acfa6bd9"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03646.png",
+      "sha256": "c57896fe66647b0fd80d509fd7241e0ac26c57cf37df54862abf6140f3cf32f2"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09621.png",
+      "sha256": "2bc2fbf9dde52e599bec7788b46e6308aff6ce282fbb1edfe48aab3ade91ea06"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08455.png",
+      "sha256": "096d85d715a339d93b57f13d29d9386bfc45ca3da45c3701afa56df3e6a24587"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03574.png",
+      "sha256": "342ccb2fd86f98c46b80ee690a4f35b23de3da90bc196fc68047272c216d1fec"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00974.png",
+      "sha256": "c2a3aca943c51f4eca8d721f0e75e22594570eeff654eb5885a80c9dfc4a0708"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01220.png",
+      "sha256": "7da4ce8c61d8c18440c54be16ade3a7b43ae57c5a88c69436f37d52375954c12"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08006.png",
+      "sha256": "56a24e30c2c899fb03abe42922b39f4d2eb4852ee5bcb88e3edf356cbb6c146f"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09171.png",
+      "sha256": "1bf7af3fd7b2000eef97b41f700f18220e51a0e22cde286c88f3abf818a62392"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08572.png",
+      "sha256": "ec600aee37bb114a6fa233955b7214dacdca35113d6c43c8860f301091d25018"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04602.png",
+      "sha256": "3a9951169e8cf641c2233a59c1e30d298f94b604a95b29e2b88d26048dbaf543"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02546.png",
+      "sha256": "4e47f3ec39019d761b03964404225445565db601fdf20456508b5bf63d4ecfa5"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06026.png",
+      "sha256": "9063b10a7dce44c1d6f1a093ed8ae514e6c082054f8bce671f5703d2a3523053"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02077.png",
+      "sha256": "ea3da01143d3553e32ad4f845debbd0eea0dc956aba4c50360d05d25cc994b74"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09025.png",
+      "sha256": "b02ae871dcaf5d294d33c67061efa5362b1a01950bc561bd151aec53a3206909"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09569.png",
+      "sha256": "390b0992b73526ebc869da2c645de519baf3959b1b73250c6f79c147224f5da1"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02329.png",
+      "sha256": "87794efdc247e07f3fc03afd9da373aee85b4c10e92dcda481194e7d34eb4240"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05055.png",
+      "sha256": "7b17d65918a9690d1a487c216d54a6025830a3790cec30a89a34347f71a2afbb"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06476.png",
+      "sha256": "6c7c0ff91dfe23192a3bed64e573ade3ba5f2edd8a7ae22dea814a171fdb324c"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04020.png",
+      "sha256": "0d3d5433a4f82d0ae879b5765700b576e32d3d6ad39a9f2720d8284f3b67ea1a"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08789.png",
+      "sha256": "29652d6f91b20863a9ee82d3a001bf9f300ec427ec52dc04bcf716ebd5a38ab2"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07986.png",
+      "sha256": "abcbfdd7ef530789c594dfec9fb2f244f404b91bbdcae1d372b990b4e31cb596"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02563.png",
+      "sha256": "ffb1d421cdf9de6dbf18deb04cd187b06619ff549fd472b9c2b0a2d745f5e9ee"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09461.png",
+      "sha256": "ce55dec0ac22c2ff443e724c09714dfa7ccbd0cc069fa8ec194d5adc8135b8b5"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03138.png",
+      "sha256": "088b81d776f70a54c3a68abfccc3c478e131edb00c4c058f2bb6b7b6333e6fc7"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06543.png",
+      "sha256": "277dc61f41a9166f7ed15a587374a1c8a6f6a394a389ee6a6ecfb21994ceeadf"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07708.png",
+      "sha256": "583b28e43cf67ed13c1ae871b3e58cf8c3ddda4fe2b39176ab725c4bde392d51"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06127.png",
+      "sha256": "18f0d07de18d3bae4ee3ad3d7e5fdac46ffdc9d2b81e86746479074e5b57d5d1"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00212.png",
+      "sha256": "e8354feae44f62ac4a03db356ba114273a6a629f9bc31394133f5990802d9fc6"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02135.png",
+      "sha256": "18b34728ce95009738545ac360cbe89705698022a6b74e30522eeb15c2e657c6"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04333.png",
+      "sha256": "b6d917964580bda7f79d15d007ad4de065f43e17a3b6b620d163f3b3c392517e"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05669.png",
+      "sha256": "6876aea72657a1869e6993863dca6f34be6c601520b0148997a9f407b4122aea"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00167.png",
+      "sha256": "dfd589245fcc54370541d7b02f8bfed089781f9f5afa394f0d91912e9261d6dd"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03383.png",
+      "sha256": "46d0d7a686937f5e127a439370cc88b02f627366f17b90edd83990a85ab9b85b"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03755.png",
+      "sha256": "9c3fc5a99215b36d51a5a9542e23685f37ef27c53fdfdd0e3a289a3adaf50f73"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02617.png",
+      "sha256": "da28d37fccf8a3c2c855ab855ca6575b7570d5815075c80037c9eed1e6d13233"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09257.png",
+      "sha256": "2befe61e6b66cdd7bfd1564015d6fd32568d4d8d6c846e5c9acb69b2760d9253"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02399.png",
+      "sha256": "a71b8796abbbb269f658904956f0af2280e46c1f7ab968b5a8930ea6189767d0"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05713.png",
+      "sha256": "b965dfae98168f6f5cf094596b8486952eee9ca4caad4647bc856622b744f109"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07325.png",
+      "sha256": "26de7c7227d69320a33b0b6cf677a86be4be7c1f487add4ff50a11436a221329"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09823.png",
+      "sha256": "3d4bef8fea4816368e1358eb5dcf0bc912384c4a0712fcb8fba2ca0f998b803e"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02139.png",
+      "sha256": "9e8dc9b493f601612615d52605e1c7a8aefd6acff41dd47cabe69107f8ae3c8e"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03924.png",
+      "sha256": "3e8d7bed21a987254c5981cf25ad7bb054a7998d36a6b37120bd16c939d42d33"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00174.png",
+      "sha256": "09179d9856643b6a9a7079e60161d991eae8fd5523dd6a603b39fbddb40e1b84"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00774.png",
+      "sha256": "962eccb57370335983a350af84fc617801524a1eba58a33405ba8efb4aa19b65"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08565.png",
+      "sha256": "27663147bb524ffd83864b36a5e9889af8227979562ee1c0c6ece63509a0384b"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04077.png",
+      "sha256": "8a5f49e1195db363e110fec282212252325ca4b5bb9623a6037846e412d438d2"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09799.png",
+      "sha256": "2314a41d1dc3ca5b5f6beaaead619bc05049e540ee32c76e617d185ecd1a726d"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00812.png",
+      "sha256": "db5a6b728a120147a52eaea57072a451cd5bb6c05b3258418fa654e1f4caa525"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05024.png",
+      "sha256": "463f3fd42d8d6a1c75eae0c5f2c23c0a8e52ecbcfce07485994463cb6c36ebd3"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09708.png",
+      "sha256": "33f2b99d03ae730f441e83ac023ec99f586ba9b0eef60d6b04fdb97e3ed274c7"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06384.png",
+      "sha256": "8d1e21c5c2c030425272f3ed65d658b93ef6d57bd1bce1c688cff39b5b412030"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00298.png",
+      "sha256": "b1b09184e411c78521a2c3ae25d2755837bfef0e4f8c7ede262281600c6e5c13"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09655.png",
+      "sha256": "d44b6ee23aa9e394bf99d52e0cab65d72d5775e263fee089963f9d1281a28c70"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05310.png",
+      "sha256": "4fb34f0b64bcca215db20cb911e02282e0e1e7200703c13571d34e221eb9e327"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07168.png",
+      "sha256": "ce3f24c58eaad89a21cdc0e7911a357592627b74a82052cc242378633c2341d5"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04955.png",
+      "sha256": "4c141294ca7603b2be2dab065d41314bccaaf192a930263fb062019ba5dcf25f"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07867.png",
+      "sha256": "b87c06a5009f3f5703aa21ab8c4078d2e58617a551e680b39e053d811cf2da5c"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02030.png",
+      "sha256": "b295c109d3239f003e57611a5d081329087546bd6735ba44cbbd309c740076f1"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09374.png",
+      "sha256": "cd399c936dfc5f5967df42b4c05df13b6a1b477edf7dcea672f755f33b8883fb"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04392.png",
+      "sha256": "3ca40d13841b0c8deeb4b84a0fbb5fdd6ea2b7dea5f79801c8b16e58195e03c0"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05273.png",
+      "sha256": "d9fb17165bab622a88af1aa3a216295c77eced216bbdc1abbe7c57737bac3959"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00972.png",
+      "sha256": "ed6f2ed8f5f186705c7f05db9622385997b6881f6d30abebf02840cb3efa9775"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07873.png",
+      "sha256": "281a6597e8acdb971d1e9fe41ba94d16f248e2407bbd8de8a6577d6ae85b7d17"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08781.png",
+      "sha256": "70ebce6e4c158ac225987fe7bb62d422eaf25d1de97dfe8c1ef5ce797fcb4ef7"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08884.png",
+      "sha256": "141341f1d6b471cc3b1ff48a53435c57573d695e2a73a60b56fa773f56d4bc1c"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03219.png",
+      "sha256": "545658b737fab43a1cea117eed82b259f2cfe88087bc780738c8b329eb218f9f"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02824.png",
+      "sha256": "f2ce0386dffea48de3daf49499b31fdc4a14cb627711fb8952532cfc765207bd"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00510.png",
+      "sha256": "acb7f87fc0131c7f12cbf4bdf0e68ec8e4d588d2930f0280189c293a3bbb139c"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07508.png",
+      "sha256": "521762af0aee8bf2f122a6d3d3e7e71b75dec580f4c61d01d2938058167fed8c"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08654.png",
+      "sha256": "e6dbd2edf74b48b02a29984342bb87a0c8be03f9eeb6f01e5d1813812a28ad69"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09199.png",
+      "sha256": "5dc5849c8baf850db38fc108b02f4f8096b1bcd35831b47f9d496bb778e7dfa0"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06620.png",
+      "sha256": "700e4493919063484f6419b2b92fcf14160a3e11d26337171471f19c5fe6a366"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08624.png",
+      "sha256": "335a4d932f5745a6608e57e0bd88b4aae78e6c21965c6bc3c76dc4005a6faaa2"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06657.png",
+      "sha256": "136021c729f17e249dd91d3da8a6e3e043963774f9b21425f2958d96177fc2f4"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03666.png",
+      "sha256": "9b1e7c88c967662e713f5435e06388428b2edf62afac6013d93e7d056f4286bd"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04457.png",
+      "sha256": "e636043a2b3bde6502a965d37a595d3382afdac2c862fc502810b570536af83e"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09546.png",
+      "sha256": "286591e12f366ef7d8a826b2ad237387c9d04adac20aaef09030f3409f8fa585"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03277.png",
+      "sha256": "f72853b2d6f3cd6bf49a5addf671137acab1e6d1dfc917f22debdd300f304305"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05975.png",
+      "sha256": "e3bd25c4568a5ba301e4206784bf84ab4744fc14baa6446279829eb973dcc9cb"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04010.png",
+      "sha256": "98c46b494fa616b022935b1c1e34dda3209d88bd54d13103d73764f352d12113"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07080.png",
+      "sha256": "3e7dce3a9c0f8c5cd2608ce1824b85c374bccf5f9097771c599bac8fd56db5bb"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04187.png",
+      "sha256": "8a2e29ab5d9821fae20f2f13e563056a617bcd98c0003c5c8eac758a69ba751a"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08587.png",
+      "sha256": "8fb89feaddffcdd2f73920f6910d408ef899cb4504a51ff1204f90030cb7159a"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07790.png",
+      "sha256": "e982b19b3035723657ab12c83e71286af3d1a7bf1644226f22a6181d8ff66208"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05873.png",
+      "sha256": "54fb097caf1bf16f642aca80bcc4ae80464ffe1f509dc834289e8545787f9cae"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03640.png",
+      "sha256": "70676b7409a46271ec199c9e7d0c5bb8b357e08d85d1d7ea48ac4de26a8e4a5f"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00792.png",
+      "sha256": "035ee0b805421b1418538cbaf33b58c95e2113ef4db40a3d30feb62761a5271e"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00518.png",
+      "sha256": "af3f304165a369a7c4df53336bad7b1bacecbeb2c435ce7ef3811f3c743b89d0"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00287.png",
+      "sha256": "78281a817dbbdad23a6111d055ffb8aef11768ce56b8f280c19cc48a9ea0e331"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07658.png",
+      "sha256": "0becbc141ec9f3e0f76eb4c6e4fbaee13982d5af27de65730ca286ad6cab9783"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02017.png",
+      "sha256": "fa4fbad9e097a4dfd558b1d3c5811e3d20cf89dd2c32420676b0b5b3e8ab704f"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01229.png",
+      "sha256": "45efe9d14a9ff4f6c702c7e1f9819386dd3e4c18ff99c044f73e35e3688ee355"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03840.png",
+      "sha256": "58a05ab7ef6f8259cdc2a10e0e55b13786f94457c283a1412225a49a0cfde4d7"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02787.png",
+      "sha256": "83d5849264cce54cd5099afdb6fb6d60946f1cf3e7f5c8077edcadb82f75125c"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05786.png",
+      "sha256": "1f3eff725f0fa7b5a2fa88c41402e7ba69e7757eedf02404f0635138f80f8b59"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07448.png",
+      "sha256": "2246ffc82c6a3112c5c31c20075f36449b4f1a2f2f344a0ea3895cd144e1bbd4"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04065.png",
+      "sha256": "d98e0a20d3a61a150b0dc81848f49d7cc38387232dbf4c042fb76eacc26dd60c"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01172.png",
+      "sha256": "98800ba745f13b0e241336402029fc1767626ab44867bb086a7320247c1a13b4"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00711.png",
+      "sha256": "1bdc6b0f2dc7cfbe61ea6dffec65d8a80adff7f95d9999116a9f886c6c525788"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02033.png",
+      "sha256": "2fda7cfecebd4637232dcd1a9ffc09ea7dcec6ae6158a29e7a0cf2cd12df441c"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00654.png",
+      "sha256": "e8043b1564b6f2921d26ed46df5b5badc011b582107860f31dec36f41d0dd1e8"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04697.png",
+      "sha256": "6454bcb0106ce3ae5b872e6cd3cd704c9c8335c5dade676773c071d423377b87"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01577.png",
+      "sha256": "5644cae52c196d8e19b975ed6332ad53794d65d53abfe273095c7f57adcef2d2"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09422.png",
+      "sha256": "05b289242bb7408acd21c0292a34363212dde574821c4e059e1bc0798116cf49"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03173.png",
+      "sha256": "91667a9bf3174e71e925d0c5608bf6450a2987b1d4355d9208a98491fe62dc22"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01793.png",
+      "sha256": "98e7cfd73f558dc027ba3b340b921850d668f0c7b3c0070b7e6141a9f86b8e52"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01290.png",
+      "sha256": "897bd6299e798d95457bf8d1758d715e175d451e371264ca57065f74badebc45"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06349.png",
+      "sha256": "fcdfaf347b4bbdf84bbe825020cd56f494914072b6455024ddb52a304276743a"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06725.png",
+      "sha256": "e6cf0a8f599bcbb24d1eea708df3c89d944444c912b76ca1dbca854692bc4a49"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03180.png",
+      "sha256": "e23de124195dca2fef00718139188edf61d723d6a31af5a596599bdac3d46434"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07602.png",
+      "sha256": "dc502f40bb626fdfc0521130a79e93243c6cb327c9fb1cdceb799534e619f88c"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02726.png",
+      "sha256": "190fe56f735c070e197a012ae89688892ba43b5695382b020f6c2c38a73412fc"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06142.png",
+      "sha256": "c9bf051751fd3060b07fd1b1749d4d43fee3209fccf4af66d8d849031f39ab34"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06071.png",
+      "sha256": "e2a0ab4cbcd85d0c784b4922f8db496592e42c16bda95ee5dbbc95d3556cf937"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03965.png",
+      "sha256": "fc6873dc9e77000205cf6b4743ca21c2f5a56a50c505c2bf8fd821969577e4d5"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03462.png",
+      "sha256": "c6e5595b7a9810f7c18deda311d271c770c9a7ece6e227633ca8601fe3684503"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06440.png",
+      "sha256": "b59be7fb08018b8e421b737410897bd89db61f3501ae7fe198e6ab50668dbbad"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04890.png",
+      "sha256": "68f088063aa8a35f09ad3aaa7b10ea51adedb956d606f158ae8ab5076756af34"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05312.png",
+      "sha256": "6abd33d1793c90b0235f22fd31380065b4826b55c07b0d413ec3ba5c41c4e0d7"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06974.png",
+      "sha256": "d77fb531c1b313f23b97cd9ef96d93461e58be1608191faed0f4adf06c625da2"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09144.png",
+      "sha256": "892f573ee12401931f70a885b52ec600a5d3ef292d4118c9e08858669153aa83"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02400.png",
+      "sha256": "c17508a3d3e36164b319ff1b1f881f06c6dd0d8ed0c31218d7891992bc88f034"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01358.png",
+      "sha256": "1769c98d86da4da50b67918bd4a5adafce45b6e7a6de3b20771b415dba23dfa7"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04085.png",
+      "sha256": "f20a864482f553ec85484f97b9819514c86db1bab8bcb033c280237f490c3da8"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05944.png",
+      "sha256": "f49ece1b1bfabf66017fb68d6a356baecdbad4b7627154eee0d81a2b59b389d4"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08396.png",
+      "sha256": "bdaca6a83fa567c28f8a72ef22d5045c28e0e7d37fde2b7cf46aa5e60fdfed76"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09680.png",
+      "sha256": "880fdac61799872e7fec3cea20e8501b33693289750aeacebcdd9fef514f8eb3"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09373.png",
+      "sha256": "a1548dc72d628d175bd4954970d8b8924a57cfada092a7d59efe6e2254d5bb57"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03264.png",
+      "sha256": "2e5315aa29fc3425e5a07e474cba6911e71e37837db3edfa36b58c8011a8b363"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09568.png",
+      "sha256": "2b60b074e9e4dd389789ef202819940907d8f6b73e9cc76a50afc9c601278a1a"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01216.png",
+      "sha256": "2b846de94f7b71f64e146b0a7cbbe4dc30b27b23741890e50cbd01cda820175b"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00270.png",
+      "sha256": "a1f6256857271286d3cd40247963751448518ec71929248100cbe3e86bbb0197"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02681.png",
+      "sha256": "a43dd657c7b15b47bcba01c508f118e3a386ccd7687696656d96e1e9c3c190c8"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01303.png",
+      "sha256": "cb0c243a7b9305c20144a57737e654dbc3870c5f10bb7ae0992d6c2773c12fc0"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09310.png",
+      "sha256": "b46554f9150d6cf4324ea839485a51cea54d9774e61b3efccc83f54982168562"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09071.png",
+      "sha256": "899137bd144290af279fde05abb5ccaf1e7654a96f9670c3c0728c8a1d152c6d"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06483.png",
+      "sha256": "eb77eca101d28658de80b9d9eae0cc1f45be66c90e3019ba59aac96f0260acd9"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03792.png",
+      "sha256": "0e8b42753c0238e33a9e68ec05184268cf70b146431d3f8cbb5ee7c8612b0926"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07848.png",
+      "sha256": "8e46f43ca6bae5d28687d45bf9100afebec42f0d3eff128f51d03a454257bea4"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02460.png",
+      "sha256": "6b1793bb5beb3f7c9fedc5c8e0eb0bd105c5675f9724de537e7a71f8e2ae1018"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07257.png",
+      "sha256": "18d9fc82e57b9b4703c80644f28e4b870acbce983b79d77002b5e1f38360c759"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02734.png",
+      "sha256": "8c3a9019a99b04209d474f014c52e49fa8445f8c90e4dc8a67a5cd8e2b3da311"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09440.png",
+      "sha256": "0efee741e7d89bc806cd0b879f20eb488f09332d025f3d2e0cd2030837281bc0"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09760.png",
+      "sha256": "6f69c295238d5d3ba6cde75a42883fb6f5ae94d5a6f0c239dcd88e611e602902"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09556.png",
+      "sha256": "9e8a6a4bd30cbb5237a15b95cde56bd3e1f3ed8ae44d25acdbf427fc0c25a330"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05607.png",
+      "sha256": "adcd456719f312becd40543a03f1f1d2adbe4d4af7e6e3c2356cfc2a154e191e"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09925.png",
+      "sha256": "e4a86c49d309ac3180cfd4b38b96713dec9e51cec1c5b8415fee91850e0befbd"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08862.png",
+      "sha256": "67b3dd2b0bd0d3aec96da9b7cd40a788f0471a042f36707509048537c72e6d48"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07278.png",
+      "sha256": "db2c0e70c6a4f823086b76a197ceb69fd86a4f2d3da9c326702f02ee221cf23f"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06217.png",
+      "sha256": "fe037a6304301fb6d419b284224c6d4505e37b2ef3905b2fa35ca89cb0f488e2"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06044.png",
+      "sha256": "47482a79218b42d16cb25825639f9251817e059e660873a0db15437b6c3a2d56"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04069.png",
+      "sha256": "dc5a2e5981ea41aad394e433f57cf1897b2e5eb5de3ce226ece4deab05ca6ac6"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01149.png",
+      "sha256": "4e456e3b99cd86762553ec93f15faf95c062f27321b0a80160c61302ee78cc84"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04005.png",
+      "sha256": "ff2cc2b05bd28d63f8828aea7cb4df93e3e60e6b13937f50af69d0dbcd562189"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01840.png",
+      "sha256": "49a520b5e2329346622bc055399a91c73ab67d10d65fcc31f05efb277dbe0662"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01696.png",
+      "sha256": "bcd41952eb7fb881fd5ab2a74852f30635f272027e64c3ce63a0e01c7e51b4d2"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02121.png",
+      "sha256": "83c7e2895b7ca56e52b4957cafa5fe7857a5986e8567f4238bc5d92dcf9e52ab"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04772.png",
+      "sha256": "3a59aa0173709f4ea480b920d6042ecb5e50d49cb2269782a4a058e9abd1f91e"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09746.png",
+      "sha256": "1a04e25fe1a26dcd6bb310b9b4898250f764a5c01f4ad51d5583a7ee176c379c"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03699.png",
+      "sha256": "44ba0793031b97abc8416eed736d57c4af90a0d5de693e79fb96d27cdba436b4"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01459.png",
+      "sha256": "688f291e09ff6fd1d312aa2124149f953bea397d6a76052546eec71c2192155c"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06474.png",
+      "sha256": "fe7f234753c7eb4c0e48d56ab4f901f972c911cb5ba30125a0318259f9cf6c59"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06921.png",
+      "sha256": "a40fb4e69c977b82f31989be898b61328c5b1dafc1517779bb77a076cc537fcc"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06992.png",
+      "sha256": "56a71bab2ee4ef0781fc1ae7c8cb8230b85d8142ca6092e5b3cca1e9154f04d4"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00524.png",
+      "sha256": "9927b2764ac7a4dce5e6a62499e45dd2fbe4b995c8ffa539695945f63e6e493d"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06574.png",
+      "sha256": "1ca450183165a1d2e9ed93eb6521b6f25a7d1b1155d93f05001e9e05cc09b1ea"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03450.png",
+      "sha256": "d2a6a9e814c47daf1404d22392f5c01b8559c9176965d3247b406c4eb6d53782"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08299.png",
+      "sha256": "0ccb72d09080a68fe24a9c2743ae8b46cd757024e15cea4fa9122b0c97548e3f"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00656.png",
+      "sha256": "a942fbf4921f1723497ac619fe0dc813c10cfa2ecd34d11653f95ef91cf2ca0e"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08418.png",
+      "sha256": "6d7682e6052e74df39b199a6c960e8e985612012c91db28c378a5cd7a5ed8925"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08325.png",
+      "sha256": "4aafa805ef4887899e217ae2612f5eff15bc9689781c39f85478d1cfb57f3376"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03489.png",
+      "sha256": "c4f3697d4d7a5dbf2ebcd11a697bb480b4afbf23325b2c03343f43772c277f8a"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09856.png",
+      "sha256": "eaf128e06cb9bd42fbb5fa44e64c2f4a9cf4b0debd9378f0093f2ab92364ffde"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07438.png",
+      "sha256": "7b379371c0ae6542398c47b19f3e7f9b8e9b05de2226d167f3ed91310c20c1c9"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04513.png",
+      "sha256": "fccc44ff50279a1c3a0ccc8048e9cbc5ff90516aafb0af9e6eb0fc21243ab76e"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02324.png",
+      "sha256": "e6f66637343f0ea06a555ad70038354c3c31ec628936ab0489acdbe482fc5465"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04285.png",
+      "sha256": "de66d31a0e98e196f651f2926eba04e9a7141f0e36949f23e892b5263beca527"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05780.png",
+      "sha256": "c621006d262b6bb6e22f68ea5d99f600accb5ef8defe4e0469295e4c0e23db24"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08321.png",
+      "sha256": "ccfc2cd2649d8e35215ea7340df898d12f6418525994bb55597b342325fcd364"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03275.png",
+      "sha256": "0eb396d7161e3eee48a63a7f6756c96b593f6506d29805fd76658340c4daba79"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03451.png",
+      "sha256": "0aea6fc377fa84a7e7fa18e2c8ef3430e21f42ef9f4d5a0a84926f25229f5abe"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07005.png",
+      "sha256": "e3a77509df172093ed05184596ed94016d959f95d7d60b30981b7d58f8b121cd"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02715.png",
+      "sha256": "1d72c40a4c00e203af27253add6672314d17e1e533c23bbb08eda3ca8a1bbfb0"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05859.png",
+      "sha256": "4b41d1ef414cda4e828b8d5f8e97e3e9e9fc1dddd7790126d389aafbac4b0836"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03724.png",
+      "sha256": "8d03a2bdf891dfbfb33bde1575ec521649db7d14e09b9561289d70558ebe0e43"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07320.png",
+      "sha256": "e89b6f519cfddfa2aac7371b197efaf2687c31afeba9b5d2e24a0feed04ba709"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06820.png",
+      "sha256": "c377c2711209b2cf32c5ffa600e1ce5b2e8bd813c3f9706c6274498f63d08a1e"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01743.png",
+      "sha256": "ee63ed6f5c543a7bf8453aca4ea48aea8dee0007de1df5ea07253d93451851e9"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06889.png",
+      "sha256": "ae2ef7e69a20bd4deca00fb37d47a3e6998571b061ad65969e4fe6838f7ba395"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08152.png",
+      "sha256": "70f19288474571146fc4f8cc8803993845249bd16182c00d0697861a3a5fb127"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03167.png",
+      "sha256": "c304dd6884032b0a4e4a115d8d266542bdedbea0c197d4514f8c07b993b25080"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01542.png",
+      "sha256": "f173994b59f1dfdfa1a7ac078b84533694dfe14884104923c979fc7feed36493"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02918.png",
+      "sha256": "eb23ff00026409ed4ad230cab9c1ccb3470eb783c278ffe20ccc36b6b9c5892c"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00388.png",
+      "sha256": "31ea8de9701924aad785d46838222eb6546e081a778ee7830197c9624080506d"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01833.png",
+      "sha256": "b53e440d4e77eb700643ccf1903abed57328d2b738ebbf4619968feb8c7157b5"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09658.png",
+      "sha256": "9f01ecb0b9a2d162e515df6a29db2d8b3c7f0de155ae58e57ca6532efbfbdf00"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06769.png",
+      "sha256": "0f146f80b2bd383a8f79f9e33aeb910e57f8174a1e005358d729c1d3efd4f238"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03142.png",
+      "sha256": "9f80ba0df9ccc862f9937e42662a7b16ffb3c02bf99193120055b2e28d9926e7"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07236.png",
+      "sha256": "422e72d567b423c008e19484533626bade20ce29cd4b5551de713cf348377bc5"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04766.png",
+      "sha256": "149d96937fdce51bef00164e27ca4bbb1adf6ce080ed7321b3c2180889d3d70a"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07749.png",
+      "sha256": "4fb5f19a480b4a70a630ee9024cb03d0a1ad60c3b51f1ea40f0ce9ab407325e2"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06674.png",
+      "sha256": "cad46258a5dd35ec1e677f4d726ed32669d5d4eb264bd862048a49c30fc8781a"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08945.png",
+      "sha256": "cca126a4cc01c2c866b8d7f26c68fd208077f60c75228951a597ca09cb90269a"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01685.png",
+      "sha256": "28c15207530b89101eb13334fcf32c72bffe5c9f332ab82e2e62abc630e8462d"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06722.png",
+      "sha256": "c1870874f8cddbb70e605083d585bf3c6f20094e7ba4192b59f2ac10f3eb8a18"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01500.png",
+      "sha256": "48f08948569e4a1d9ab9fdf623727811b1d226e90fb70059e20d3d6eac9c90a3"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05393.png",
+      "sha256": "7bc265ffca7422a0a8df03282a55d534893d622b4b41e2b1fe9b904064f0d9f4"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00296.png",
+      "sha256": "3400ae8ec1e9cc59104350cf000d90d1402b2a6624a2fcc6b671794af760c666"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02611.png",
+      "sha256": "8c0608de96fa1730d072a884d720dba65176c70b1c1ed523e71d46074bac2f75"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06568.png",
+      "sha256": "c1cfb9411824ac1e8b8c78f7ee65506124b90cc2b64381a53442ea96ca7d69a5"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_09123.png",
+      "sha256": "47d5ac68a66c505bff697178f3ea2ff7ca679a96ff453ee9aa65f70bdcd4371f"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02515.png",
+      "sha256": "2c20afaaad7e8dab652b69db6967c5b94694291f8ee06d1e0baa3d2ad62a01f2"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06197.png",
+      "sha256": "15047dfd886eee4a50a6fdfe373000e16c99b27bf941a76ee8319c396da2c194"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02676.png",
+      "sha256": "ef29a26d345eca4d1860331551b1e423d1e20575aa7907da3213ac21e3e29ad2"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08264.png",
+      "sha256": "10fdfe5ffdb7c1fb5b8c1d14c1fc6e008691da7eb3b3f61df3883ce1d82a0419"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00023.png",
+      "sha256": "8167a00efbf5716c49f4e7b7f2053efad35292e04371f6ed3be04237f07cce10"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06664.png",
+      "sha256": "e41d3a5b9383f1ce9444d71e370bb58ab22f4fa96ef3f2eff9213a43fd1c4053"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01219.png",
+      "sha256": "4a2143c77de20b5fae50f7b1a275240eb8bd5307641fbea1e2bd666107bd18c1"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03416.png",
+      "sha256": "cc989a179373b09b7b3a4643ce236eb6cfaaca346c9ccba7e00a2cc5c26fcfc8"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02500.png",
+      "sha256": "3fb7958fa3674ce90a85d732b6361829c082b80226367ef827e95209a5ac9be0"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_05325.png",
+      "sha256": "f19cd9956d695ca530aab0ccd8fb8e7e214689717245c353db5d9a01e053c7b0"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06293.png",
+      "sha256": "b1c73041fe5d3a73baf1d29d7ad32366a443b868fa8bc48b7a10e8c80b0847d6"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07069.png",
+      "sha256": "4efc6de6d13fcc88c7f0fb785d7f5492def4759dbafa4b5cdd235b308c3cb717"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00247.png",
+      "sha256": "0d6a3b37f2a523b880562df0232845977dd28576fc9d5b542125f63ce4f96d5b"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_03779.png",
+      "sha256": "0222b8c0e44059ad2ce5213092e017e1db2756e37d5c5e44587a77bbc4ca5985"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02278.png",
+      "sha256": "6efde4a8bd2e2476cf7e4ddfff22d82e7e6a5b30d216653acb9e2a18503f2e0c"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07062.png",
+      "sha256": "0a6044d412a6b45c1d111596d8a37385672ff8990fc4db78dd16cfe7e9ec6b4a"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00073.png",
+      "sha256": "4c1b7376f3b72c9028303e1b7d08a853831149fc3a21567e3716cd61e0e6513e"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01184.png",
+      "sha256": "f873cc88b85d47046e6551a863f837afb188d0a130c87fbe5495defdb6fb09d2"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00918.png",
+      "sha256": "aa8f9528caec975623be672dd00bea1bca9e89fc60555b461d1b10f2def36548"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04764.png",
+      "sha256": "fb63eeb3490722fd3c8bead689bdb7e6ab109f0e7d5c8569ab8dc7771e6490ba"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01820.png",
+      "sha256": "c867356ed3f9ea8ec1cf88b0099be4006db89dbbf2d0d20223d02d32e9bdc648"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06432.png",
+      "sha256": "dab662ec62178c5c4581ac6874a0b52398feab2e2e5c053faa38af11ec7956b5"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08448.png",
+      "sha256": "a56a7541bc37c738f3fdd06a52e58474125bcfd55d92917cebf78e6d92e78625"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01668.png",
+      "sha256": "c8201b2448c0ff1f495a87bd3c071ab6c6564de87c96a458e033260707cfd027"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_02487.png",
+      "sha256": "0bba2439360376e9e9bfb5c0eddac991c741d2b555876915885eb33d9dce2fbf"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_06747.png",
+      "sha256": "4d3fef721cb5040e210f9c4258de6da7fe2b98cafff3a54f5e730e32b61ce194"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_07491.png",
+      "sha256": "376b0aeeed2ddde3d4ce901e79d5a8acf7113d006372b2011b78908e5ba54cb6"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08287.png",
+      "sha256": "96d84e2f5152d99f304d084d112eb4ad6719126a18db92ec6886fe31a2cae9be"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00221.png",
+      "sha256": "ae4787d97390be54571b168b7243a72b88c4f3997edf17d52ea84bbdf94610a6"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_00443.png",
+      "sha256": "e67a3c91c68ba97aaf2e83430f3767f10a5ff70a275d098d60213bf863838df9"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01037.png",
+      "sha256": "f4db5bb4775f4e129d979a7f7efdba4aa41359bf40ceebc256d910b7fc200117"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_01841.png",
+      "sha256": "1c08aaa43d76da8e254277222d927dc1dea3aed6783ee70183756c5df6204826"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_08430.png",
+      "sha256": "341db46a1271daedb345dfbbfb654037fa93ded3dde67cbc13d456feca5a5e82"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_test/image_04612.png",
+      "sha256": "fec06509c413a74cfc4053c2b4f1e2a57232d0785e9535fcb8dae4e0ebb2085e"
+    }
+  ],
+  "seed": 20261109,
+  "samples_per_timestep_bin": 128,
+  "timestep_ranges": [
+    [
+      0,
+      250
+    ],
+    [
+      250,
+      500
+    ],
+    [
+      500,
+      750
+    ],
+    [
+      750,
+      1000
+    ]
+  ],
+  "noise_bank_sha256": "099fe996eb0d9265d1ec9c5ea9d5930040b2f72ee754454de83d70c8b5d47be0",
+  "timestep_samples_by_bin": [
+    [
+      159,
+      117,
+      41,
+      127,
+      59,
+      159,
+      130,
+      162,
+      108,
+      24,
+      130,
+      67,
+      103,
+      247,
+      71,
+      128,
+      102,
+      157,
+      25,
+      159,
+      154,
+      2,
+      38,
+      60,
+      116,
+      37,
+      194,
+      137,
+      165,
+      191,
+      208,
+      198,
+      56,
+      2,
+      6,
+      215,
+      107,
+      14,
+      222,
+      246,
+      20,
+      47,
+      8,
+      131,
+      210,
+      141,
+      208,
+      216,
+      146,
+      18,
+      180,
+      188,
+      205,
+      223,
+      225,
+      49,
+      187,
+      98,
+      216,
+      211,
+      138,
+      194,
+      152,
+      231,
+      246,
+      135,
+      121,
+      238,
+      38,
+      19,
+      127,
+      122,
+      32,
+      219,
+      83,
+      111,
+      159,
+      61,
+      109,
+      82,
+      235,
+      53,
+      113,
+      219,
+      182,
+      103,
+      190,
+      160,
+      23,
+      4,
+      85,
+      90,
+      149,
+      134,
+      204,
+      39,
+      162,
+      157,
+      81,
+      103,
+      43,
+      17,
+      188,
+      9,
+      171,
+      111,
+      67,
+      9,
+      213,
+      213,
+      128,
+      243,
+      43,
+      13,
+      21,
+      21,
+      110,
+      10,
+      198,
+      35,
+      8,
+      240,
+      126,
+      72,
+      2,
+      27,
+      160,
+      12
+    ],
+    [
+      346,
+      376,
+      460,
+      402,
+      346,
+      452,
+      467,
+      260,
+      293,
+      302,
+      357,
+      382,
+      402,
+      268,
+      310,
+      336,
+      272,
+      416,
+      282,
+      472,
+      291,
+      321,
+      338,
+      454,
+      397,
+      308,
+      301,
+      377,
+      313,
+      261,
+      267,
+      426,
+      414,
+      442,
+      344,
+      253,
+      306,
+      422,
+      460,
+      312,
+      251,
+      262,
+      369,
+      356,
+      471,
+      308,
+      353,
+      475,
+      284,
+      382,
+      400,
+      379,
+      328,
+      286,
+      301,
+      415,
+      380,
+      324,
+      411,
+      401,
+      438,
+      391,
+      344,
+      408,
+      405,
+      315,
+      380,
+      318,
+      302,
+      261,
+      381,
+      259,
+      481,
+      412,
+      452,
+      410,
+      428,
+      266,
+      472,
+      456,
+      334,
+      427,
+      251,
+      406,
+      345,
+      289,
+      324,
+      420,
+      394,
+      414,
+      477,
+      452,
+      412,
+      459,
+      430,
+      329,
+      425,
+      498,
+      439,
+      466,
+      410,
+      457,
+      498,
+      299,
+      441,
+      424,
+      255,
+      447,
+      353,
+      273,
+      381,
+      494,
+      347,
+      297,
+      428,
+      293,
+      263,
+      290,
+      412,
+      408,
+      463,
+      475,
+      330,
+      454,
+      345,
+      452,
+      268,
+      494
+    ],
+    [
+      665,
+      534,
+      731,
+      693,
+      525,
+      601,
+      582,
+      599,
+      558,
+      734,
+      573,
+      525,
+      671,
+      730,
+      519,
+      651,
+      651,
+      680,
+      520,
+      719,
+      655,
+      739,
+      659,
+      588,
+      741,
+      553,
+      672,
+      710,
+      626,
+      726,
+      602,
+      600,
+      522,
+      723,
+      628,
+      722,
+      719,
+      589,
+      660,
+      673,
+      510,
+      527,
+      710,
+      622,
+      646,
+      653,
+      515,
+      709,
+      696,
+      507,
+      507,
+      632,
+      533,
+      693,
+      662,
+      655,
+      740,
+      710,
+      539,
+      703,
+      514,
+      682,
+      560,
+      544,
+      530,
+      604,
+      745,
+      667,
+      598,
+      534,
+      746,
+      557,
+      668,
+      703,
+      688,
+      536,
+      626,
+      575,
+      540,
+      588,
+      710,
+      552,
+      694,
+      699,
+      701,
+      720,
+      701,
+      680,
+      558,
+      621,
+      717,
+      748,
+      651,
+      582,
+      738,
+      615,
+      641,
+      724,
+      647,
+      546,
+      714,
+      695,
+      571,
+      719,
+      570,
+      604,
+      642,
+      610,
+      590,
+      517,
+      518,
+      736,
+      630,
+      562,
+      543,
+      564,
+      544,
+      554,
+      683,
+      551,
+      626,
+      533,
+      581,
+      641,
+      515,
+      728,
+      645,
+      622
+    ],
+    [
+      764,
+      827,
+      766,
+      882,
+      976,
+      869,
+      904,
+      948,
+      870,
+      767,
+      953,
+      990,
+      956,
+      773,
+      944,
+      794,
+      909,
+      907,
+      771,
+      947,
+      825,
+      836,
+      752,
+      858,
+      934,
+      940,
+      866,
+      985,
+      804,
+      819,
+      783,
+      972,
+      885,
+      983,
+      779,
+      966,
+      906,
+      802,
+      862,
+      857,
+      805,
+      812,
+      864,
+      952,
+      903,
+      922,
+      928,
+      892,
+      785,
+      845,
+      999,
+      807,
+      876,
+      762,
+      765,
+      754,
+      936,
+      792,
+      892,
+      887,
+      762,
+      838,
+      886,
+      928,
+      813,
+      900,
+      807,
+      970,
+      948,
+      980,
+      929,
+      843,
+      804,
+      866,
+      909,
+      756,
+      951,
+      932,
+      903,
+      750,
+      804,
+      907,
+      760,
+      942,
+      980,
+      946,
+      854,
+      858,
+      843,
+      806,
+      926,
+      898,
+      764,
+      888,
+      988,
+      900,
+      980,
+      915,
+      884,
+      809,
+      925,
+      786,
+      952,
+      800,
+      809,
+      955,
+      766,
+      775,
+      951,
+      926,
+      855,
+      879,
+      763,
+      782,
+      896,
+      911,
+      849,
+      925,
+      913,
+      793,
+      755,
+      825,
+      962,
+      971,
+      780,
+      832,
+      948,
+      809
+    ]
+  ],
+  "schedule_config": {
+    "num_train_timesteps": 1000,
+    "beta_start": 0.0001,
+    "beta_end": 0.02,
+    "beta_schedule": "linear",
+    "trained_betas": null,
+    "variance_type": "fixed_large",
+    "clip_sample": true,
+    "prediction_type": "epsilon",
+    "thresholding": false,
+    "dynamic_thresholding_ratio": 0.995,
+    "clip_sample_range": 1.0,
+    "sample_max_value": 1.0,
+    "_class_name": "DDPMScheduler",
+    "_diffusers_version": "0.1.1"
+  },
+  "script_sha256": "4f61bb354075bf747c70a46c325fea5d9ab4f73b00408694a2d96170d0ace832",
+  "model_checkpoint_paths": {
+    "ema_raw": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/assets/ema_converted_base/diffusion_pytorch_model.bin",
+    "branch_0": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_00/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+    "branch_1": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_01/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+    "branch_2": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_02/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+    "branch_3": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_03/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+    "ema_equal": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/evaluation/ema_deme_equal_p50/merge_equal/diffusion_pytorch_model.bin",
+    "nonema_raw": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/model/google-ddpm-cifar10-32-267b167/diffusion_pytorch_model.safetensors",
+    "nonema_equal": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/final_merge/diffusion_pytorch_model.bin",
+    "ema_scale_0.5": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/merge_models/ema_scale_0p5/diffusion_pytorch_model.bin"
+  },
+  "model_checkpoint_hashes": {
+    "ema_raw": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+    "branch_0": "80a563ec6f3d8cfb7746b87acbe7ddbc2562396af324dd7929d5213c32d4c0b5",
+    "branch_1": "ab8671905adb797d91cae373296444367559a7ba69013fe52907d7e049ad635d",
+    "branch_2": "5490ac591e1cae49cd56cd1675a78e193cb52c58424874521548db2aaca4716e",
+    "branch_3": "2339d4e543470ef71143494ae528e13484cf1576744d9642d268f9aa6305d3b5",
+    "ema_equal": "6d2029a1893c694d1a46e19548cf636a576dda27b2f64122766afcfe780d91b1",
+    "nonema_raw": "1558dbe3fb093b0857d473e376b711eeda1b186c557be5e85b3a56300cd49f0f",
+    "nonema_equal": "3dc80ee8d85a2c3ff2ab859ce2695836684794f3a01731e531291c46612b206f",
+    "ema_scale_0.5": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2"
+  },
+  "group_mse": {
+    "ema_raw": [
+      {
+        "timestep_range": [
+          0,
+          250
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.10444527927029412,
+        "std_across_examples": 0.10373437789936481,
+        "standard_error": 0.009168910256851097
+      },
+      {
+        "timestep_range": [
+          250,
+          500
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.017509185621747747,
+        "std_across_examples": 0.009345864998621629,
+        "standard_error": 0.0008260655645724196
+      },
+      {
+        "timestep_range": [
+          500,
+          750
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.0030902280809641525,
+        "std_across_examples": 0.002395837759650489,
+        "standard_error": 0.0002117641408089558
+      },
+      {
+        "timestep_range": [
+          750,
+          1000
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.00021434934884823065,
+        "std_across_examples": 0.00025720051766708375,
+        "standard_error": 2.2733528770885666e-05
+      }
+    ],
+    "branch_0": [
+      {
+        "timestep_range": [
+          0,
+          250
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.10448838328375132,
+        "std_across_examples": 0.10338685257306979,
+        "standard_error": 0.009138193067493937
+      },
+      {
+        "timestep_range": [
+          250,
+          500
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.01747004008575459,
+        "std_across_examples": 0.009253162135718454,
+        "standard_error": 0.0008178717116981394
+      },
+      {
+        "timestep_range": [
+          500,
+          750
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.0030964320594648598,
+        "std_across_examples": 0.0023982383485013172,
+        "standard_error": 0.00021197632489086348
+      },
+      {
+        "timestep_range": [
+          750,
+          1000
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.00021126693535933327,
+        "std_across_examples": 0.0002545124247625175,
+        "standard_error": 2.249593268072589e-05
+      }
+    ],
+    "branch_1": [
+      {
+        "timestep_range": [
+          0,
+          250
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.10445810997043736,
+        "std_across_examples": 0.10386990105939396,
+        "standard_error": 0.009180888925034153
+      },
+      {
+        "timestep_range": [
+          250,
+          500
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.01743422663275851,
+        "std_across_examples": 0.009273727734543121,
+        "standard_error": 0.00081968947099665
+      },
+      {
+        "timestep_range": [
+          500,
+          750
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.0030948639538337375,
+        "std_across_examples": 0.0023982152600562205,
+        "standard_error": 0.00021197428414135162
+      },
+      {
+        "timestep_range": [
+          750,
+          1000
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.00021043792998653998,
+        "std_across_examples": 0.0002536120715419911,
+        "standard_error": 2.2416351947263715e-05
+      }
+    ],
+    "branch_2": [
+      {
+        "timestep_range": [
+          0,
+          250
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.10440629703225568,
+        "std_across_examples": 0.10379038108966485,
+        "standard_error": 0.009173860286304751
+      },
+      {
+        "timestep_range": [
+          250,
+          500
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.0173957470615278,
+        "std_across_examples": 0.009073926250561545,
+        "standard_error": 0.0008020293479698364
+      },
+      {
+        "timestep_range": [
+          500,
+          750
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.003093674476531305,
+        "std_across_examples": 0.002402955355140814,
+        "standard_error": 0.00021239325331357474
+      },
+      {
+        "timestep_range": [
+          750,
+          1000
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.00021066028723737418,
+        "std_across_examples": 0.00025487744282456,
+        "standard_error": 2.2528196024091614e-05
+      }
+    ],
+    "branch_3": [
+      {
+        "timestep_range": [
+          0,
+          250
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.10446707021765178,
+        "std_across_examples": 0.10375858195995465,
+        "standard_error": 0.009171049613773012
+      },
+      {
+        "timestep_range": [
+          250,
+          500
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.017425721303879982,
+        "std_across_examples": 0.00915376857765909,
+        "standard_error": 0.000809086479334385
+      },
+      {
+        "timestep_range": [
+          500,
+          750
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.0031001926842009198,
+        "std_across_examples": 0.0024139800042538243,
+        "standard_error": 0.00021336770383207623
+      },
+      {
+        "timestep_range": [
+          750,
+          1000
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.00021004871084784327,
+        "std_across_examples": 0.00025507022357437736,
+        "standard_error": 2.2545235596026376e-05
+      }
+    ],
+    "ema_equal": [
+      {
+        "timestep_range": [
+          0,
+          250
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.10437730615376495,
+        "std_across_examples": 0.10370148427711044,
+        "standard_error": 0.009166002843931867
+      },
+      {
+        "timestep_range": [
+          250,
+          500
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.017470004055212485,
+        "std_across_examples": 0.009276059142524043,
+        "standard_error": 0.0008198955402957777
+      },
+      {
+        "timestep_range": [
+          500,
+          750
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.0030911132139408437,
+        "std_across_examples": 0.0023976057311084977,
+        "standard_error": 0.00021192040888481857
+      },
+      {
+        "timestep_range": [
+          750,
+          1000
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.00021181438669515273,
+        "std_across_examples": 0.0002551190269187894,
+        "standard_error": 2.2549549242998667e-05
+      }
+    ],
+    "nonema_raw": [
+      {
+        "timestep_range": [
+          0,
+          250
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.1053789256257005,
+        "std_across_examples": 0.10445181638438232,
+        "standard_error": 0.009232323459081109
+      },
+      {
+        "timestep_range": [
+          250,
+          500
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.017579370440216735,
+        "std_across_examples": 0.009311034674453062,
+        "standard_error": 0.0008229869697711047
+      },
+      {
+        "timestep_range": [
+          500,
+          750
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.0031145527393618977,
+        "std_across_examples": 0.0023951695856718786,
+        "standard_error": 0.00021170508201504481
+      },
+      {
+        "timestep_range": [
+          750,
+          1000
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.00025137566665023314,
+        "std_across_examples": 0.0002773430271749803,
+        "standard_error": 2.4513891903779186e-05
+      }
+    ],
+    "nonema_equal": [
+      {
+        "timestep_range": [
+          0,
+          250
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.10457210292224772,
+        "std_across_examples": 0.10386090322680083,
+        "standard_error": 0.00918009362147883
+      },
+      {
+        "timestep_range": [
+          250,
+          500
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.017443518696381943,
+        "std_across_examples": 0.009212971211116663,
+        "standard_error": 0.0008143193022821289
+      },
+      {
+        "timestep_range": [
+          500,
+          750
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.0030968678207727862,
+        "std_across_examples": 0.0023917658916713497,
+        "standard_error": 0.00021140423512643758
+      },
+      {
+        "timestep_range": [
+          750,
+          1000
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.00022331620282045606,
+        "std_across_examples": 0.0002636482170105763,
+        "standard_error": 2.330343026199012e-05
+      }
+    ],
+    "ema_scale_0.5": [
+      {
+        "timestep_range": [
+          0,
+          250
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.10438451210211497,
+        "std_across_examples": 0.1036847304010518,
+        "standard_error": 0.009164521996510338
+      },
+      {
+        "timestep_range": [
+          250,
+          500
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.01750394853661419,
+        "std_across_examples": 0.009334371024313885,
+        "standard_error": 0.0008250496311754459
+      },
+      {
+        "timestep_range": [
+          500,
+          750
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.0030949505768376184,
+        "std_across_examples": 0.0023946831224712765,
+        "standard_error": 0.0002116620843365519
+      },
+      {
+        "timestep_range": [
+          750,
+          1000
+        ],
+        "sample_count": 128,
+        "mean_noise_prediction_mse": 0.0002185707689790206,
+        "std_across_examples": 0.00025671537165746665,
+        "standard_error": 2.2690647516727436e-05
+      }
+    ]
+  },
+  "gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+  "gpu_before": {
+    "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+    "name": "Tesla V100-SXM2-32GB",
+    "used_mib": 27538,
+    "free_mib": 4955,
+    "utilization_percent": 0
+  },
+  "gpu_after": {
+    "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+    "name": "Tesla V100-SXM2-32GB",
+    "used_mib": 27988,
+    "free_mib": 4505,
+    "utilization_percent": 23
+  },
+  "interpretation_limit": "Noise-prediction MSE is a local denoising diagnostic, not a substitute for generated-sample FID."
+}

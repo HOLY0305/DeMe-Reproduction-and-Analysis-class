@@ -1,0 +1,3 @@
+Working directory: /raid/huanghonglin/workspace/Generative
+Command: /raid/huanghonglin/workspace/Generative/P06_20261020_01/env/bin/python -u deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/code/run_gate_diagnostic.py
+The script sets CUDA_VISIBLE_DEVICES to the authorized UUID and points PYTHONPATH at the P06 patched source.

@@ -1,0 +1,83 @@
+{
+  "protocol_id": "P17_POSTMERGE_FOUR_EXPERT_KD_AB_V1",
+  "frozen_at": "2026-11-18",
+  "purpose": "isolated effect of timestep-routed four P10 experts as KD on postmerge DeMe student",
+  "project_root": "/raid/huanghonglin/workspace/Generative",
+  "output_root_relative": "deliverables/DEME_POSTMERGE_KD_AB_P17_20261118",
+  "authorized_gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+  "student": {
+    "relative_path": "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/merge_models/ema_scale_0p5/diffusion_pytorch_model.bin",
+    "sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+    "historical_p50_fid_50k": 5.4089827665
+  },
+  "teacher": {
+    "source": "P10 VainF EMA Full DeMe checkpoint-20000 EMA models",
+    "route_bin_edges": [0, 250, 500, 750, 1000],
+    "all_bins_enabled": true,
+    "selection_from_p16_gate": false,
+    "branch_sha256": [
+      "80a563ec6f3d8cfb7746b87acbe7ddbc2562396af324dd7929d5213c32d4c0b5",
+      "ab8671905adb797d91cae373296444367559a7ba69013fe52907d7e049ad635d",
+      "5490ac591e1cae49cd56cd1675a78e193cb52c58424874521548db2aaca4716e",
+      "2339d4e543470ef71143494ae528e13484cf1576744d9642d268f9aa6305d3b5"
+    ]
+  },
+  "p16_context": {
+    "gate_status": "FAIL",
+    "active_bins": [3],
+    "gate_sha256": "ec51608f41416a91629b133977f3f7977fdc01651783c4c7ea0730b69b86193c",
+    "gate_is_not_required_for_training": true
+  },
+  "training": {
+    "variant_A": "epsilon_MSE_only",
+    "variant_B": "epsilon_MSE_plus_0.25_full_four_teacher_epsilon_KD",
+    "updates_each": 2000,
+    "seed": 20261118,
+    "dataset": "CIFAR10_train",
+    "input_index_stream_seed": 20261121,
+    "timestep_batch_seed_rule": "20261122 + microbatch_index",
+    "epsilon_batch_seed_rule": "20261123 + microbatch_index",
+    "microbatch": 16,
+    "gradient_accumulation": 4,
+    "effective_batch": 64,
+    "input_microbatches_each": 8000,
+    "inputs_each": 128000,
+    "lr": 0.00002,
+    "scheduler": "cosine",
+    "warmup_optimizer_updates": 100,
+    "optimizer": "AdamW",
+    "betas": [0.95, 0.999],
+    "eps": 1e-8,
+    "weight_decay": 1e-6,
+    "prediction_type": "epsilon",
+    "noise_scheduler": "P10 DDPM 1000-step linear beta",
+    "full_unet_and_nine_projection_trainable": true,
+    "kd_lambda": 0.25,
+    "ema_shadow": false,
+    "precision": "fp32",
+    "checkpoint_to_evaluate": 2000,
+    "fallback_only_before_formal_if_oom": {"microbatch": 8, "gradient_accumulation": 8},
+    "p16_gate_must_not_interrupt_training": true
+  },
+  "evaluation": {
+    "protocol": "P50 leading DDIM eta=0",
+    "samples_per_model": 50000,
+    "num_batches_per_model": 3125,
+    "batch_size": 16,
+    "noise_seed_rule": "20261024 + batch_index",
+    "fid_reference_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+    "fid_library": "pytorch-fid==0.3.0",
+    "only_two_new_fid_evaluations": true,
+    "historical_baseline_p50_fid": 5.4089827665
+  },
+  "prohibitions": {
+    "no_hyperparameter_search": true,
+    "no_teacher_selection": true,
+    "no_midtraining_fid": true,
+    "no_extra_training_seeds": true,
+    "no_other_algorithms": true,
+    "no_p100": true,
+    "no_modification_of_P10_to_P16": true,
+    "no_auto_followup_stage": true
+  }
+}

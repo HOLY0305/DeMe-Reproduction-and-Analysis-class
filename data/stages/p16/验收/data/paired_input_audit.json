@@ -1,0 +1,15 @@
+{
+  "status": "NOT_APPLICABLE_GATE_FAIL",
+  "reason": "A/B training was not started, so no train input event stream was generated.",
+  "A_event_count": 0,
+  "B_event_count": 0,
+  "A_rolling_sha256": null,
+  "B_rolling_sha256": null,
+  "paired_hash_equal": null,
+  "required_if_run": [
+    "image_indices",
+    "timesteps",
+    "FP32 epsilon tensor bytes",
+    "microbatch/update boundaries"
+  ]
+}

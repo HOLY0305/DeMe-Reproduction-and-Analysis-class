@@ -1,0 +1,38 @@
+{
+  "p8_ema_raw_p50_result.json": {
+    "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_PROTOCOL_STUDY_20261106/\u9a8c\u6536/sampling_probe/ema50k.json",
+    "source_sha256": "210ff6215b89d997d28275e97e4fe1df2b565ce5c9071ce1a81073d727aa9ac8",
+    "copy_sha256": "210ff6215b89d997d28275e97e4fe1df2b565ce5c9071ce1a81073d727aa9ac8",
+    "byte_size": 264140
+  },
+  "p9_ema_raw_p100_result.json": {
+    "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_100STEP_REPRO_20261108/runs/public_ema_ddim100_paired_50k/result.json",
+    "source_sha256": "08fc14da21931b7f801828f5160e8fa4ec68e0f05f9a57894e86c2d8a60269ce",
+    "copy_sha256": "08fc14da21931b7f801828f5160e8fa4ec68e0f05f9a57894e86c2d8a60269ce",
+    "byte_size": 258439
+  },
+  "p10_ema_equal_p50_result.json": {
+    "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/evaluation/ema_deme_equal_p50/result.json",
+    "source_sha256": "8fb791dd8adfb674af3351edb4b39959a7a499e0973083602c079185ffd2335a",
+    "copy_sha256": "8fb791dd8adfb674af3351edb4b39959a7a499e0973083602c079185ffd2335a",
+    "byte_size": 6000
+  },
+  "p10_ema_equal_p50_noise_hashes.json": {
+    "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/evaluation/ema_deme_equal_p50/noise_bank_hashes.json",
+    "source_sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+    "copy_sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+    "byte_size": 248926
+  },
+  "p10_ema_equal_p100_result.json": {
+    "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/evaluation/ema_deme_equal_p100/result.json",
+    "source_sha256": "9dc3d86990d0fce1eb13aec397bc776a0bc8f706412979d7d258e6e1c7c62014",
+    "copy_sha256": "9dc3d86990d0fce1eb13aec397bc776a0bc8f706412979d7d258e6e1c7c62014",
+    "byte_size": 9517
+  },
+  "p10_ema_equal_p100_noise_hashes.json": {
+    "source_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/evaluation/ema_deme_equal_p100/noise_bank_hashes.json",
+    "source_sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+    "copy_sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+    "byte_size": 248926
+  }
+}

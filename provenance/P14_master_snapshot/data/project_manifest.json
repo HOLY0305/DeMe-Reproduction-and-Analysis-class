@@ -1,0 +1,16 @@
+{
+  "archive_created_utc": "2026-11-16T01:57:44.253831+00:00",
+  "archive_root": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_PROJECT_MASTER_ARCHIVE_20261115",
+  "checkpoint_registry_rows": 122,
+  "copied_code_rows": 20,
+  "directional_rows": 3,
+  "evidence_rows": 259,
+  "exploratory_rows": 103,
+  "fid50k_rows": 27,
+  "fid_event_rows": 133,
+  "historical_limit": "P0-P4 precise per-stage source records are incomplete; no retrospective reconstruction is asserted. P05/P06/P06G/P06R/P0-pilot evidence survives; P7-P13 have detailed reports and structured raw outputs.",
+  "project": "DeMe project archive P0-P13",
+  "provenance_policy": "Primary values are read from JSON/state/config files where available; historical narrative is preserved as narrative evidence only. Null means not recorded.",
+  "training_or_fid_started_by_archive_builder": false,
+  "workspace_root": "/raid/huanghonglin/workspace/Generative"
+}

@@ -1,0 +1,175 @@
+{
+  "question": "For this independent training seed, do merge-aware finite-difference FID utilities rank branch updates consistently across latent banks?",
+  "training_performed": true,
+  "new_samples_generated": true,
+  "method": "preserved DeMe TaskVector.learn_addition",
+  "merge_formula": "theta_0 + sum_i 0.25 * (theta_i - theta_0)",
+  "gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+  "gpu_name": "Tesla V100-SXM2-32GB",
+  "ddim_steps": 50,
+  "samples_per_candidate_per_bank": 2048,
+  "batch_size": 16,
+  "calibration_seed": 20261351,
+  "validation_seed": 20261352,
+  "seed_rule": "seed + batch_index, shared by every candidate within a bank; eta=0",
+  "fid_reference": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+  "fid_implementation": "pytorch-fid==0.3.0 InceptionV3 pool3 2048D",
+  "training_cost_denominator": "per-process SM-active seconds integrated from 1-second nvidia-smi pmon samples between the logged 8K and 12K optimizer updates",
+  "training_cost_interval_sm_active_seconds": {
+    "0": 633.7399999999996,
+    "1": 634.3699999999994,
+    "2": 633.8699999999997,
+    "3": 635.9299999999996
+  },
+  "branch_checkpoints": {
+    "branch_00_8000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/branch_00/output/checkpoint-8000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "8a58c92ad81ec09b63e6933ddd42ad88749aff5e7cb88a7abb0b2dc7ce234fd7"
+    },
+    "branch_00_10000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/branch_00/output/checkpoint-10000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "7d7d29db2297549706201a22025731540b0a1666242c26e15998be1e8a69a793"
+    },
+    "branch_00_12000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/branch_00/output/checkpoint-12000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "8440c8186b430b2bb915af558cb6caa86a98bc4cbfdb653463f8ffc3a401e13d"
+    },
+    "branch_01_8000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/branch_01/output/checkpoint-8000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "613c26afabc6f835c08396bbc95b1f79ffaeb71f79de652292c14ff6b07d2a18"
+    },
+    "branch_01_10000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/branch_01/output/checkpoint-10000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "9709bcb841158aa2ab06c88988a23174ed3247608f7639f408c38689a3f53f34"
+    },
+    "branch_01_12000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/branch_01/output/checkpoint-12000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "7e8ebaa587c85fe3278c9e7e3ecba46793084ac05d00764c7c989acd6db4d2e3"
+    },
+    "branch_02_8000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/branch_02/output/checkpoint-8000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "a0925b5641c63abea5b6e5691e34f48c8f15c2e77f49708f906b8135a970cc33"
+    },
+    "branch_02_10000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/branch_02/output/checkpoint-10000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "c6d15361bda75d8a356bc3d2ca892ce51323ed928166deda5c5fcf83111db832"
+    },
+    "branch_02_12000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/branch_02/output/checkpoint-12000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "30222eacb3f325e5197a37569c9a3468ea0d6cc977fe3b19dfde7009dad8254e"
+    },
+    "branch_03_8000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/branch_03/output/checkpoint-8000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "104cf0e2fc308b5347363388305a23fa529d62b9c0d02317f4cf3fb4f2f2a808"
+    },
+    "branch_03_10000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/branch_03/output/checkpoint-10000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "3a4d0c34ceea2caf03c8f59f1f24fc08e81943dc2e9a5ed385067b3189fddb44"
+    },
+    "branch_03_12000": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/branch_03/output/checkpoint-12000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "9d07a6d262d66843a70a53ea3a61c4fd944a67acc04e3fd03807a826c02c6d8a"
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "equal_10k",
+      "changed_branch": null,
+      "checkpoint_steps": [
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "candidate_id": "branch0_minus2k",
+      "changed_branch": 0,
+      "direction": "minus2k",
+      "checkpoint_steps": [
+        8000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "candidate_id": "branch0_plus2k",
+      "changed_branch": 0,
+      "direction": "plus2k",
+      "checkpoint_steps": [
+        12000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "candidate_id": "branch1_minus2k",
+      "changed_branch": 1,
+      "direction": "minus2k",
+      "checkpoint_steps": [
+        10000,
+        8000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "candidate_id": "branch1_plus2k",
+      "changed_branch": 1,
+      "direction": "plus2k",
+      "checkpoint_steps": [
+        10000,
+        12000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "candidate_id": "branch2_minus2k",
+      "changed_branch": 2,
+      "direction": "minus2k",
+      "checkpoint_steps": [
+        10000,
+        10000,
+        8000,
+        10000
+      ]
+    },
+    {
+      "candidate_id": "branch2_plus2k",
+      "changed_branch": 2,
+      "direction": "plus2k",
+      "checkpoint_steps": [
+        10000,
+        10000,
+        12000,
+        10000
+      ]
+    },
+    {
+      "candidate_id": "branch3_minus2k",
+      "changed_branch": 3,
+      "direction": "minus2k",
+      "checkpoint_steps": [
+        10000,
+        10000,
+        10000,
+        8000
+      ]
+    },
+    {
+      "candidate_id": "branch3_plus2k",
+      "changed_branch": 3,
+      "direction": "plus2k",
+      "checkpoint_steps": [
+        10000,
+        10000,
+        10000,
+        12000
+      ]
+    }
+  ],
+  "interpretation": "Exploratory utility measurement for one independent training seed; proxy banks do not establish final FID quality or multi-seed allocator benefit."
+}

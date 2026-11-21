@@ -1,0 +1,84 @@
+{
+  "status": "completed",
+  "training_seed": 20261031,
+  "updates_per_branch": {
+    "equal_14k": [
+      14000,
+      14000,
+      14000,
+      14000
+    ],
+    "merge_aware_56k": [
+      14500,
+      17500,
+      12000,
+      12000
+    ]
+  },
+  "total_updates": 56000,
+  "samples_per_arm": 10000,
+  "ddim_steps": 50,
+  "sample_seed": 20261401,
+  "reference_stats": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+  "fid_10k": {
+    "equal_14k": 13.015336059270226,
+    "merge_aware_56k": 12.953794793389875
+  },
+  "merge_aware_minus_equal_fid_10k": -0.06154126588035069,
+  "paired_bootstrap": {
+    "method": "paired nonparametric image-index bootstrap; identical index resamples across the two models",
+    "replicates": 200,
+    "seed": 20261028,
+    "point_difference_merge_aware_minus_equal": -0.06154126588035069,
+    "bootstrap_mean": -0.06101308702895523,
+    "bootstrap_se": 0.056407144053334,
+    "percentile_95_ci": [
+      -0.15681520476869223,
+      0.05314483980441339
+    ],
+    "probability_difference_below_zero": 0.845,
+    "scope": "finite-sample uncertainty conditional on these two fixed models and the fixed reference; not training-seed uncertainty"
+  },
+  "merge_formula_max_abs_error": {
+    "equal_14k": 2.384185791015625e-07,
+    "merge_aware_56k": 2.384185791015625e-07
+  },
+  "checkpoint_sha256": {
+    "equal_14k": [
+      "fb8a45481f84ed6c85734c09fe27f14e710ac74282e37cc0e019ec89641d4097",
+      "182ce6445d62a1fe0c107e7617bbb4041af20229481dedd13cd02fed7b3760f5",
+      "f4f7b6e950d7b35c7ff0a478bb41dabcce7eca4bfbc4a32359d7059fff3fca6a",
+      "24a0f6d8a89b0270d9c7a0333e494ceafbc3d0d038f33b9f6badea00cbad4f47"
+    ],
+    "merge_aware_56k": [
+      "71e04dfdb949e2465d30c74389148dd4e732c61d393e37648803e214f7828de5",
+      "b95acf5e0a93e7d8599cf5c439d7472af47a7fb735a5e9d5c7a3edb11108598c",
+      "30222eacb3f325e5197a37569c9a3468ea0d6cc977fe3b19dfde7009dad8254e",
+      "9d07a6d262d66843a70a53ea3a61c4fd944a67acc04e3fd03807a826c02c6d8a"
+    ]
+  },
+  "feature_cache": {
+    "equal_14k": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/evaluation/update_matched_56k_20261028/features_equal_14k.npy",
+      "sha256": "8b032fc44997fd7c6d5acdfe4cc65613712b20f2cb4a0864364d8c1259df1d41",
+      "shape": [
+        10000,
+        2048
+      ],
+      "dtype": "float32"
+    },
+    "merge_aware_56k": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/evaluation/update_matched_56k_20261028/features_merge_aware_56k.npy",
+      "sha256": "eb99ab670dd3d3ebfbefb70c42acbc33d8fe2688d57479ee19b95e73ba846bd0",
+      "shape": [
+        10000,
+        2048
+      ],
+      "dtype": "float32"
+    }
+  },
+  "gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+  "gpu_name": "Tesla V100-SXM2-32GB",
+  "elapsed_wall_seconds": 1629.3245763778687,
+  "interpretation_limit": "Exploratory 10K-sample paired comparison; same training seed and same total updates, but signal-calibration cost is not included in these 56K update totals."
+}

@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "protocol_id": "P17_POSTMERGE_FOUR_EXPERT_KD_AB_V1",
+  "A_updates": 2000,
+  "B_updates": 2000,
+  "A_microbatches": 8000,
+  "B_microbatches": 8000,
+  "A_effective_samples": 128000,
+  "B_effective_samples": 128000,
+  "A_B_input_event_sequences_elementwise_equal": true,
+  "A_event_sequence_sha256": "c7146389da84be9b9dea2c27dd073955c354ef896542f03bc2cb3f431854a64c",
+  "B_event_sequence_sha256": "c7146389da84be9b9dea2c27dd073955c354ef896542f03bc2cb3f431854a64c",
+  "training_input_stream_aggregate_sha256": "423f3cf9df733d0359273937b7ca11c9b78c740b846e23d7491cbed4f580c743",
+  "frozen_expected_input_stream_aggregate_sha256": "423f3cf9df733d0359273937b7ca11c9b78c740b846e23d7491cbed4f580c743",
+  "A_event_log_sha256": "edcd39f6410f2888d3f3f0a8a7487b89500676aa140afa6bd4c9b55f8c74cb3a",
+  "B_event_log_sha256": "edcd39f6410f2888d3f3f0a8a7487b89500676aa140afa6bd4c9b55f8c74cb3a",
+  "shared_config_keys_equal": [
+    "student_checkpoint_sha256",
+    "student_initial_state_digest",
+    "optimizer",
+    "lr_scheduler",
+    "train_seed",
+    "microbatch",
+    "gradient_accumulation",
+    "effective_batch",
+    "optimizer_updates",
+    "input_microbatches",
+    "input_stream_manifest_sha256",
+    "precision",
+    "ema_shadow",
+    "gradient_clipping",
+    "noise_scheduler",
+    "prediction_type"
+  ],
+  "only_objective_difference": [
+    "L_noise",
+    "L_noise + 0.25 * L_KD"
+  ],
+  "A_teacher_route_counts": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "B_teacher_route_counts_total": [
+    31986,
+    31990,
+    32028,
+    31996
+  ],
+  "A_initial_state_digest": "e9813c5e8519de754b6a29156f65e4f5442b3afe854974908b425809ef74cca9",
+  "B_initial_state_digest": "e9813c5e8519de754b6a29156f65e4f5442b3afe854974908b425809ef74cca9",
+  "A_final_checkpoint_sha256": "cfe4d1ee330fc090bf5f8fc655f0afcbb5b8b556e346443ebada51072b7ad2be",
+  "B_final_checkpoint_sha256": "c6446f6ba2b3e2d53bb3ddaf52cecdd6a8da3a9afc358afd91a5abdf3c9a76da",
+  "A_final_state_digest": "359b158f8b679778d387a6ae389bfcf58cd7ef8fbdbba25472e6188e306cae01",
+  "B_final_state_digest": "eba12450d5579ff9227cc87a5c1173115c4b58ca494f8581d27791ed956d3830",
+  "technical_recovery_or_formal_rerun": false
+}

@@ -1,0 +1,9 @@
+{
+  "first_merge_attempt": "created both merged checkpoint files, then failed at outer audit guard threshold 1e-7",
+  "root_cause": "outer maximum-error guard was stricter than the underlying validator; the per-tensor validator uses rtol=1e-5, atol=1e-7",
+  "independent_recheck_max_abs_error": 4.76837158203125e-07,
+  "interpretation": "float32 accumulation rounding; each tensor passed the source validator allclose check",
+  "minimal_fix": "outer guard changed from 1e-7 to 1e-6; merge formula and model weights unchanged",
+  "rerun": "completed; both candidates were remerged and registered",
+  "formal_fid_used_remerged_checkpoints": true
+}

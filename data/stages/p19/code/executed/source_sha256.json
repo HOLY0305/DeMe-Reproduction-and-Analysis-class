@@ -1,0 +1,37 @@
+{
+  "launch_tmux.sh": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/code/executed/launch_tmux.sh",
+    "size_bytes": 2136,
+    "sha256": "7d743febdf88415b700c68276a440ab31cd969865a3913a38d123b4fafa26203",
+    "expected_sha256": null,
+    "matches_expected": true
+  },
+  "p19_common.py": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/code/executed/p19_common.py",
+    "size_bytes": 17134,
+    "sha256": "6e228edc3538773e3e8052611250070b3f4780416f75c78d3f52ee543df933f4",
+    "expected_sha256": null,
+    "matches_expected": true
+  },
+  "pipeline_tmux.sh": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/code/executed/pipeline_tmux.sh",
+    "size_bytes": 2772,
+    "sha256": "0244e448e44ea41241a06edd0689d559d775e965830c6e060450ceecc22b6773",
+    "expected_sha256": null,
+    "matches_expected": true
+  },
+  "run_p19.py": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/code/executed/run_p19.py",
+    "size_bytes": 119059,
+    "sha256": "10144beabdc869224b76da2c987689f7d0cc9e9a749e3a363691a12f64270558",
+    "expected_sha256": null,
+    "matches_expected": true
+  },
+  "source_sha256.json": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/code/executed/source_sha256.json",
+    "size_bytes": 1653,
+    "sha256": "fc2f0eedd7656638414bb72b05e55c45a8d29e6bc0e7a84eb586f9cb3ac988cf",
+    "expected_sha256": null,
+    "matches_expected": true
+  }
+}

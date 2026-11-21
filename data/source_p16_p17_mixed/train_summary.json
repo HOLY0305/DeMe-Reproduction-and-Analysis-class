@@ -1,0 +1,22 @@
+{
+  "status": "NOT_RUN_GATE_FAIL",
+  "gate_decision_sha256": "ec51608f41416a91629b133977f3f7977fdc01651783c4c7ea0730b69b86193c",
+  "formal_optimizer_updates_total": 0,
+  "preflight_optimizer_updates_total": 0,
+  "A": {
+    "status": "not_started",
+    "planned_updates": 2000,
+    "completed_updates": 0,
+    "loss_log": null,
+    "checkpoint": null
+  },
+  "B": {
+    "status": "not_started",
+    "planned_updates": 2000,
+    "completed_updates": 0,
+    "loss_log": null,
+    "checkpoint": null
+  },
+  "teacher_mutation": "not_applicable_after_gate; diagnostic forward left all teacher state digests unchanged",
+  "training_time_seconds": null
+}

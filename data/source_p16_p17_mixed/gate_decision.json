@@ -1,0 +1,94 @@
+{
+  "task": "DeMe-P16 preregistered gate decision",
+  "preregistration": "DEME_P16_TASK_PACKAGE/P16_预注册参数摘要.json",
+  "identity_audit_passed": true,
+  "all_metrics_finite": true,
+  "thresholds": {
+    "active_relative_gain_min": 0.01,
+    "active_disagreement_mse_strict_min": 1e-10,
+    "minimum_active_bins": 2,
+    "active_gain_mean_min": 0.01
+  },
+  "bins": [
+    {
+      "bin": "B0",
+      "timestep_range": [
+        0,
+        250
+      ],
+      "unique_images": 128,
+      "noise_samples": 256,
+      "timestep_min": 0,
+      "timestep_max": 249,
+      "student_epsilon_mse": 0.0943981275340775,
+      "expert_epsilon_mse": 0.09456206938193645,
+      "relative_gain": -0.0017367065654958873,
+      "student_expert_disagreement_mse": 0.00047589923822499713,
+      "all_metrics_finite": true,
+      "active": false
+    },
+    {
+      "bin": "B1",
+      "timestep_range": [
+        250,
+        500
+      ],
+      "unique_images": 128,
+      "noise_samples": 256,
+      "timestep_min": 252,
+      "timestep_max": 498,
+      "student_epsilon_mse": 0.018027152468675922,
+      "expert_epsilon_mse": 0.01789432647819922,
+      "relative_gain": 0.007368107121049921,
+      "student_expert_disagreement_mse": 0.0001375550118929425,
+      "all_metrics_finite": true,
+      "active": false
+    },
+    {
+      "bin": "B2",
+      "timestep_range": [
+        500,
+        750
+      ],
+      "unique_images": 128,
+      "noise_samples": 256,
+      "timestep_min": 500,
+      "timestep_max": 747,
+      "student_epsilon_mse": 0.0033559273525725075,
+      "expert_epsilon_mse": 0.003354220950200215,
+      "relative_gain": 0.0005084741691396584,
+      "student_expert_disagreement_mse": 9.347891733568758e-06,
+      "all_metrics_finite": true,
+      "active": false
+    },
+    {
+      "bin": "B3",
+      "timestep_range": [
+        750,
+        1000
+      ],
+      "unique_images": 128,
+      "noise_samples": 256,
+      "timestep_min": 751,
+      "timestep_max": 997,
+      "student_epsilon_mse": 0.00016772138215870314,
+      "expert_epsilon_mse": 0.00015983612677317183,
+      "relative_gain": 0.04701401386061819,
+      "student_expert_disagreement_mse": 4.9768777978798084e-06,
+      "all_metrics_finite": true,
+      "active": true
+    }
+  ],
+  "active_bins": [
+    3
+  ],
+  "active_bin_count": 1,
+  "mean_relative_gain_active_bins": 0.04701401386061819,
+  "gate_pass": false,
+  "training_authorized_by_gate": false,
+  "diagnostic_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/runs/gate/gate_diagnostic.json",
+  "diagnostic_sha256": "0e73ca604408ad62ade1207ad67f8455ddba23a2074bdd7f1651958e2505f28d",
+  "decision": "FAIL",
+  "gate_write_precedes_training": true,
+  "elapsed_seconds": 20.786
+}

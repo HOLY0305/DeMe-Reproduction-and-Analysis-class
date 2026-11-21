@@ -1,0 +1,25 @@
+{
+  "missing_curated_sources": [],
+  "large_excluded": [
+    {
+      "source": "F:\\CLASS\\生成式\\验收\\1117\\验收\\evidence\\minsnr\\branches\\B0_train.log",
+      "bytes": 28748169,
+      "reason": "large_log_or_binary_not_duplicated"
+    },
+    {
+      "source": "F:\\CLASS\\生成式\\验收\\1117\\验收\\evidence\\minsnr\\branches\\B1_train.log",
+      "bytes": 28346526,
+      "reason": "large_log_or_binary_not_duplicated"
+    },
+    {
+      "source": "F:\\CLASS\\生成式\\验收\\1117\\验收\\evidence\\minsnr\\branches\\B2_train.log",
+      "bytes": 28390220,
+      "reason": "large_log_or_binary_not_duplicated"
+    },
+    {
+      "source": "F:\\CLASS\\生成式\\验收\\1117\\验收\\evidence\\minsnr\\branches\\B3_train.log",
+      "bytes": 28477226,
+      "reason": "large_log_or_binary_not_duplicated"
+    }
+  ]
+}

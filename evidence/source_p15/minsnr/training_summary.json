@@ -1,0 +1,163 @@
+{
+  "status": "completed",
+  "base_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+  "seed": 20261028,
+  "branches": [
+    {
+      "branch": 0,
+      "timestep_range": [
+        0,
+        250
+      ],
+      "status": "COMPLETE updates=20000 started_utc=2026-11-17T08:24:38Z finished_utc=2026-11-17T10:37:42Z seed=20261028 checkpoint_sha256=253784ef913d177fcd1f17e64ae3d5d3c71d5b8bf29f573a142372c07d4944c1",
+      "update_records": 20000,
+      "target_updates": 20000,
+      "all_metrics_finite": true,
+      "nonfinite_or_error_marker": false,
+      "time_real_seconds": 7983.51,
+      "peak_cuda_allocated_bytes": 1993863680,
+      "peak_cuda_reserved_bytes": 2183135232,
+      "checkpoint": "runs/minsnr5_full_finetune/branch_00/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "checkpoint_sha256": "253784ef913d177fcd1f17e64ae3d5d3c71d5b8bf29f573a142372c07d4944c1",
+      "status_hash_match": true,
+      "log_sha256": "760a15ca3a31109e0ff78d99b7e76321531c980389f4dc8948cef9539f345e8a",
+      "final_metrics": {
+        "step": 20000,
+        "elapsed_seconds": 0.372221,
+        "weighted_noise_loss": 0.02519851,
+        "unweighted_noise_mse": 0.04840289,
+        "snr_weight_mean": 0.82662356,
+        "snr_weight_min": 0.26277411,
+        "snr_weight_max": 1.0,
+        "consistency_loss_last_microbatch": 8.894e-05
+      },
+      "metric_mean_over_updates": {
+        "elapsed_seconds": 0.38500288735,
+        "weighted_noise_loss": 0.0244911422685,
+        "unweighted_noise_mse": 0.06416260624049999,
+        "snr_weight_mean": 0.7572103558105,
+        "snr_weight_min": 0.11863578156349999,
+        "snr_weight_max": 1.0,
+        "consistency_loss_last_microbatch": 0.000411710695
+      }
+    },
+    {
+      "branch": 1,
+      "timestep_range": [
+        250,
+        500
+      ],
+      "status": "COMPLETE updates=20000 started_utc=2026-11-17T10:37:42Z finished_utc=2026-11-17T12:47:56Z seed=20261028 checkpoint_sha256=27d751c2fe552e303b984e8d15288c0d411350fadae2eb246c6ff6f368503162",
+      "update_records": 20000,
+      "target_updates": 20000,
+      "all_metrics_finite": true,
+      "nonfinite_or_error_marker": false,
+      "time_real_seconds": 7812.65,
+      "peak_cuda_allocated_bytes": 1993863680,
+      "peak_cuda_reserved_bytes": 2183135232,
+      "checkpoint": "runs/minsnr5_full_finetune/branch_01/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "checkpoint_sha256": "27d751c2fe552e303b984e8d15288c0d411350fadae2eb246c6ff6f368503162",
+      "status_hash_match": true,
+      "log_sha256": "14d3226187f4eb20fcdf616202959c3ab84009127be85b16223a000e83e676b8",
+      "final_metrics": {
+        "step": 20000,
+        "elapsed_seconds": 0.402222,
+        "weighted_noise_loss": 0.01456457,
+        "unweighted_noise_mse": 0.01955568,
+        "snr_weight_mean": 0.9845233,
+        "snr_weight_min": 0.75237304,
+        "snr_weight_max": 1.0,
+        "consistency_loss_last_microbatch": 0.00013758
+      },
+      "metric_mean_over_updates": {
+        "elapsed_seconds": 0.3767716307,
+        "weighted_noise_loss": 0.014792724353,
+        "unweighted_noise_mse": 0.020544354385,
+        "snr_weight_mean": 0.9650563579025,
+        "snr_weight_min": 0.7018041564785,
+        "snr_weight_max": 1.0,
+        "consistency_loss_last_microbatch": 0.00028008742350000003
+      }
+    },
+    {
+      "branch": 2,
+      "timestep_range": [
+        500,
+        750
+      ],
+      "status": "COMPLETE updates=20000 started_utc=2026-11-17T12:47:56Z finished_utc=2026-11-17T14:58:53Z seed=20261028 checkpoint_sha256=a230b442650ae6413f9d76974eb7948ca574af99e2dfa00f42e56a891563fd50",
+      "update_records": 20000,
+      "target_updates": 20000,
+      "all_metrics_finite": true,
+      "nonfinite_or_error_marker": false,
+      "time_real_seconds": 7856.32,
+      "peak_cuda_allocated_bytes": 1993863680,
+      "peak_cuda_reserved_bytes": 2183135232,
+      "checkpoint": "runs/minsnr5_full_finetune/branch_02/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "checkpoint_sha256": "a230b442650ae6413f9d76974eb7948ca574af99e2dfa00f42e56a891563fd50",
+      "status_hash_match": true,
+      "log_sha256": "4827307eaad812261c89252d2d41ea6a76e77a6baa6fe39acdc92fe246909c8b",
+      "final_metrics": {
+        "step": 20000,
+        "elapsed_seconds": 0.366843,
+        "weighted_noise_loss": 0.00856626,
+        "unweighted_noise_mse": 0.01356131,
+        "snr_weight_mean": 0.9845233,
+        "snr_weight_min": 0.75237304,
+        "snr_weight_max": 1.0,
+        "consistency_loss_last_microbatch": 0.00012238
+      },
+      "metric_mean_over_updates": {
+        "elapsed_seconds": 0.37900476015,
+        "weighted_noise_loss": 0.0071968248235,
+        "unweighted_noise_mse": 0.012958386790500001,
+        "snr_weight_mean": 0.9650563579025,
+        "snr_weight_min": 0.7018041564785,
+        "snr_weight_max": 1.0,
+        "consistency_loss_last_microbatch": 0.0001617423565
+      }
+    },
+    {
+      "branch": 3,
+      "timestep_range": [
+        750,
+        1000
+      ],
+      "status": "COMPLETE updates=20000 started_utc=2026-11-17T14:58:54Z finished_utc=2026-11-17T17:13:49Z seed=20261028 checkpoint_sha256=5926576b26e10f2deb6a3c3287bda3f13480e9e3bd0e52c6ba9ffa70b42067c4",
+      "update_records": 20000,
+      "target_updates": 20000,
+      "all_metrics_finite": true,
+      "nonfinite_or_error_marker": false,
+      "time_real_seconds": 8093.97,
+      "peak_cuda_allocated_bytes": 1993863680,
+      "peak_cuda_reserved_bytes": 2183135232,
+      "checkpoint": "runs/minsnr5_full_finetune/branch_03/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "checkpoint_sha256": "5926576b26e10f2deb6a3c3287bda3f13480e9e3bd0e52c6ba9ffa70b42067c4",
+      "status_hash_match": true,
+      "log_sha256": "913dde28f01bf7184794f4a53a3ed07c960522e2ceef951d7f000d4b69d98460",
+      "final_metrics": {
+        "step": 20000,
+        "elapsed_seconds": 0.369871,
+        "weighted_noise_loss": 0.00716987,
+        "unweighted_noise_mse": 0.01216868,
+        "snr_weight_mean": 0.9845233,
+        "snr_weight_min": 0.75237304,
+        "snr_weight_max": 1.0,
+        "consistency_loss_last_microbatch": 0.0001221
+      },
+      "metric_mean_over_updates": {
+        "elapsed_seconds": 0.39033796485,
+        "weighted_noise_loss": 0.005402666004,
+        "unweighted_noise_mse": 0.011165551087,
+        "snr_weight_mean": 0.9650563579025,
+        "snr_weight_min": 0.7018041564785,
+        "snr_weight_max": 1.0,
+        "consistency_loss_last_microbatch": 0.00015739621850000002
+      }
+    }
+  ],
+  "total_training_seconds": 31746.45,
+  "minsnr_gamma": 5,
+  "student_params": 36237827,
+  "teacher_frozen": true
+}

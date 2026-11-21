@@ -1,0 +1,21 @@
+experiment=Pooled DeMe-objective Fine-tuning
+gpu_uuid=GPU-a413347d-e341-ea31-7b08-2edac0221c5b
+base=VainF EMA P10 converted snapshot; sha256=7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9
+student_count=1
+student=full CIFAR U-Net + 9 identity-initialized channel-wise projections; all trainable
+teacher=same P10 EMA base; frozen
+trainable_parameter_count=36237827
+updates=80000 continuous optimizer updates
+effective_batch=64; microbatch=16; gradient_accumulation=4
+optimizer=AdamW betas=(0.95,0.999), weight_decay=1e-6, eps=1e-8
+learning_rate=0.0002; scheduler=cosine; warmup=500 over 80000 updates
+precision=FP32
+loss=noise-prediction MSE + same teacher consistency MSE, coefficient 1
+timestep=each microbatch selects one of four 250-step bins uniformly; then p=0.4 global [0,1000), else symmetric local sampling in selected bin
+global_local_sampling_unit=microbatch; pooled marginal per-timestep distribution is uniform in expectation; microbatch correlation differs from per-example uniform sampling
+projection=9 layers, 491520 projection parameters, identity initialized
+ema=enabled; evaluate final update-80000 EMA state dict
+checkpointing_steps=1000; checkpoints_total_limit=2; resume=Accelerate latest full-state checkpoint
+seed=20261110; workers=0
+data=/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_train
+reference=/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz

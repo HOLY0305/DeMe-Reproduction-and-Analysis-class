@@ -1,0 +1,71 @@
+{
+  "analysis": "paired nonparametric bootstrap over existing generated-image indices",
+  "seed_pairing_verified": true,
+  "pairing_basis": {
+    "same_sorted_sample_filenames": true,
+    "same_sample_count": 50000,
+    "same_sample_seed": 20261026,
+    "same_batch_size": 16,
+    "batch_seed_rule": "seed + batch_index",
+    "ddim_eta": 0.0,
+    "ddim_eta_zero_draws_no_step_noise": true
+  },
+  "sampling_uncertainty_scope": "conditional on these two fixed merged models and the fixed local CIFAR-10 reference statistics; does not include training-seed or reference-sample uncertainty",
+  "feature_extractor": "pytorch-fid==0.3.0 InceptionV3 pool3 2048D, extracted from the already saved RGB PNGs",
+  "features_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/horizon_sensitivity_20261023/paired_inception_pool3_seed20261026.npz",
+  "features_sha256": "939bd5633e87a348df2a45cdab8bb4552bd05349eb3da9ce1647de280dae1371",
+  "local_reference_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+  "local_reference_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+  "n_images_per_model": 50000,
+  "saved_point_fid_local_reference": {
+    "equal_10k": 10.521879858449893,
+    "skew_b2_plus2k_b0_minus2k": 10.470780780702398
+  },
+  "recomputed_point_fid_local_reference_scipy": {
+    "equal_10k": 10.521873993957001,
+    "skew_b2_plus2k_b0_minus2k": 10.470793528331114
+  },
+  "point_fid_symmetric_eigh_local_reference": {
+    "equal_10k": 10.521873993961947,
+    "skew_b2_plus2k_b0_minus2k": 10.470793528331342
+  },
+  "point_delta_skew_minus_equal_local_reference": -0.051080465630604976,
+  "bootstrap_replicates": 200,
+  "bootstrap_seed": 20261024,
+  "bootstrap_delta_skew_minus_equal_mean": -0.05210522254853856,
+  "bootstrap_delta_skew_minus_equal_se": 0.017155061750706413,
+  "bootstrap_delta_skew_minus_equal_95_percentile_ci": [
+    -0.08210468090270524,
+    -0.01741033991434191
+  ],
+  "bootstrap_fraction_delta_below_zero_not_a_p_value": 0.985,
+  "bootstrap_mean_fid_equal": 11.015714783770896,
+  "bootstrap_mean_fid_skew": 10.963609561222356,
+  "official_deme_reference_fid_from_same_features": {
+    "equal_10k": 10.524299580396871,
+    "skew_b2_plus2k_b0_minus2k": 10.473186902601071
+  },
+  "official_reference_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/deme_repo_cifar10_fid.npz",
+  "bootstrap_delta_samples_first_20": [
+    -0.07748933706369598,
+    -0.054215375286389644,
+    -0.037141345814518445,
+    -0.05742139342180508,
+    -0.0522526498324396,
+    -0.0729105876918652,
+    -0.04474848903430484,
+    -0.02937662578921163,
+    -0.06049022649847302,
+    -0.05469780749763231,
+    -0.05666462793027449,
+    -0.06047016089485169,
+    -0.06244588519854233,
+    -0.05873124629073345,
+    -0.06721882682683145,
+    -0.03990403114585206,
+    -0.04596234371496166,
+    -0.02120471812258984,
+    -0.07241592524070484,
+    -0.0593124476284288
+  ]
+}

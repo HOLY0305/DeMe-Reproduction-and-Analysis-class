@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "phase": "p5_fixed_sum_merge_control",
+  "candidate_id": "b3_off_normalized",
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333,
+    0.0
+  ],
+  "weights_sum": 1.0,
+  "samples": 5000,
+  "ddim_steps": 50,
+  "seed": 20261023,
+  "fid_5k": 14.560346600392393,
+  "elapsed_seconds": 787.00372838974,
+  "merged_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_CLOSURE_20261104/merge_control_5k/search/b3_off_normalized/merge/diffusion_pytorch_model.bin",
+  "merged_sha256": "83c95858ca0845ce9eb82bc816dcb92a287efde9124e7f5d50883806fb2d2875",
+  "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_CLOSURE_20261104/merge_control_5k/search/b3_off_normalized/samples_5k"
+}

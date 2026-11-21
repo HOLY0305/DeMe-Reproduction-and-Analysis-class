@@ -1,0 +1,13 @@
+{
+  "task": "DeMe-P16 preregistered gate decision",
+  "decision": "FAIL",
+  "gate_pass": false,
+  "identity_audit_passed": false,
+  "all_metrics_finite": false,
+  "active_bins": [],
+  "active_bin_count": 0,
+  "training_authorized_by_gate": false,
+  "failure_type": "KeyError",
+  "failure_message": "'free_mib'",
+  "gate_write_precedes_training": true
+}

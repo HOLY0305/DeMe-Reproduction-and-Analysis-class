@@ -1,0 +1,207 @@
+{
+  "recorded_utc": "2026-11-19T07:36:51Z",
+  "git": {
+    "available": false,
+    "revision": null,
+    "reason": "project root is not a Git worktree"
+  },
+  "python": "3.9.25 (main, Nov  3 2025, 22:33:05) \n[GCC 11.2.0]",
+  "torch": "2.0.0+cu118",
+  "torch_cuda": "11.8",
+  "diffusers": "0.15.0.dev0",
+  "diffusers_module_path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/diffusers/__init__.py",
+  "ema_class_source_path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/diffusers/training_utils.py",
+  "ema_class_source_sha256": "bbd89f4b42ddd2180319c41a9a33b4e06fe1f9eb1839aed1092583cd71c23793",
+  "sources": {
+    "P10_launcher": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/scripts/run_ema_full_deme.sh",
+      "size_bytes": 7473,
+      "sha256": "a60c65a7af4bac240b29545811c8dcd09625779af8243968dab342c0f21d23d2",
+      "expected_sha256": null,
+      "matches_expected": true,
+      "label": "P10_launcher",
+      "snapshot_path": "code/historical_sources/deliverables/DEME_BASE_SENSITIVITY_20261108/scripts/run_ema_full_deme.sh",
+      "snapshot_sha256": "a60c65a7af4bac240b29545811c8dcd09625779af8243968dab342c0f21d23d2"
+    },
+    "P10_run_config": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/run_config.txt",
+      "size_bytes": 930,
+      "sha256": "8bfb5f9291efe004cf7abab9bd6fd4f1faeae5ea53f98dc04525daa3e07f6d2c",
+      "expected_sha256": null,
+      "matches_expected": true,
+      "label": "P10_run_config",
+      "snapshot_path": "code/historical_sources/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/run_config.txt",
+      "snapshot_sha256": "8bfb5f9291efe004cf7abab9bd6fd4f1faeae5ea53f98dc04525daa3e07f6d2c"
+    },
+    "P10_branch0_command": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_00/command.txt",
+      "size_bytes": 1269,
+      "sha256": "494b011ddab8ce063c54b5b7a619396b0a1ebb84124f53c5c7719e0b362dcaaa",
+      "expected_sha256": null,
+      "matches_expected": true,
+      "label": "P10_branch0_command",
+      "snapshot_path": "code/historical_sources/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_00/command.txt",
+      "snapshot_sha256": "494b011ddab8ce063c54b5b7a619396b0a1ebb84124f53c5c7719e0b362dcaaa"
+    },
+    "P10_trainer": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/scripts/train_unconditional_deme_full.py",
+      "size_bytes": 44755,
+      "sha256": "33cb0ae2a5a0279bb2ed215621a3facc9d2b666b4a48fd58dc4aa63ed607faed",
+      "expected_sha256": null,
+      "matches_expected": true,
+      "label": "P10_trainer",
+      "snapshot_path": "code/historical_sources/deliverables/DEME_REPRO_ALIGNMENT_20261028/scripts/train_unconditional_deme_full.py",
+      "snapshot_sha256": "33cb0ae2a5a0279bb2ed215621a3facc9d2b666b4a48fd58dc4aa63ed607faed"
+    },
+    "P10_teacher_forward_helper": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/train_unconditional_deme.py",
+      "size_bytes": 42708,
+      "sha256": "aaa91a01940a919906d90eaf39470f191c1816d5cf85598058376c744936cb33",
+      "expected_sha256": null,
+      "matches_expected": true,
+      "label": "P10_teacher_forward_helper",
+      "snapshot_path": "code/historical_sources/deliverables/P06_20261020_01/source/patched/train_unconditional_deme.py",
+      "snapshot_sha256": "aaa91a01940a919906d90eaf39470f191c1816d5cf85598058376c744936cb33"
+    },
+    "P10_teacher_contracts": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/deme_contracts.py",
+      "size_bytes": 3783,
+      "sha256": "c2b457605e885a5161fba56513895cf0e7744df4519f7bdbdb4896b5271ea702",
+      "expected_sha256": null,
+      "matches_expected": true,
+      "label": "P10_teacher_contracts",
+      "snapshot_path": "code/historical_sources/deliverables/P06_20261020_01/source/patched/deme_contracts.py",
+      "snapshot_sha256": "c2b457605e885a5161fba56513895cf0e7744df4519f7bdbdb4896b5271ea702"
+    },
+    "Diffusers_EMAModel": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/diffusers/training_utils.py",
+      "size_bytes": 13431,
+      "sha256": "bbd89f4b42ddd2180319c41a9a33b4e06fe1f9eb1839aed1092583cd71c23793",
+      "expected_sha256": null,
+      "matches_expected": true,
+      "label": "Diffusers_EMAModel",
+      "snapshot_path": "code/historical_sources/deliverables/P06_20261020_01/source/patched/diffusers/training_utils.py",
+      "snapshot_sha256": "bbd89f4b42ddd2180319c41a9a33b4e06fe1f9eb1839aed1092583cd71c23793"
+    },
+    "P11_merge_registry": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/merge_models/merge_registry.json",
+      "size_bytes": 6331,
+      "sha256": "bcbc0d88cf8486c84d2c001a622c9acc2e66cebe91ddc6723cd92831578c2cce",
+      "expected_sha256": null,
+      "matches_expected": true,
+      "label": "P11_merge_registry",
+      "snapshot_path": "code/historical_sources/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/merge_models/merge_registry.json",
+      "snapshot_sha256": "bcbc0d88cf8486c84d2c001a622c9acc2e66cebe91ddc6723cd92831578c2cce"
+    },
+    "P11_sampler": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/scripts/run_p11_sampling.py",
+      "size_bytes": 26056,
+      "sha256": "a314e540d2e7ebf89092ab1efc191566249039add55c3e4f9469b29e50d8d545",
+      "expected_sha256": null,
+      "matches_expected": true,
+      "label": "P11_sampler",
+      "snapshot_path": "code/historical_sources/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/scripts/run_p11_sampling.py",
+      "snapshot_sha256": "a314e540d2e7ebf89092ab1efc191566249039add55c3e4f9469b29e50d8d545"
+    },
+    "P17_trainer": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/scripts/train_p17.py",
+      "size_bytes": 17681,
+      "sha256": "d1a6769d9e98139938f1d68028323992a6b40793549767f93c668dda51be2d0e",
+      "expected_sha256": null,
+      "matches_expected": true,
+      "label": "P17_trainer",
+      "snapshot_path": "code/historical_sources/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/scripts/train_p17.py",
+      "snapshot_sha256": "d1a6769d9e98139938f1d68028323992a6b40793549767f93c668dda51be2d0e"
+    },
+    "P17_common": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/scripts/p17_common.py",
+      "size_bytes": 15189,
+      "sha256": "22f081814ee08c1d3973be3ba1a8e948afc77b546682f80b606ab5b04624d10b",
+      "expected_sha256": null,
+      "matches_expected": true,
+      "label": "P17_common",
+      "snapshot_path": "code/historical_sources/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/scripts/p17_common.py",
+      "snapshot_sha256": "22f081814ee08c1d3973be3ba1a8e948afc77b546682f80b606ab5b04624d10b"
+    },
+    "P17_FID_wrapper": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/scripts/run_p17_fid50k.py",
+      "size_bytes": 10446,
+      "sha256": "e25de246fcae40c463d4158497d84a0fb6da6dfd208208bd9a92b8e12b659b4a",
+      "expected_sha256": null,
+      "matches_expected": true,
+      "label": "P17_FID_wrapper",
+      "snapshot_path": "code/historical_sources/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/scripts/run_p17_fid50k.py",
+      "snapshot_sha256": "e25de246fcae40c463d4158497d84a0fb6da6dfd208208bd9a92b8e12b659b4a"
+    },
+    "P17_input_manifest": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/验收/evidence/data/input_stream_manifest.json",
+      "size_bytes": 1896,
+      "sha256": "94a11adc21240c77e5c6b04ea5346b478c7d8b11eb2322e4a5417dfa6a459951",
+      "expected_sha256": null,
+      "matches_expected": true,
+      "label": "P17_input_manifest",
+      "snapshot_path": "code/historical_sources/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/验收/evidence/data/input_stream_manifest.json",
+      "snapshot_sha256": "94a11adc21240c77e5c6b04ea5346b478c7d8b11eb2322e4a5417dfa6a459951"
+    },
+    "P17_event_hash_file": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/preflight/expected_input_event_sha256.json",
+      "size_bytes": 576041,
+      "sha256": "c0ee557eb1953920040f8a23f6e65b364e11f768487933186aecc44ac6cd3405",
+      "expected_sha256": null,
+      "matches_expected": true,
+      "label": "P17_event_hash_file",
+      "snapshot_path": "code/historical_sources/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/preflight/expected_input_event_sha256.json",
+      "snapshot_sha256": "c0ee557eb1953920040f8a23f6e65b364e11f768487933186aecc44ac6cd3405"
+    },
+    "P18_evaluator_probe": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P17_DEGRADATION_DIAG_P18_20261119/evidence/evaluator_probe.json",
+      "size_bytes": 30680,
+      "sha256": "bea26c0e9778381675466300632aa2a54d0803774aa33b1ce528104c17797249",
+      "expected_sha256": null,
+      "matches_expected": true,
+      "label": "P18_evaluator_probe",
+      "snapshot_path": "code/historical_sources/deliverables/DEME_P17_DEGRADATION_DIAG_P18_20261119/evidence/evaluator_probe.json",
+      "snapshot_sha256": "bea26c0e9778381675466300632aa2a54d0803774aa33b1ce528104c17797249"
+    },
+    "P18_protocol_matrix": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P17_DEGRADATION_DIAG_P18_20261119/验收/01_PROTOCOL_DIFF_MATRIX.md",
+      "size_bytes": 5244,
+      "sha256": "f0cb828fd4aa07483aaa9750369032945fceab5a0b8105a4381af3ba778231c4",
+      "expected_sha256": null,
+      "matches_expected": true,
+      "label": "P18_protocol_matrix",
+      "snapshot_path": "code/historical_sources/deliverables/DEME_P17_DEGRADATION_DIAG_P18_20261119/验收/01_PROTOCOL_DIFF_MATRIX.md",
+      "snapshot_sha256": "f0cb828fd4aa07483aaa9750369032945fceab5a0b8105a4381af3ba778231c4"
+    }
+  },
+  "P19_runtime_code": {
+    "run_p19.py": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/scripts/run_p19.py",
+      "size_bytes": 118944,
+      "sha256": "fe386c3cc11b070885811839d08096330e21d792f233e0d2d5e752b4cca9c501",
+      "expected_sha256": null,
+      "matches_expected": true
+    },
+    "p19_common.py": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/scripts/p19_common.py",
+      "size_bytes": 17134,
+      "sha256": "6e228edc3538773e3e8052611250070b3f4780416f75c78d3f52ee543df933f4",
+      "expected_sha256": null,
+      "matches_expected": true
+    },
+    "launch_tmux.sh": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/scripts/launch_tmux.sh",
+      "size_bytes": 2136,
+      "sha256": "7d743febdf88415b700c68276a440ab31cd969865a3913a38d123b4fafa26203",
+      "expected_sha256": null,
+      "matches_expected": true
+    },
+    "pipeline_tmux.sh": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/scripts/pipeline_tmux.sh",
+      "size_bytes": 2772,
+      "sha256": "0244e448e44ea41241a06edd0689d559d775e965830c6e060450ceecc22b6773",
+      "expected_sha256": null,
+      "matches_expected": true
+    }
+  }
+}

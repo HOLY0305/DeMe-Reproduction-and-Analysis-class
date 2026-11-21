@@ -1,0 +1,33 @@
+{
+  "P16_gate_script": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_EXPERT_KD_P16_20261118/code/run_gate_diagnostic.py",
+    "sha256": "0abc9e017de5894d64124aecf5222f36248de87f2cb523f3a1a4fd44fe99f2e3",
+    "executed": true
+  },
+  "P10_trainer": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/scripts/train_unconditional_deme_full.py",
+    "sha256": "33cb0ae2a5a0279bb2ed215621a3facc9d2b666b4a48fd58dc4aa63ed607faed",
+    "executed_for_training": false,
+    "used_as_identity_source": true
+  },
+  "P06_patched_unet": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/diffusers/models/unet_2d.py",
+    "sha256": "64eadf1134428e50e01e92ce8aeeed9e7de10af16b33081b5abdd8bbbfa80659",
+    "used_for_model_construction": true
+  },
+  "P11_merge_preparation": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/scripts/prepare_p11_merges.py",
+    "sha256": "23a6716b1b979ab0de220129d8075f35ea5c58999baff6937cd644bbb0b70c21",
+    "used_as_identity_source": true
+  },
+  "P11_sampling_evaluator": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/scripts/run_p11_sampling.py",
+    "sha256": "a314e540d2e7ebf89092ab1efc191566249039add55c3e4f9469b29e50d8d545",
+    "invoked": false
+  },
+  "P15_P50_wrapper": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/scripts/run_p15_minsnr5_p50.py",
+    "sha256": "bab83d68a24607214c74e022056b775532d572df8752f4cc318b82917abdb3a6",
+    "invoked": false
+  }
+}

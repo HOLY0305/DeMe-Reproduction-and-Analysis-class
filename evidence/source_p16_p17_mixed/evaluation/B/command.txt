@@ -1,0 +1,1 @@
+/raid/huanghonglin/workspace/Generative/P06_20261020_01/env/bin/python -u /raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/scripts/run_p17_fid50k.py --variant B

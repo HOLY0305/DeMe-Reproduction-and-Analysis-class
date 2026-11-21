@@ -1,0 +1,463 @@
+{
+  "status": "completed",
+  "plan": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/plan.json",
+  "candidate_results": {
+    "equal_10k": {
+      "status": "completed",
+      "candidate_id": "equal_10k",
+      "changed_branch": null,
+      "checkpoint_steps": [
+        10000,
+        10000,
+        10000,
+        10000
+      ],
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "merged_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/equal_10k/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "cba801a5e9ec3cd6dae4c7a695606078516a90b561d5af1ab0dde1527968d689",
+      "merge_formula_max_abs_error": 2.384185791015625e-07,
+      "merge_wall_seconds": 2.4408257007598877,
+      "banks": {
+        "calibration": {
+          "seed": 20261029,
+          "samples": 4096,
+          "fid": 16.507776794350036,
+          "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/equal_10k/samples_calibration_20261029",
+          "sample_wall_seconds": 641.4531152248383,
+          "fid_wall_seconds": 10.186867952346802
+        },
+        "validation": {
+          "seed": 20261030,
+          "samples": 4096,
+          "fid": 16.518813861888987,
+          "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/equal_10k/samples_validation_20261030",
+          "sample_wall_seconds": 635.4266893863678,
+          "fid_wall_seconds": 9.85817265510559
+        }
+      },
+      "candidate_wall_seconds": 1301.1259825229645
+    },
+    "branch0_minus2k": {
+      "status": "completed",
+      "candidate_id": "branch0_minus2k",
+      "changed_branch": 0,
+      "direction": "minus2k",
+      "checkpoint_steps": [
+        8000,
+        10000,
+        10000,
+        10000
+      ],
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "merged_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch0_minus2k/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "f287de94d71ddd6e4eee793472cd65f5669a1140f70b11a85d120d093e0183aa",
+      "merge_formula_max_abs_error": 2.384185791015625e-07,
+      "merge_wall_seconds": 2.0410914421081543,
+      "banks": {
+        "calibration": {
+          "seed": 20261029,
+          "samples": 4096,
+          "fid": 16.395938765812957,
+          "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch0_minus2k/samples_calibration_20261029",
+          "sample_wall_seconds": 640.4325425624847,
+          "fid_wall_seconds": 10.099387884140015
+        },
+        "validation": {
+          "seed": 20261030,
+          "samples": 4096,
+          "fid": 16.407978314264767,
+          "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch0_minus2k/samples_validation_20261030",
+          "sample_wall_seconds": 649.8212254047394,
+          "fid_wall_seconds": 9.929206848144531
+        }
+      },
+      "candidate_wall_seconds": 1314.1310608386993
+    },
+    "branch0_plus2k": {
+      "status": "completed",
+      "candidate_id": "branch0_plus2k",
+      "changed_branch": 0,
+      "direction": "plus2k",
+      "checkpoint_steps": [
+        12000,
+        10000,
+        10000,
+        10000
+      ],
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "merged_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch0_plus2k/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "3e051c372133e58ed95c222c94a0a535c224592506af18b8c460e6b3909efb4e",
+      "merge_formula_max_abs_error": 2.384185791015625e-07,
+      "merge_wall_seconds": 2.233466863632202,
+      "banks": {
+        "calibration": {
+          "seed": 20261029,
+          "samples": 4096,
+          "fid": 16.440374751175227,
+          "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch0_plus2k/samples_calibration_20261029",
+          "sample_wall_seconds": 637.7691197395325,
+          "fid_wall_seconds": 10.10655426979065
+        },
+        "validation": {
+          "seed": 20261030,
+          "samples": 4096,
+          "fid": 16.452990726310702,
+          "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch0_plus2k/samples_validation_20261030",
+          "sample_wall_seconds": 644.6174325942993,
+          "fid_wall_seconds": 10.124061584472656
+        }
+      },
+      "candidate_wall_seconds": 1306.6806771755219
+    },
+    "branch1_minus2k": {
+      "status": "completed",
+      "candidate_id": "branch1_minus2k",
+      "changed_branch": 1,
+      "direction": "minus2k",
+      "checkpoint_steps": [
+        10000,
+        8000,
+        10000,
+        10000
+      ],
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "merged_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch1_minus2k/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "ee46eaafa00706741c6134cf34c3d24da2618ef57cc15e892830a6e083059d6f",
+      "merge_formula_max_abs_error": 2.384185791015625e-07,
+      "merge_wall_seconds": 2.2064807415008545,
+      "banks": {
+        "calibration": {
+          "seed": 20261029,
+          "samples": 4096,
+          "fid": 16.448191284209145,
+          "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch1_minus2k/samples_calibration_20261029",
+          "sample_wall_seconds": 643.3765306472778,
+          "fid_wall_seconds": 9.882894515991211
+        },
+        "validation": {
+          "seed": 20261030,
+          "samples": 4096,
+          "fid": 16.459751700256447,
+          "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch1_minus2k/samples_validation_20261030",
+          "sample_wall_seconds": 635.5460450649261,
+          "fid_wall_seconds": 10.089798927307129
+        }
+      },
+      "candidate_wall_seconds": 1303.077808380127
+    },
+    "branch1_plus2k": {
+      "status": "completed",
+      "candidate_id": "branch1_plus2k",
+      "changed_branch": 1,
+      "direction": "plus2k",
+      "checkpoint_steps": [
+        10000,
+        12000,
+        10000,
+        10000
+      ],
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "merged_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch1_plus2k/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "0e98905fca84c1d7660d5fd3d96b904b5632a9901c6e23964f97fd6345f0091b",
+      "merge_formula_max_abs_error": 2.384185791015625e-07,
+      "merge_wall_seconds": 2.009249210357666,
+      "banks": {
+        "calibration": {
+          "seed": 20261029,
+          "samples": 4096,
+          "fid": 16.446714996200626,
+          "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch1_plus2k/samples_calibration_20261029",
+          "sample_wall_seconds": 639.8630373477936,
+          "fid_wall_seconds": 10.33024549484253
+        },
+        "validation": {
+          "seed": 20261030,
+          "samples": 4096,
+          "fid": 16.455308568030887,
+          "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch1_plus2k/samples_validation_20261030",
+          "sample_wall_seconds": 632.1273062229156,
+          "fid_wall_seconds": 9.786975622177124
+        }
+      },
+      "candidate_wall_seconds": 1295.9891562461853
+    },
+    "branch2_minus2k": {
+      "status": "completed",
+      "candidate_id": "branch2_minus2k",
+      "changed_branch": 2,
+      "direction": "minus2k",
+      "checkpoint_steps": [
+        10000,
+        10000,
+        8000,
+        10000
+      ],
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "merged_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch2_minus2k/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "ba22831c66fb56da998fa6967a3c4314573f6d53fe1d0a74edf3865986326b45",
+      "merge_formula_max_abs_error": 2.384185791015625e-07,
+      "merge_wall_seconds": 2.1671440601348877,
+      "banks": {
+        "calibration": {
+          "seed": 20261029,
+          "samples": 4096,
+          "fid": 16.611357176072943,
+          "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch2_minus2k/samples_calibration_20261029",
+          "sample_wall_seconds": 633.4317965507507,
+          "fid_wall_seconds": 10.14655876159668
+        },
+        "validation": {
+          "seed": 20261030,
+          "samples": 4096,
+          "fid": 16.6261558515219,
+          "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch2_minus2k/samples_validation_20261030",
+          "sample_wall_seconds": 635.9403002262115,
+          "fid_wall_seconds": 10.265289068222046
+        }
+      },
+      "candidate_wall_seconds": 1293.7605538368225
+    },
+    "branch2_plus2k": {
+      "status": "completed",
+      "candidate_id": "branch2_plus2k",
+      "changed_branch": 2,
+      "direction": "plus2k",
+      "checkpoint_steps": [
+        10000,
+        10000,
+        12000,
+        10000
+      ],
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "merged_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch2_plus2k/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "8cdf00ab35548b4b554e911d1b0414d61dd3170c40b209ca4704ab2414696135",
+      "merge_formula_max_abs_error": 2.384185791015625e-07,
+      "merge_wall_seconds": 2.1742498874664307,
+      "banks": {
+        "calibration": {
+          "seed": 20261029,
+          "samples": 4096,
+          "fid": 16.414468459027148,
+          "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch2_plus2k/samples_calibration_20261029",
+          "sample_wall_seconds": 647.8634572029114,
+          "fid_wall_seconds": 10.03055739402771
+        },
+        "validation": {
+          "seed": 20261030,
+          "samples": 4096,
+          "fid": 16.428018844255178,
+          "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch2_plus2k/samples_validation_20261030",
+          "sample_wall_seconds": 646.1749830245972,
+          "fid_wall_seconds": 10.071684837341309
+        }
+      },
+      "candidate_wall_seconds": 1318.049646615982
+    },
+    "branch3_minus2k": {
+      "status": "completed",
+      "candidate_id": "branch3_minus2k",
+      "changed_branch": 3,
+      "direction": "minus2k",
+      "checkpoint_steps": [
+        10000,
+        10000,
+        10000,
+        8000
+      ],
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "merged_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch3_minus2k/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "dc7925fc8a078be7c5544096f7835eb182074b628cd223d4e6715af5401b1ed2",
+      "merge_formula_max_abs_error": 2.384185791015625e-07,
+      "merge_wall_seconds": 2.083561658859253,
+      "banks": {
+        "calibration": {
+          "seed": 20261029,
+          "samples": 4096,
+          "fid": 16.458322782537493,
+          "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch3_minus2k/samples_calibration_20261029",
+          "sample_wall_seconds": 637.6627469062805,
+          "fid_wall_seconds": 10.554198026657104
+        },
+        "validation": {
+          "seed": 20261030,
+          "samples": 4096,
+          "fid": 16.47117124749036,
+          "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch3_minus2k/samples_validation_20261030",
+          "sample_wall_seconds": 646.534346818924,
+          "fid_wall_seconds": 10.459005355834961
+        }
+      },
+      "candidate_wall_seconds": 1309.3812239170074
+    },
+    "branch3_plus2k": {
+      "status": "completed",
+      "candidate_id": "branch3_plus2k",
+      "changed_branch": 3,
+      "direction": "plus2k",
+      "checkpoint_steps": [
+        10000,
+        10000,
+        10000,
+        12000
+      ],
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "merged_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch3_plus2k/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "df75fe66d8d99561b36bc0f55801d38c04aa88a7f8317653e4a621e16b3d8763",
+      "merge_formula_max_abs_error": 2.384185791015625e-07,
+      "merge_wall_seconds": 2.3891310691833496,
+      "banks": {
+        "calibration": {
+          "seed": 20261029,
+          "samples": 4096,
+          "fid": 16.486572294379926,
+          "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch3_plus2k/samples_calibration_20261029",
+          "sample_wall_seconds": 639.1234407424927,
+          "fid_wall_seconds": 10.7583646774292
+        },
+        "validation": {
+          "seed": 20261030,
+          "samples": 4096,
+          "fid": 16.50152796533456,
+          "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/merge_utility_calibration_20261024/branch3_plus2k/samples_validation_20261030",
+          "sample_wall_seconds": 631.7210557460785,
+          "fid_wall_seconds": 10.067877292633057
+        }
+      },
+      "candidate_wall_seconds": 1295.9521267414093
+    }
+  },
+  "utility_calibration": {
+    "definition": "(FID_at_8K - FID_at_12K) / logged 8K-to-12K interval wall seconds; positive means adding branch training time reduced FID",
+    "calibration_bank": {
+      "0": {
+        "fid_at_8k": 16.395938765812957,
+        "fid_at_12k": 16.440374751175227,
+        "quality_gain_8k_to_12k": -0.04443598536227,
+        "training_interval_wall_seconds_for_4k_updates": 1184,
+        "quality_gain_per_interval_wall_second": -3.7530393042457774e-05,
+        "positive_means_more_updates_lower_fid": true
+      },
+      "1": {
+        "fid_at_8k": 16.448191284209145,
+        "fid_at_12k": 16.446714996200626,
+        "quality_gain_8k_to_12k": 0.0014762880085186225,
+        "training_interval_wall_seconds_for_4k_updates": 1168,
+        "quality_gain_per_interval_wall_second": 1.2639452127727932e-06,
+        "positive_means_more_updates_lower_fid": true
+      },
+      "2": {
+        "fid_at_8k": 16.611357176072943,
+        "fid_at_12k": 16.414468459027148,
+        "quality_gain_8k_to_12k": 0.1968887170457947,
+        "training_interval_wall_seconds_for_4k_updates": 1153,
+        "quality_gain_per_interval_wall_second": 0.00017076211365637007,
+        "positive_means_more_updates_lower_fid": true
+      },
+      "3": {
+        "fid_at_8k": 16.458322782537493,
+        "fid_at_12k": 16.486572294379926,
+        "quality_gain_8k_to_12k": -0.028249511842432184,
+        "training_interval_wall_seconds_for_4k_updates": 1132,
+        "quality_gain_per_interval_wall_second": -2.4955399154092036e-05,
+        "positive_means_more_updates_lower_fid": true
+      }
+    },
+    "validation_bank": {
+      "0": {
+        "fid_at_8k": 16.407978314264767,
+        "fid_at_12k": 16.452990726310702,
+        "quality_gain_8k_to_12k": -0.04501241204593498,
+        "training_interval_wall_seconds_for_4k_updates": 1184,
+        "quality_gain_per_interval_wall_second": -3.80172399036613e-05,
+        "positive_means_more_updates_lower_fid": true
+      },
+      "1": {
+        "fid_at_8k": 16.459751700256447,
+        "fid_at_12k": 16.455308568030887,
+        "quality_gain_8k_to_12k": 0.0044431322255604755,
+        "training_interval_wall_seconds_for_4k_updates": 1168,
+        "quality_gain_per_interval_wall_second": 3.804051562979859e-06,
+        "positive_means_more_updates_lower_fid": true
+      },
+      "2": {
+        "fid_at_8k": 16.6261558515219,
+        "fid_at_12k": 16.428018844255178,
+        "quality_gain_8k_to_12k": 0.19813700726672323,
+        "training_interval_wall_seconds_for_4k_updates": 1153,
+        "quality_gain_per_interval_wall_second": 0.00017184475912118233,
+        "positive_means_more_updates_lower_fid": true
+      },
+      "3": {
+        "fid_at_8k": 16.47117124749036,
+        "fid_at_12k": 16.50152796533456,
+        "quality_gain_8k_to_12k": -0.030356717844199466,
+        "training_interval_wall_seconds_for_4k_updates": 1132,
+        "quality_gain_per_interval_wall_second": -2.6816888554946525e-05,
+        "positive_means_more_updates_lower_fid": true
+      }
+    },
+    "spearman_rank_correlation_calibration_vs_validation": 1.0,
+    "calibration_ranking_best_to_worst_branch": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "validation_ranking_best_to_worst_branch": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "limitations": [
+      "Only one existing training trajectory; no online training or training-seed replication.",
+      "FID-4096 is an exploratory proxy; the two independent latent banks test sample-seed ranking stability, not final FID-50K quality.",
+      "Training cost denominator is checkpoint-interval wall time, not per-process GPU-active seconds, because the GPU was shared."
+    ]
+  }
+}

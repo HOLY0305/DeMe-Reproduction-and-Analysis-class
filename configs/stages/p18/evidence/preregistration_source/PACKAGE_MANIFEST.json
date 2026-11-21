@@ -1,0 +1,24 @@
+{
+  "files": [
+    {
+      "path": "P18_ACCEPTANCE_CHECKLIST.md",
+      "bytes": 1392,
+      "sha256": "9f10d67afa195d1c423ecb07f5a8f51b9b3ab6344c34e465bc7edb97bcf59089"
+    },
+    {
+      "path": "P18_PREREGISTRATION.json",
+      "bytes": 2783,
+      "sha256": "b61efb28476ce2f03ebf9ffd310e530a4cdac3ac95a3ed47ba6256a6b36152a7"
+    },
+    {
+      "path": "P18_README.md",
+      "bytes": 814,
+      "sha256": "0a802b5d10f276a8be684b195f56d91429b50c566f25ca34c65fc83105524db5"
+    },
+    {
+      "path": "P18_TASKBOOK.md",
+      "bytes": 18738,
+      "sha256": "56edbf94e89891c2a0b3263926c9fe016d307502acbc08b69990d73f50d91f5d"
+    }
+  ]
+}

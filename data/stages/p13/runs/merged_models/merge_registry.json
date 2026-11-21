@@ -1,0 +1,82 @@
+{
+  "status": "completed",
+  "base_model": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/assets/ema_converted_base/diffusion_pytorch_model.bin",
+  "base_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+  "anchor_lambda": 1e-06,
+  "branch_checkpoint_paths": [
+    "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/runs/formal_l2sp_baseline/branch_00/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+    "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/runs/formal_l2sp_baseline/branch_01/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+    "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/runs/formal_l2sp_baseline/branch_02/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+    "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/runs/formal_l2sp_baseline/branch_03/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin"
+  ],
+  "branch_checkpoint_sha256": [
+    "56ffc773b11a2ce7ba90da3cb36becc94badd6441fcbd31cb0fdb96ddf77d1d2",
+    "eea884e1de8e55bc209cf435fac850eabcb42fbc8769d4932d03cafaea7b062d",
+    "83305fa92b9a1c5c85689c1c9b1ab432dcc4894a968a0dce233f3aef837f4f03",
+    "670e9fc628baeac014161a36aa6dbe50233d2cf04e7b1abf95b910c84626be26"
+  ],
+  "task_vector_base": "P10 VainF EMA base plus identity-initialized 9-layer Projection state",
+  "task_vector_parameter_scope": "337 trainable Student tensors; 36,237,827 parameters",
+  "branch_task_vector_norms": [
+    {
+      "branch": 0,
+      "p13_task_vector_l2": 20.735788842135964,
+      "p13_relative_to_base_parameter_l2": 0.021946357035407423,
+      "p10_task_vector_l2": 70.63867175843775,
+      "p10_relative_to_base_parameter_l2": 0.07476260115879613,
+      "p13_to_p10_task_vector_norm_ratio": 0.29354726421026006
+    },
+    {
+      "branch": 1,
+      "p13_task_vector_l2": 16.188346006292424,
+      "p13_relative_to_base_parameter_l2": 0.01713343167079671,
+      "p10_task_vector_l2": 68.0035537940664,
+      "p10_relative_to_base_parameter_l2": 0.07197364337586414,
+      "p13_to_p10_task_vector_norm_ratio": 0.23805147088805415
+    },
+    {
+      "branch": 2,
+      "p13_task_vector_l2": 12.955645682693275,
+      "p13_relative_to_base_parameter_l2": 0.013712004300451441,
+      "p10_task_vector_l2": 66.84463897663514,
+      "p10_relative_to_base_parameter_l2": 0.07074707039373153,
+      "p13_to_p10_task_vector_norm_ratio": 0.19381727362192483
+    },
+    {
+      "branch": 3,
+      "p13_task_vector_l2": 12.954520915646281,
+      "p13_relative_to_base_parameter_l2": 0.013710813868807731,
+      "p10_task_vector_l2": 67.20148214343006,
+      "p10_relative_to_base_parameter_l2": 0.07112474628557959,
+      "p13_to_p10_task_vector_norm_ratio": 0.192771357155443
+    }
+  ],
+  "merge_candidates": {
+    "equal": {
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "weights_sum": 1.0,
+      "model_checkpoint": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/runs/merged_models/equal/diffusion_pytorch_model.bin",
+      "model_sha256": "2a39463235bb41589e6b3d931052e4ecd497a9ff8889c5f13ed2b2daf1f13400",
+      "merged_state_sha256": "abef015c80360c8c604adad63a6a33b74fbb44c4517a38421c37869b612971ee",
+      "merge_formula_max_abs_error": 4.76837158203125e-07
+    },
+    "scale_0p5": {
+      "weights": [
+        0.125,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "weights_sum": 0.5,
+      "model_checkpoint": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/runs/merged_models/scale_0p5/diffusion_pytorch_model.bin",
+      "model_sha256": "65048b607460ba6da59efe38c73c4924737b107816951340cd707a217befe88c",
+      "merged_state_sha256": "1956b6d0f00cffbda85179c7a6da7686d4905414cc49ac95023913f70f6049ab",
+      "merge_formula_max_abs_error": 4.76837158203125e-07
+    }
+  }
+}

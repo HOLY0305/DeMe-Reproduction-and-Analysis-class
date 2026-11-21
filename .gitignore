@@ -1,0 +1,61 @@
+# DeMe: version source, configs, reports, small data and paired sample PNGs.
+# Never commit model weights, optimizer state, large derived arrays or full image banks.
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!*.env.example
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# GPU / checkpoint artefacts
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.pkl
+checkpoint-*/
+/runs/
+generated_50k/
+samples_50k/
+
+# Large regenerable / optional feature data (retain manifest and download instructions)
+*.npy
+*.npz
+/data/derived_features/
+/data/stages/shared_fid_reference/
+
+# Runtime logs and temporary archives
+*.log
+*.tmp
+*.lock
+*.zip
+*.zip.sha256
+*.7z
+*.tar
+*.tar.gz
+
+# Local handoff packages and machine-specific audit outputs
+/tasks/
+/audit/GITHUB_PREFLIGHT.json
+/audit/INTEGRITY_REPORT.json
+/audit/V2_integration/IMPORT_FILE_REGISTRY.csv
+/audit/V2_integration/SOURCE_REFERENCES.json
+/audit/source_inventory.csv
+/audit/curated_file_registry.csv
+
+# Generated deliverables, not source material
+/reports/paper/
+/reports/slides/
+
+# Public repository: upstream source snapshots are not relicensed by this project.
+# Obtain the original DeMe source separately from its official repository.
+/vendor/
+/provenance/P14_master_snapshot/code/
+

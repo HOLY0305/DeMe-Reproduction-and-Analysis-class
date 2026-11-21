@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "scope": "P19 matched stability-conditioned A/B; not a causal test of individual P17 differences",
+  "P10": {
+    "training_objective": "epsilon MSE + 1.0 * frozen base Teacher epsilon MSE (kd_mid_layer false)",
+    "ema": "enabled, resolved from actual P10 source/CLI",
+    "clip": "global norm 1.0 in actual trainer",
+    "timestep": "P10 expert-local bins with mirrored timestep construction",
+    "learning_rate": 0.0002,
+    "run_config": {
+      "base": "VainF Diff-Pruning v0.0.1 EMA; source SHA256=6a445c5ba3c6e6cf20a002be351cd813f6b81a1313cd77dfab03650439ee69f3",
+      "mapped_base_snapshot": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/assets/ema_converted_base",
+      "gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+      "seed": "20261028; each branch independently starts at this seed; workers=0; shuffled DataLoader generator explicit",
+      "branches": "0:[0,250),1:[250,500),2:[500,750),3:[750,1000)",
+      "updates_per_branch": "20000",
+      "effective_batch": "64; micro_batch=16; gradient_accumulation_steps=4",
+      "optimizer": "AdamW betas=(0.95,0.999), weight_decay=1e-6, eps=1e-8",
+      "learning_rate": "0.0002; lr_scheduler=cosine; lr_warmup_steps=500",
+      "kd_global_ratio": "0.4; prediction_type=epsilon; ddpm_num_steps=1000; ddpm_beta_schedule=linear",
+      "full_unet_finetune": "true; channel_wise_projection=true; consistency_loss=true; ema=true",
+      "checkpointing_steps": "1000; checkpoints_total_limit=2; precision=fp32"
+    },
+    "entry": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/scripts/train_unconditional_deme_full.py",
+    "endpoint": "P10 EMA expert checkpoints"
+  },
+  "P17": {
+    "training_objective": "A=epsilon MSE; B=epsilon MSE + 0.25 routed expert KD",
+    "ema": "disabled",
+    "clip": "disabled",
+    "timestep": "frozen global P17 stream",
+    "learning_rate": 2e-05,
+    "entry": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/scripts/train_p17.py",
+    "endpoint": "raw Student"
+  },
+  "P19": {
+    "training_objective": "A=noise+P10-base consistency; B=A+0.25 routed expert KD",
+    "ema": {
+      "decay": 0.9999,
+      "use_ema_warmup": true,
+      "inv_gamma": 1.0,
+      "power": 0.75,
+      "model_cls": "UNet2DModel",
+      "model_config": "model.config"
+    },
+    "clip": 1.0,
+    "timestep": "same frozen global P17 stream",
+    "learning_rate": 2e-06,
+    "entry": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/scripts/run_p19.py",
+    "endpoint": "step-2000 EMA shadow",
+    "only_A_B_difference": "expert KD term"
+  },
+  "P19_is_not_a_P17_root_cause_experiment": true
+}

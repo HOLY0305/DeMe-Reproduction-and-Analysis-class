@@ -1,0 +1,14 @@
+{
+  "anchor_parameter_count": 36237827,
+  "anchor_tensor_count": 337,
+  "anchor_lambda": 1e-06,
+  "initial_squared_distance": 0.0,
+  "initial_anchor_loss": 0.0,
+  "scope": "trainable Student parameters only; full U-Net plus inserted projections",
+  "excludes": [
+    "Teacher",
+    "EMA shadow parameters",
+    "optimizer state"
+  ],
+  "logical_anchor_sha256": "c0899726ad165d2120cf506b81d81b54fdbf8365c92195e540ac64fb24005dbb"
+}

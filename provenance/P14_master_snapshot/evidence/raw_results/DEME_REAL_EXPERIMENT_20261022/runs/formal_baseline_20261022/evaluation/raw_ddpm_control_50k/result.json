@@ -1,0 +1,28 @@
+{
+  "status": "completed",
+  "control": "raw google/ddpm-cifar10-32, without DeMe updates or adapters",
+  "gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+  "gpu_name": "Tesla V100-SXM2-32GB",
+  "fid_50k": 13.363527669648647,
+  "samples": 50000,
+  "ddim_steps": 50,
+  "seed": 20261024,
+  "sample_batch_size": 16,
+  "reference_stats": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+  "reference_stats_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+  "reference_images": 50000,
+  "fid_implementation": "pytorch-fid==0.3.0, InceptionV3 pool3 (2048D)",
+  "source_model_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/model/google-ddpm-cifar10-32-267b167",
+  "source_unet_weights_preferred_file": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/model/google-ddpm-cifar10-32-267b167/diffusion_pytorch_model.safetensors",
+  "source_unet_weights_sha256_by_file": {
+    "diffusion_pytorch_model.bin": "ac3416a548879738893e935b42cab9119f51745b62bec4b6d8375e4d86e98ea4",
+    "diffusion_pytorch_model.safetensors": "1558dbe3fb093b0857d473e376b711eeda1b186c557be5e85b3a56300cd49f0f"
+  },
+  "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/raw_ddpm_control_50k/samples_50k",
+  "sample_generation_started_utc": "2026-10-23T02:41:48+00:00",
+  "sample_generation_completed_utc": "2026-10-23T04:42:07+00:00",
+  "sample_generation_elapsed_seconds": 7219.0,
+  "fid_computation_seconds_this_pass": 75.496302716434,
+  "peak_cuda_allocated_bytes": 719366656,
+  "peak_cuda_reserved_bytes": 1251999744
+}

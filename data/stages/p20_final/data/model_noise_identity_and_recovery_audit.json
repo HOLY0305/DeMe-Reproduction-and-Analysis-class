@@ -1,0 +1,637 @@
+{
+  "status": "PASS_FINAL_RECOVERY_AUDIT",
+  "created_utc": "2026-11-21T07:33:28Z",
+  "p20_base_and_models": {
+    "p10_ema_base": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/assets/ema_converted_base/diffusion_pytorch_model.bin",
+      "bytes": 143107409,
+      "sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+      "expected_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+      "matches_expected": true
+    },
+    "p8_source_ema": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_PROTOCOL_STUDY_20261106/验收/assets/ema_diffusers/ddpm_ema_cifar10/unet/diffusion_pytorch_model.bin",
+      "bytes": 143102129,
+      "sha256": "6a445c5ba3c6e6cf20a002be351cd813f6b81a1313cd77dfab03650439ee69f3",
+      "expected_sha256": "6a445c5ba3c6e6cf20a002be351cd813f6b81a1313cd77dfab03650439ee69f3",
+      "matches_expected": true
+    },
+    "s025_model": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/merges/scale_s0p25/diffusion_pytorch_model.bin",
+      "bytes": 145129359,
+      "sha256": "9aa7796b01fc006e510923cb0d47e54a9b545657041c17ff2a0a4e33c975bd8b",
+      "expected_sha256": "9aa7796b01fc006e510923cb0d47e54a9b545657041c17ff2a0a4e33c975bd8b",
+      "matches_expected": true
+    },
+    "s075_model": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/merges/scale_s0p75/diffusion_pytorch_model.bin",
+      "bytes": 145129359,
+      "sha256": "8de5d24a2922f43bbac92e131b3b6c70d0270f503d4f7aba1443736cb7829109",
+      "expected_sha256": "8de5d24a2922f43bbac92e131b3b6c70d0270f503d4f7aba1443736cb7829109",
+      "matches_expected": true
+    },
+    "p11_s05_model": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/merge_models/ema_scale_0p5/diffusion_pytorch_model.bin",
+      "bytes": 145128207,
+      "sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+      "expected_sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+      "matches_expected": true
+    },
+    "p10_s10_model": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/evaluation/ema_deme_equal_p50/merge_equal/diffusion_pytorch_model.bin",
+      "bytes": 145128207,
+      "sha256": "6d2029a1893c694d1a46e19548cf636a576dda27b2f64122766afcfe780d91b1",
+      "expected_sha256": "6d2029a1893c694d1a46e19548cf636a576dda27b2f64122766afcfe780d91b1",
+      "matches_expected": true
+    },
+    "p10_merge_source": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluate_and_merge.py",
+      "bytes": 19035,
+      "sha256": "1d8b91e84f2b193f956140ce13241f4ef7bbdfb0b92dacb37f8acfaf0fc4eae7",
+      "expected_sha256": "1d8b91e84f2b193f956140ce13241f4ef7bbdfb0b92dacb37f8acfaf0fc4eae7",
+      "matches_expected": true
+    },
+    "p11_sampler_source": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/scripts/run_p11_sampling.py",
+      "bytes": 26056,
+      "sha256": "a314e540d2e7ebf89092ab1efc191566249039add55c3e4f9469b29e50d8d545",
+      "expected_sha256": "a314e540d2e7ebf89092ab1efc191566249039add55c3e4f9469b29e50d8d545",
+      "matches_expected": true
+    },
+    "fid_reference": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+      "bytes": 32158496,
+      "sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+      "expected_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+      "matches_expected": true
+    },
+    "original_p20_failure": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/evaluations/scale_s0p25_P50_confirm50000_seed20261024/failure.json",
+      "bytes": 1465,
+      "sha256": "064ba7ee2089a443b21d3bf5c32562fe21b92cf165796ae7a4a2f9961273e0ae",
+      "expected_sha256": null,
+      "matches_expected": true
+    },
+    "original_p20_failed_invocation": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/evaluations/scale_s0p25_P50_confirm50000_seed20261024/fid_invocation.json",
+      "bytes": 1313,
+      "sha256": "cc27b3fc6b4fcb99712e0c25113006e9b9dd0a4c42078ba93c6cf179a95e5563",
+      "expected_sha256": null,
+      "matches_expected": true
+    },
+    "original_p20_partial_zip": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P20_MERGE_SCALE_ABLATION_FAIL_STOP_20261120.zip",
+      "bytes": 5442873,
+      "sha256": "3c62e64c466bcfbff50139794f0ab6ee256b34a85b12ca29a0b4d39eea9a6750",
+      "expected_sha256": "3c62e64c466bcfbff50139794f0ab6ee256b34a85b12ca29a0b4d39eea9a6750",
+      "matches_expected": true
+    }
+  },
+  "s025_sample_preflight": {
+    "status": "PASS_READY_FOR_SINGLE_FID_RECOVERY",
+    "completed_utc": "2026-11-21T07:28:47Z",
+    "scope": "read-only validation; no image generation or FID call",
+    "images": {
+      "count": 50000,
+      "name_sequence": "sample_00000.png..sample_49999.png",
+      "fully_decoded": true,
+      "format": "PNG",
+      "mode": "RGB",
+      "size": [
+        32,
+        32
+      ],
+      "batch_markers": 3125,
+      "artifact_rows": 3125,
+      "noise_batches": 3125,
+      "noise_matching_P11": 3125,
+      "noise_map_sha256": "256bf89f5d1bbce901adba168af4c0ec5fda112fb116cbb232130df5c30b97a9",
+      "batch_artifacts_sha256": "303046955e2455e97f8f60f2e686676d6a8b5f87159fa142b85b62444cca52c2",
+      "ordered_image_manifest_sha256": "11dd15672aed7af0513c3be7725b4a9a3f11f32d0aca6ad4cdf51e44b0e935e9"
+    },
+    "model": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/merges/scale_s0p25/diffusion_pytorch_model.bin",
+      "sha256": "9aa7796b01fc006e510923cb0d47e54a9b545657041c17ff2a0a4e33c975bd8b",
+      "expected_sha256": "9aa7796b01fc006e510923cb0d47e54a9b545657041c17ff2a0a4e33c975bd8b",
+      "matches": true
+    },
+    "fid_protocol": {
+      "implementation": "pytorch-fid==0.3.0",
+      "feature": "InceptionV3 pool3/2048D",
+      "batch_size": 32,
+      "num_workers": 2,
+      "reference": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+      "reference_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+      "inception_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/torch_cache/hub/checkpoints/pt_inception-2015-12-05-6726825d.pth",
+      "inception_sha256": "6726825d0af5f729cebd5821db510b11b1cfad8faad88a03f1befd49fb9129b2"
+    },
+    "preserved_original_failure": {
+      "failure_json_sha256": "064ba7ee2089a443b21d3bf5c32562fe21b92cf165796ae7a4a2f9961273e0ae",
+      "failed_invocation_sha256": "cc27b3fc6b4fcb99712e0c25113006e9b9dd0a4c42078ba93c6cf179a95e5563",
+      "failure_status": "FAIL_STOP_FID_PATH",
+      "invocation_status": "FAILED_NO_SCORE",
+      "original_partial_zip_sha256": "3c62e64c466bcfbff50139794f0ab6ee256b34a85b12ca29a0b4d39eea9a6750"
+    },
+    "source_audits": {
+      "stage0": {
+        "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/data/stage0_audit.json",
+        "bytes": 110042,
+        "sha256": "582b73e691790f285ec1759a9f60747e59b1908eaef576fbd0fc358da9718c1f",
+        "expected_sha256": null,
+        "matches_expected": true
+      },
+      "stage1": {
+        "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/data/stage1_merge_audit.json",
+        "bytes": 9056,
+        "sha256": "37f683655eb99f86ca8231ff2cdbb8243c0408e3970b9ba2a52e230215465d17",
+        "expected_sha256": null,
+        "matches_expected": true
+      },
+      "stage2": {
+        "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/data/stage2_forward_gate.json",
+        "bytes": 5842,
+        "sha256": "24467b67b064df908d79604fb0197b476f95abf78b8317b7eda16d929846ed80",
+        "expected_sha256": null,
+        "matches_expected": true
+      },
+      "p11_noise_bank": {
+        "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/noise_bank_hashes.json",
+        "bytes": 248926,
+        "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+        "expected_sha256": null,
+        "matches_expected": true
+      }
+    },
+    "new_recovery_invocation_exists": false
+  },
+  "s025_recovery_invocation": {
+    "status": "COMPLETE",
+    "task": "P20 s=0.25 FID technical completion",
+    "scale": 0.25,
+    "recovery_call_number_for_cell": 1,
+    "prior_failed_call_preserved": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/evaluations/scale_s0p25_P50_confirm50000_seed20261024/fid_invocation.json",
+    "prior_failed_call_status": "FAILED_NO_SCORE",
+    "model_sha256": "9aa7796b01fc006e510923cb0d47e54a9b545657041c17ff2a0a4e33c975bd8b",
+    "sample_count": 50000,
+    "sample_ledger_rows": 3125,
+    "noise_map_sha256": "256bf89f5d1bbce901adba168af4c0ec5fda112fb116cbb232130df5c30b97a9",
+    "reference_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+    "fid_implementation": "pytorch-fid==0.3.0; InceptionV3 pool3/2048D",
+    "fid_batch_size": 32,
+    "num_workers": 2,
+    "fid_helper_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluate_and_merge.py",
+    "fid_helper_sha256": "1d8b91e84f2b193f956140ce13241f4ef7bbdfb0b92dacb37f8acfaf0fc4eae7",
+    "temporary_directory": "/dev/shm/p20_tmp",
+    "temporary_directory_path_length": 16,
+    "started_utc": "2026-11-21T07:29:32Z",
+    "attempt": 1,
+    "gpu_before_fid": {
+      "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+      "name": "Tesla V100-SXM2-32GB",
+      "memory_total_mib": 32768,
+      "memory_used_mib": 27538,
+      "memory_free_mib": 4955,
+      "utilization_percent": 0,
+      "compute_processes": [
+        {
+          "pid": 501644,
+          "process_name": "/raid/huanghonglin/qwen38/src/llama.cpp/build-v100/bin/llama-server",
+          "used_memory_mib": 11394
+        },
+        {
+          "pid": 362407,
+          "process_name": "/raid/litengjun/local/llama.cpp/build-cuda12/bin/llama-server",
+          "used_memory_mib": 16138
+        }
+      ],
+      "exclusive": false
+    },
+    "fid": 5.775697082257238,
+    "completed_utc": "2026-11-21T07:30:43Z",
+    "elapsed_seconds": 69.93565487861633,
+    "gpu_after_fid": {
+      "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+      "name": "Tesla V100-SXM2-32GB",
+      "memory_total_mib": 32768,
+      "memory_used_mib": 27914,
+      "memory_free_mib": 4579,
+      "utilization_percent": 22,
+      "compute_processes": [
+        {
+          "pid": 501644,
+          "process_name": "/raid/huanghonglin/qwen38/src/llama.cpp/build-v100/bin/llama-server",
+          "used_memory_mib": 11394
+        },
+        {
+          "pid": 362407,
+          "process_name": "/raid/litengjun/local/llama.cpp/build-cuda12/bin/llama-server",
+          "used_memory_mib": 16138
+        },
+        {
+          "pid": 669471,
+          "process_name": "/raid/huanghonglin/workspace/Generative/P06_20261020_01/env/bin/python3.9",
+          "used_memory_mib": 376
+        }
+      ],
+      "exclusive": false
+    }
+  },
+  "s025_recovery_result": {
+    "status": "completed",
+    "task": "P20 s=0.25 FID technical completion",
+    "historical_p20_cell": "scale_s0p25_P50_confirm50000_seed20261024",
+    "scale": 0.25,
+    "merge_weights": [
+      0.0625,
+      0.0625,
+      0.0625,
+      0.0625
+    ],
+    "protocol": "P50 leading 50-step DDIM; epsilon; eta=0",
+    "samples": 50000,
+    "batch_size": 16,
+    "seed": 20261024,
+    "model_checkpoint": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/merges/scale_s0p25/diffusion_pytorch_model.bin",
+    "model_sha256": "9aa7796b01fc006e510923cb0d47e54a9b545657041c17ff2a0a4e33c975bd8b",
+    "p10_ema_base_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+    "expert_sha256": [
+      "80a563ec6f3d8cfb7746b87acbe7ddbc2562396af324dd7929d5213c32d4c0b5",
+      "ab8671905adb797d91cae373296444367559a7ba69013fe52907d7e049ad635d",
+      "5490ac591e1cae49cd56cd1675a78e193cb52c58424874521548db2aaca4716e",
+      "2339d4e543470ef71143494ae528e13484cf1576744d9642d268f9aa6305d3b5"
+    ],
+    "scheduler_config_sha256": "da5d9d26605d2aab854e8f2f2b26d3a407618de17b948bdb7d3846fb0561c7d3",
+    "fid_reference": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+    "fid_reference_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+    "fid_implementation": "pytorch-fid==0.3.0; InceptionV3 pool3/2048D",
+    "fid_batch_size": 32,
+    "num_workers": 2,
+    "noise_hash_count": 3125,
+    "noise_matching_batches": 3125,
+    "noise_map_sha256": "256bf89f5d1bbce901adba168af4c0ec5fda112fb116cbb232130df5c30b97a9",
+    "sample_manifest_sha256": "11dd15672aed7af0513c3be7725b4a9a3f11f32d0aca6ad4cdf51e44b0e935e9",
+    "fid_helper_sha256": "1d8b91e84f2b193f956140ce13241f4ef7bbdfb0b92dacb37f8acfaf0fc4eae7",
+    "p11_sampler_sha256": "a314e540d2e7ebf89092ab1efc191566249039add55c3e4f9469b29e50d8d545",
+    "fid": 5.775697082257238,
+    "fid_seconds": 69.93565487861633,
+    "recovery_temporary_directory": "/dev/shm/p20_tmp",
+    "recovery_call_number_for_cell": 1,
+    "original_p20_call_status": "FAILED_NO_SCORE; preserved unchanged",
+    "optimizer_updates": 0,
+    "P100_calls": 0,
+    "P21_started": false,
+    "completed_utc": "2026-11-21T07:30:43Z"
+  },
+  "s075_p20_result": {
+    "status": "completed",
+    "task": "scale_s0p75_P50_confirm50000_seed20261024",
+    "model_kind": "scale",
+    "scale": 0.75,
+    "merge_weights": [
+      0.1875,
+      0.1875,
+      0.1875,
+      0.1875
+    ],
+    "protocol": "P50",
+    "samples": 50000,
+    "batch_size": 16,
+    "seed": 20261024,
+    "seed_rule": "CUDA generator seed = seed + batch index; independent P20 cells share the P11 bank",
+    "model_checkpoint": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/merges/scale_s0p75/diffusion_pytorch_model.bin",
+    "model_sha256": "8de5d24a2922f43bbac92e131b3b6c70d0270f503d4f7aba1443736cb7829109",
+    "model_bytes": 145129359,
+    "p10_ema_base_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+    "expert_sha256": [
+      "80a563ec6f3d8cfb7746b87acbe7ddbc2562396af324dd7929d5213c32d4c0b5",
+      "ab8671905adb797d91cae373296444367559a7ba69013fe52907d7e049ad635d",
+      "5490ac591e1cae49cd56cd1675a78e193cb52c58424874521548db2aaca4716e",
+      "2339d4e543470ef71143494ae528e13484cf1576744d9642d268f9aa6305d3b5"
+    ],
+    "scheduler_config": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/assets/ema_converted_base/scheduler_config.json",
+    "scheduler_config_sha256": "da5d9d26605d2aab854e8f2f2b26d3a407618de17b948bdb7d3846fb0561c7d3",
+    "scheduler_settings": {
+      "num_train_timesteps": 1000,
+      "beta_start": 0.0001,
+      "beta_end": 0.02,
+      "beta_schedule": "linear",
+      "trained_betas": null,
+      "clip_sample": true,
+      "set_alpha_to_one": true,
+      "steps_offset": 0,
+      "prediction_type": "epsilon",
+      "thresholding": false,
+      "dynamic_thresholding_ratio": 0.995,
+      "clip_sample_range": 1.0,
+      "sample_max_value": 1.0,
+      "_class_name": "DDPMScheduler",
+      "_diffusers_version": "0.1.1",
+      "variance_type": "fixed_large"
+    },
+    "eta": 0.0,
+    "prediction_type": "epsilon",
+    "timesteps": [
+      980,
+      960,
+      940,
+      920,
+      900,
+      880,
+      860,
+      840,
+      820,
+      800,
+      780,
+      760,
+      740,
+      720,
+      700,
+      680,
+      660,
+      640,
+      620,
+      600,
+      580,
+      560,
+      540,
+      520,
+      500,
+      480,
+      460,
+      440,
+      420,
+      400,
+      380,
+      360,
+      340,
+      320,
+      300,
+      280,
+      260,
+      240,
+      220,
+      200,
+      180,
+      160,
+      140,
+      120,
+      100,
+      80,
+      60,
+      40,
+      20,
+      0
+    ],
+    "fid_reference": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+    "fid_reference_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+    "fid_implementation": "pytorch-fid==0.3.0; InceptionV3 pool3/2048D",
+    "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/evaluations/scale_s0p75_P50_confirm50000_seed20261024/samples",
+    "noise_hashes": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/evaluations/scale_s0p75_P50_confirm50000_seed20261024/noise_bank_hashes.json",
+    "noise_hash_count": 3125,
+    "noise_matching_batches": 3125,
+    "noise_bank_sha256": "256bf89f5d1bbce901adba168af4c0ec5fda112fb116cbb232130df5c30b97a9",
+    "sampler_source_sha256": "a314e540d2e7ebf89092ab1efc191566249039add55c3e4f9469b29e50d8d545",
+    "merge_source_sha256": "1d8b91e84f2b193f956140ce13241f4ef7bbdfb0b92dacb37f8acfaf0fc4eae7",
+    "p11_script_sha256": "a314e540d2e7ebf89092ab1efc191566249039add55c3e4f9469b29e50d8d545",
+    "fid": 5.6759614238695235,
+    "fid_seconds": 185.2745623588562,
+    "generation_seconds": 8472.570702314377,
+    "png_count": 50000,
+    "batch_artifact_rows": 3125,
+    "gpu_before_generation": {
+      "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+      "name": "Tesla V100-SXM2-32GB",
+      "memory_total_mib": 32768,
+      "memory_used_mib": 27538,
+      "memory_free_mib": 4955,
+      "utilization_percent": 0,
+      "compute_processes": [
+        {
+          "pid": 501644,
+          "process_name": "/raid/huanghonglin/qwen38/src/llama.cpp/build-v100/bin/llama-server",
+          "used_memory_mib": 11394
+        },
+        {
+          "pid": 362407,
+          "process_name": "/raid/litengjun/local/llama.cpp/build-cuda12/bin/llama-server",
+          "used_memory_mib": 16138
+        }
+      ],
+      "exclusive": false
+    },
+    "gpu_uuids_used": [
+      "GPU-a413347d-e341-ea31-7b08-2edac0221c5b"
+    ],
+    "gpu_before_fid": {
+      "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+      "name": "Tesla V100-SXM2-32GB",
+      "memory_total_mib": 32768,
+      "memory_used_mib": 27942,
+      "memory_free_mib": 4551,
+      "utilization_percent": 0,
+      "compute_processes": [
+        {
+          "pid": 501644,
+          "process_name": "/raid/huanghonglin/qwen38/src/llama.cpp/build-v100/bin/llama-server",
+          "used_memory_mib": 11394
+        },
+        {
+          "pid": 362407,
+          "process_name": "/raid/litengjun/local/llama.cpp/build-cuda12/bin/llama-server",
+          "used_memory_mib": 16138
+        },
+        {
+          "pid": 4087127,
+          "process_name": "/raid/huanghonglin/workspace/Generative/P06_20261020_01/env/bin/python3.9",
+          "used_memory_mib": 404
+        }
+      ],
+      "exclusive": false
+    },
+    "gpu_after_fid": {
+      "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+      "name": "Tesla V100-SXM2-32GB",
+      "memory_total_mib": 32768,
+      "memory_used_mib": 27942,
+      "memory_free_mib": 4551,
+      "utilization_percent": 11,
+      "compute_processes": [
+        {
+          "pid": 501644,
+          "process_name": "/raid/huanghonglin/qwen38/src/llama.cpp/build-v100/bin/llama-server",
+          "used_memory_mib": 11394
+        },
+        {
+          "pid": 362407,
+          "process_name": "/raid/litengjun/local/llama.cpp/build-cuda12/bin/llama-server",
+          "used_memory_mib": 16138
+        },
+        {
+          "pid": 4087127,
+          "process_name": "/raid/huanghonglin/workspace/Generative/P06_20261020_01/env/bin/python3.9",
+          "used_memory_mib": 404
+        }
+      ],
+      "exclusive": false
+    },
+    "fid_invocation_attempts": 1,
+    "optimizer_updates": 0,
+    "P100_calls": 0
+  },
+  "historical_points_verified_by_original_stage0": {
+    "0.0": {
+      "fid": 7.092783475037436,
+      "origin": "P8/VainF EMA Raw P50 probe",
+      "result": {
+        "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_PROTOCOL_STUDY_20261106/验收/sampling_probe/ema50k.json",
+        "bytes": 264140,
+        "sha256": "210ff6215b89d997d28275e97e4fe1df2b565ce5c9071ce1a81073d727aa9ac8",
+        "expected_sha256": null,
+        "matches_expected": true
+      },
+      "model": {
+        "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_PROTOCOL_STUDY_20261106/验收/assets/ema_diffusers/ddpm_ema_cifar10/unet/diffusion_pytorch_model.bin",
+        "bytes": 143102129,
+        "sha256": "6a445c5ba3c6e6cf20a002be351cd813f6b81a1313cd77dfab03650439ee69f3",
+        "expected_sha256": "6a445c5ba3c6e6cf20a002be351cd813f6b81a1313cd77dfab03650439ee69f3",
+        "matches_expected": true
+      },
+      "protocol_checks": {
+        "protocol_identified": true,
+        "samples_50000": true,
+        "batch_size_16": true,
+        "seed_20261024": true,
+        "reference_sha": true,
+        "fid_implementation": true,
+        "fid": true,
+        "noise_bank_3125": true,
+        "source_model_sha_matches_P10_translation_manifest": true
+      },
+      "raw_to_P10_base_state": {
+        "tensor_count": 328,
+        "max_abs_error": 0.0,
+        "shape_mismatch_keys": [],
+        "dtype_mismatch_keys": [],
+        "non_bitwise_equal_keys": []
+      },
+      "noise_hash_count": 3125,
+      "noise_matches_P11_s05": true
+    },
+    "0.5": {
+      "fid": 5.408982766483007,
+      "origin": "P11 historical P50 scale result",
+      "result": {
+        "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/result.json",
+        "bytes": 3733,
+        "sha256": "9f2bbee478380fbeee3ef4b8ebe38bba1767f3d18c40ba742ce337c97ff2af16",
+        "expected_sha256": null,
+        "matches_expected": true
+      },
+      "model": {
+        "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/merge_models/ema_scale_0p5/diffusion_pytorch_model.bin",
+        "bytes": 145128207,
+        "sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+        "expected_sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+        "matches_expected": true
+      },
+      "merge_registry_entry": {
+        "weights": [
+          0.125,
+          0.125,
+          0.125,
+          0.125
+        ],
+        "weights_sum": 0.5,
+        "model_checkpoint": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/merge_models/ema_scale_0p5/diffusion_pytorch_model.bin",
+        "model_sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+        "merge_formula_max_abs_error": 4.76837158203125e-07,
+        "task_vector_base": "P10 VainF EMA translated snapshot",
+        "base_model_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+        "branch_checkpoint_sha256": [
+          "80a563ec6f3d8cfb7746b87acbe7ddbc2562396af324dd7929d5213c32d4c0b5",
+          "ab8671905adb797d91cae373296444367559a7ba69013fe52907d7e049ad635d",
+          "5490ac591e1cae49cd56cd1675a78e193cb52c58424874521548db2aaca4716e",
+          "2339d4e543470ef71143494ae528e13484cf1576744d9642d268f9aa6305d3b5"
+        ],
+        "merged_state_sha256": "e9813c5e8519de754b6a29156f65e4f5442b3afe854974908b425809ef74cca9"
+      },
+      "protocol_checks": {
+        "completed": true,
+        "protocol_P50": true,
+        "sample_count_50000": true,
+        "batch_size_16": true,
+        "seed_20261024": true,
+        "reference_sha": true,
+        "fid_implementation": true,
+        "leading_50_timestep_grid": true,
+        "noise_bank_has_3125": true,
+        "expected_fid": true,
+        "model_sha": true,
+        "scheduler_sha": true,
+        "eta_zero": true
+      },
+      "noise_hash_count": 3125
+    },
+    "1.0": {
+      "fid": 6.673130405677625,
+      "origin": "P10 historical EMA Equal P50 result",
+      "result": {
+        "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/evaluation/ema_deme_equal_p50/result.json",
+        "bytes": 6000,
+        "sha256": "8fb791dd8adfb674af3351edb4b39959a7a499e0973083602c079185ffd2335a",
+        "expected_sha256": null,
+        "matches_expected": true
+      },
+      "model": {
+        "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/evaluation/ema_deme_equal_p50/merge_equal/diffusion_pytorch_model.bin",
+        "bytes": 145128207,
+        "sha256": "6d2029a1893c694d1a46e19548cf636a576dda27b2f64122766afcfe780d91b1",
+        "expected_sha256": "6d2029a1893c694d1a46e19548cf636a576dda27b2f64122766afcfe780d91b1",
+        "matches_expected": true
+      },
+      "merge_registry_entry": {
+        "weights": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "weights_sum": 1.0,
+        "model_checkpoint": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/evaluation/ema_deme_equal_p50/merge_equal/diffusion_pytorch_model.bin",
+        "model_sha256": "6d2029a1893c694d1a46e19548cf636a576dda27b2f64122766afcfe780d91b1",
+        "merge_formula_max_abs_error": 4.76837158203125e-07,
+        "task_vector_base": "P10 VainF EMA translated snapshot",
+        "base_model_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+        "branch_checkpoint_sha256": [
+          "80a563ec6f3d8cfb7746b87acbe7ddbc2562396af324dd7929d5213c32d4c0b5",
+          "ab8671905adb797d91cae373296444367559a7ba69013fe52907d7e049ad635d",
+          "5490ac591e1cae49cd56cd1675a78e193cb52c58424874521548db2aaca4716e",
+          "2339d4e543470ef71143494ae528e13484cf1576744d9642d268f9aa6305d3b5"
+        ],
+        "merged_state_sha256": "239c38aa0536e676c5f751e995dd3d58602b558be2db795630e87ae8219cc89e"
+      },
+      "protocol_checks": {
+        "completed": true,
+        "protocol_P50": true,
+        "sample_count_50000": true,
+        "batch_size_16": true,
+        "seed_20261024": true,
+        "reference_sha": true,
+        "fid_implementation": true,
+        "leading_50_timestep_grid": true,
+        "noise_bank_has_3125": true,
+        "expected_fid": true,
+        "model_sha": true,
+        "scheduler_sha": true
+      },
+      "noise_hash_count": 3125
+    }
+  },
+  "p20_partial_package_remains_unchanged": true,
+  "p10_p19_files_modified": false,
+  "training_updates": 0,
+  "image_regeneration": 0,
+  "new_p100_calls": 0,
+  "new_scale_search": 0,
+  "p21_started": false
+}

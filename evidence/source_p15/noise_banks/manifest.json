@@ -1,0 +1,80 @@
+[
+  {
+    "name": "A1_nonema_raw_P100",
+    "result_json": "deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/ema_raw_P100_corrected_confirm50000_seed20261024/result.json",
+    "noise_hashes": "A1_nonema_raw_P100_noise_bank_hashes.json",
+    "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+    "count": 3125,
+    "source_noise_hashes": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/ema_raw_P100_corrected_confirm50000_seed20261024/noise_bank_hashes.json"
+  },
+  {
+    "name": "A2_nonema_equal_P100",
+    "result_json": "deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s1p0_P100_corrected_confirm50000_seed20261024/result.json",
+    "noise_hashes": "A2_nonema_equal_P100_noise_bank_hashes.json",
+    "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+    "count": 3125,
+    "source_noise_hashes": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s1p0_P100_corrected_confirm50000_seed20261024/noise_bank_hashes.json"
+  },
+  {
+    "name": "A3_ema_scale05_P100",
+    "result_json": "deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s0p5_P100_corrected_confirm50000_seed20261024/result.json",
+    "noise_hashes": "A3_ema_scale05_P100_noise_bank_hashes.json",
+    "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+    "count": 3125,
+    "source_noise_hashes": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s0p5_P100_corrected_confirm50000_seed20261024/noise_bank_hashes.json"
+  },
+  {
+    "name": "P11_ema_raw_P100",
+    "result_json": "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/ema_raw_P100_corrected_confirm50000_seed20261024/result.json",
+    "noise_hashes": "P11_ema_raw_P100_noise_bank_hashes.json",
+    "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+    "count": 3125,
+    "source_noise_hashes": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/ema_raw_P100_corrected_confirm50000_seed20261024/noise_bank_hashes.json"
+  },
+  {
+    "name": "P11_ema_equal_P100",
+    "result_json": "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s1p0_P100_corrected_confirm50000_seed20261024/result.json",
+    "noise_hashes": "P11_ema_equal_P100_noise_bank_hashes.json",
+    "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+    "count": 3125,
+    "source_noise_hashes": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s1p0_P100_corrected_confirm50000_seed20261024/noise_bank_hashes.json"
+  },
+  {
+    "name": "P11_ema_scale05_P50",
+    "result_json": "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/result.json",
+    "noise_hashes": "P11_ema_scale05_P50_noise_bank_hashes.json",
+    "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+    "count": 3125,
+    "source_noise_hashes": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/noise_bank_hashes.json"
+  },
+  {
+    "name": "B1_minSNR_equal_P50",
+    "result_json": "../minsnr/p50/B1_equal/result.json",
+    "noise_hashes": "B1_minsnr_equal_P50_noise_bank_hashes.json",
+    "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+    "count": 3125,
+    "source_noise_hashes": "deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s1p0_P50_confirm50000_seed20261024/noise_bank_hashes.json"
+  },
+  {
+    "name": "B2_minSNR_scale05_P50",
+    "result_json": "../minsnr/p50/B2_scale05/result.json",
+    "noise_hashes": "B2_minsnr_scale05_P50_noise_bank_hashes.json",
+    "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+    "count": 3125,
+    "source_noise_hashes": "deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/noise_bank_hashes.json"
+  },
+  {
+    "name": "P8_ema_raw_P50",
+    "result_json": "P8 historical: deliverables/DEME_EMA_PROTOCOL_STUDY_20261106/验收/sampling_probe/ema50k.json",
+    "noise_hashes": "P8_ema_raw_P50_noise_bank_hashes.json",
+    "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+    "count": 3125
+  },
+  {
+    "name": "P10_ema_equal_P50",
+    "result_json": "P10 historical: deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/evaluation/ema_deme_equal_p50/result.json",
+    "noise_hashes": "P10_ema_equal_P50_noise_bank_hashes.json",
+    "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+    "count": 3125
+  }
+]

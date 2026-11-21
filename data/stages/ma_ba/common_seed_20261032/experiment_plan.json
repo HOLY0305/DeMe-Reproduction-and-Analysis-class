@@ -1,0 +1,78 @@
+{
+  "status": "stopped_after_screening",
+  "training_seed": 20261032,
+  "purpose": "Independent-seed confirmation of whether a fresh merge-aware utility signal can improve merged-model FID over Equal allocation.",
+  "scope_adjustment": "Two arms only: Equal and merge-aware. Fixed-skew was indistinguishable from Equal in the prior seed; local-loss was worse. Do not repeat those arms in this confirmatory seed.",
+  "source_training_seed": 20261032,
+  "common_prefix_updates_per_branch": 12000,
+  "branches": [
+    [
+      0,
+      250
+    ],
+    [
+      250,
+      500
+    ],
+    [
+      500,
+      750
+    ],
+    [
+      750,
+      1000
+    ]
+  ],
+  "training_config": {
+    "base_model": "google/ddpm-cifar10-32@267b167dc01f0e4e61923ea244e8b988f84deb80",
+    "train_batch_size": 64,
+    "learning_rate": 0.0002,
+    "kd_global_ratio": 0.4,
+    "ema": true,
+    "adapter_only": true,
+    "checkpoint_every_updates": 1000,
+    "gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b"
+  },
+  "merge_utility_signal": {
+    "method": "Same DeMe equal-anchor finite-difference calibration as seed 20261031, recomputed from this seed's own checkpoints.",
+    "checkpoints": [
+      8000,
+      10000,
+      12000
+    ],
+    "samples_per_candidate_per_bank": 2048,
+    "bank_seeds": [
+      20261451,
+      20261452
+    ],
+    "cost_measure": "per-process SM-active seconds",
+    "decision": "Normalize positive mean utility only when the highest-utility branch agrees across both banks; otherwise stop this adaptive arm before continuation."
+  },
+  "locked_arm_comparison": {
+    "arms": [
+      "equal",
+      "merge_aware"
+    ],
+    "compute_budget": "B = T_merge_signal + T_8K_total; T_8K_total is the measured cost of +2K updates on each of four branches. Charge the full fresh merge-signal cost to merge-aware; Equal uses B for training.",
+    "merge_weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "final_evaluation": "50,000 samples per arm, 50-step DDIM, common sample seed 20261402, same fixed CIFAR-10 reference statistics.",
+    "analysis": "Paired sample-index bootstrap after both FIDs; intervals condition on fixed trained models and do not replace a third training-seed replication."
+  },
+  "decision_rule": "This is a screening replication after one negative seed. If merge-aware is again worse than Equal or the fresh signal is unstable, stop this MA-BA variant rather than launch another seed.",
+  "stop_decision": "The completed 20261031 online allocation screen was negative for merge-aware and local-loss; stop this implementation without spending the multi-hour independent-seed replication.",
+  "seed_20261032_partial_run": {
+    "branch_00_updates_observed": 5064,
+    "latest_checkpoint_step": 5000,
+    "exit_status": 143,
+    "termination": "intentional stop after valid checkpoint; other users processes untouched",
+    "wall_seconds": 1475,
+    "pmon_sm_active_seconds_sampled": 892.76,
+    "pmon_samples": 1456,
+    "peak_process_memory_mib": 4936
+  }
+}

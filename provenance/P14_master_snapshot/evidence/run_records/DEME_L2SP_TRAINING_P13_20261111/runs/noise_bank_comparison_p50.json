@@ -1,0 +1,57 @@
+{
+  "protocol": "P50 leading DDIM; seed=20261024+batch_index; batch_size=16",
+  "manifests": {
+    "P13_L2SP_equal_P50": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/runs/evaluations/l2sp_deme_equal_p50_50000_seed20261024/noise_bank_hashes.json",
+      "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+      "batches": 3125
+    },
+    "P13_L2SP_scale0p5_P50": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/runs/evaluations/l2sp_deme_scale_0p5_p50_50000_seed20261024/noise_bank_hashes.json",
+      "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+      "batches": 3125
+    },
+    "P10_EMA_DeMe_equal_P50": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/evaluation/ema_deme_equal_p50/noise_bank_hashes.json",
+      "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+      "batches": 3125
+    },
+    "P11_DeMe_scale0p5_P50": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/noise_bank_hashes.json",
+      "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+      "batches": 3125
+    },
+    "P12_Pooled_P50": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_POOLED_CONTROL_P12_20261110/runs/evaluations/pooled80k_p50_50000_seed20261024/noise_bank_hashes.json",
+      "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+      "batches": 3125
+    }
+  },
+  "comparisons": {
+    "P13_L2SP_equal_P50": {
+      "common_batches": 3125,
+      "matching_hashes": 3125,
+      "mismatches": 0
+    },
+    "P13_L2SP_scale0p5_P50": {
+      "common_batches": 3125,
+      "matching_hashes": 3125,
+      "mismatches": 0
+    },
+    "P10_EMA_DeMe_equal_P50": {
+      "common_batches": 3125,
+      "matching_hashes": 3125,
+      "mismatches": 0
+    },
+    "P11_DeMe_scale0p5_P50": {
+      "common_batches": 3125,
+      "matching_hashes": 3125,
+      "mismatches": 0
+    },
+    "P12_Pooled_P50": {
+      "common_batches": 3125,
+      "matching_hashes": 3125,
+      "mismatches": 0
+    }
+  }
+}

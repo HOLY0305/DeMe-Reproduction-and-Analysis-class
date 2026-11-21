@@ -1,0 +1,10 @@
+{
+  "status": "COMPLETE",
+  "variant": "A",
+  "completed_step": 2000,
+  "input_event_cursor": 8000,
+  "payload_sha256": "a51bba37d82afa9f7b2819829a8f50c291e5757dd3f390f7a409c6724af8018e",
+  "config_hash": "2bfb56523bbb55add703ce5cd91d329d56b5bf7b01bfc5d9ee421bc763bfbd0a",
+  "model_identity_hash": "5d154d08b91be38bcb0c54a5db0cfd377aa6568435172f51d8efb0c565a0c513",
+  "created_utc": "2026-11-19T07:54:27Z"
+}

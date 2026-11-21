@@ -1,0 +1,41 @@
+{
+  "method": "fixed DeMe TaskVector.learn_addition",
+  "formula": "theta_0 + sum_i w_i * (theta_i - theta_0)",
+  "gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+  "gpu_name": "Tesla V100-SXM2-32GB",
+  "ddim_steps": 50,
+  "search_samples_per_candidate": 5000,
+  "final_samples": 50000,
+  "sample_seed_search": 20261023,
+  "sample_seed_final": 20261024,
+  "reference": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_train",
+  "fid_implementation": "pytorch-fid==0.3.0, InceptionV3 pool3 (2048D)",
+  "coefficient_search": {
+    "coarse": "all 4D simplex grid points with step 0.5, w_i >= 0, sum(w_i) <= 1; plus equal-weight and official-code example anchors",
+    "fine": "step 0.25 local 4D grid around the best coarse point, restricted to the simplex",
+    "paper_grid_note": "The paper specifies variable-step grid search but does not publish CIFAR-10 coefficient bounds or grid values."
+  },
+  "fixed_source_sha256": {
+    "train_unconditional_deme.py": "aaa91a01940a919906d90eaf39470f191c1816d5cf85598058376c744936cb33",
+    "merge.py": "bd02a47374e41e4782910c12e792e8846bb5c53fd7318f861449abddd86a0daf",
+    "task_vectors.py": "4b3e6bf03ccd5ac7519e488d4586154df3caa0231dd9717cb4010eb1d51c5601"
+  },
+  "branch_checkpoints": [
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/branch_00/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "51b53ba425fb349cda5efd11c9f07eca2fbb4103b82e7e6f507446ae94687727"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/branch_01/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "0aedc86bee8c63e47116b6177004c9960ab8d3338c46b986a19f808b5fd1dc2b"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/branch_02/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "409962a73069b0a9ef4c8c8a2893af1c45d513218248c156cb3e8a53634a8f59"
+    },
+    {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/branch_03/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "8d6ddbaa49625b906ddc557133ecac503ad7d4eff46f44e6559b46c2638a21e3"
+    }
+  ]
+}

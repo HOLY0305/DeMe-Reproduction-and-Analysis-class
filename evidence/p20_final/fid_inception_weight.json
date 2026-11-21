@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "source": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/torch_cache/hub/checkpoints/pt_inception-2015-12-05-6726825d.pth",
+    "bytes": 95628359,
+    "sha256": "6726825d0af5f729cebd5821db510b11b1cfad8faad88a03f1befd49fb9129b2",
+    "expected_sha256": "6726825d0af5f729cebd5821db510b11b1cfad8faad88a03f1befd49fb9129b2",
+    "matches_expected": true
+  },
+  "p20_copy": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/torch_cache/hub/checkpoints/pt_inception-2015-12-05-6726825d.pth",
+    "bytes": 95628359,
+    "sha256": "6726825d0af5f729cebd5821db510b11b1cfad8faad88a03f1befd49fb9129b2",
+    "expected_sha256": "6726825d0af5f729cebd5821db510b11b1cfad8faad88a03f1befd49fb9129b2",
+    "matches_expected": true
+  },
+  "copy_matches_historical_p10_p19_cache": true,
+  "source_writes": 0
+}

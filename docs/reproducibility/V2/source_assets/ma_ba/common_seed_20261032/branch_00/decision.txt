@@ -1,0 +1,1 @@
+INTENTIONALLY STOPPED after update 5,064. Latest checkpoint-5000 is preserved. Stop followed the completed seed-20261031 negative online allocation screen; this is not a training-code failure.

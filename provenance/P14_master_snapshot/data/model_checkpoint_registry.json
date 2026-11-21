@@ -1,0 +1,1015 @@
+[
+  {
+    "model_id": "google_ddpm_cifar10_nonema",
+    "path": "deliverables/DEME_REAL_EXPERIMENT_20261022/assets/model/google-ddpm-cifar10-32-267b167",
+    "revision": "267b167dc01f0e4e61923ea244e8b988f84deb80",
+    "sha256_bin": "ac3416a548879738893e935b42cab9119f51745b62bec4b6d8375e4d86e98ea4",
+    "sha256_safetensors": "1558dbe3fb093b0857d473e376b711eeda1b186c557be5e85b3a56300cd49f0f",
+    "source": "google/ddpm-cifar10-32",
+    "status": "verified snapshot; .bin/.safetensors tensor equality recorded",
+    "tensor_count": 328,
+    "type": "pretrained_base"
+  },
+  {
+    "model_id": "vainf_diff_pruning_ema_source",
+    "path": "deliverables/DEME_EMA_PROTOCOL_STUDY_20261106/验收/assets/source",
+    "sha256_source_archive": "f46825d6b9f9801ab9515846bb2fd12e57025656184ca37afae35dba328c21c3",
+    "sha256_source_weights": "6a445c5ba3c6e6cf20a002be351cd813f6b81a1313cd77dfab03650439ee69f3",
+    "source": "VainF/Diff-Pruning v0.0.1",
+    "status": "source manifest identifies EMA export",
+    "type": "pretrained_ema_source"
+  },
+  {
+    "attention_key_renames": {
+      "to_k": "key",
+      "to_out.0": "proj_attn",
+      "to_q": "query",
+      "to_v": "value"
+    },
+    "model_id": "vainf_ema_converted_base",
+    "path": "deliverables/DEME_BASE_SENSITIVITY_20261108/assets/ema_converted_base/diffusion_pytorch_model.bin",
+    "sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+    "source": "VainF EMA translated to pinned local Diffusers names",
+    "status": "strict load and reload tensor exact recorded",
+    "strict_load": true,
+    "tensor_count": 328,
+    "type": "training_base"
+  },
+  {
+    "images": 50000,
+    "license": "unknown on Hub card",
+    "model_id": "cifar10_train_data",
+    "path": "deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_train",
+    "revision": "0b2714987fa478483af9968de7c934580d0bb9a2",
+    "sha256_source_parquet": "8428b53a88a11ac374111006708df51469e315a22ac6d66470afd9c78d2ae883",
+    "source": "uoft-cs/cifar10",
+    "type": "dataset"
+  },
+  {
+    "model_id": "cifar10_fid_reference_train50k",
+    "path": "deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+    "sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+    "source": "local CIFAR-10 train set; pytorch-fid 0.3.0 stats",
+    "type": "fid_reference"
+  },
+  {
+    "branch": 0,
+    "model_id": "P10_google_full_branch_0",
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/branch_00",
+    "sha256": "51b53ba425fb349cda5efd11c9f07eca2fbb4103b82e7e6f507446ae94687727",
+    "status": "status file present",
+    "status_record": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/branch_00/status.txt",
+    "type": "trained_branch_checkpoint",
+    "updates": 20000
+  },
+  {
+    "branch": 1,
+    "model_id": "P10_google_full_branch_1",
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/branch_01",
+    "sha256": "0aedc86bee8c63e47116b6177004c9960ab8d3338c46b986a19f808b5fd1dc2b",
+    "status": "status file present",
+    "status_record": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/branch_01/status.txt",
+    "type": "trained_branch_checkpoint",
+    "updates": 20000
+  },
+  {
+    "branch": 2,
+    "model_id": "P10_google_full_branch_2",
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/branch_02",
+    "sha256": "409962a73069b0a9ef4c8c8a2893af1c45d513218248c156cb3e8a53634a8f59",
+    "status": "status file present",
+    "status_record": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/branch_02/status.txt",
+    "type": "trained_branch_checkpoint",
+    "updates": 20000
+  },
+  {
+    "branch": 3,
+    "model_id": "P10_google_full_branch_3",
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/branch_03",
+    "sha256": "8d6ddbaa49625b906ddc557133ecac503ad7d4eff46f44e6559b46c2638a21e3",
+    "status": "status file present",
+    "status_record": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/branch_03/status.txt",
+    "type": "trained_branch_checkpoint",
+    "updates": 20000
+  },
+  {
+    "branch": 0,
+    "model_id": "P10_vainf_ema_full_branch_0",
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_00",
+    "sha256": "80a563ec6f3d8cfb7746b87acbe7ddbc2562396af324dd7929d5213c32d4c0b5",
+    "status": "status file present",
+    "status_record": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_00/status.txt",
+    "type": "trained_branch_checkpoint",
+    "updates": 20000
+  },
+  {
+    "branch": 1,
+    "model_id": "P10_vainf_ema_full_branch_1",
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_01",
+    "sha256": "ab8671905adb797d91cae373296444367559a7ba69013fe52907d7e049ad635d",
+    "status": "status file present",
+    "status_record": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_01/status.txt",
+    "type": "trained_branch_checkpoint",
+    "updates": 20000
+  },
+  {
+    "branch": 2,
+    "model_id": "P10_vainf_ema_full_branch_2",
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_02",
+    "sha256": "5490ac591e1cae49cd56cd1675a78e193cb52c58424874521548db2aaca4716e",
+    "status": "status file present",
+    "status_record": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_02/status.txt",
+    "type": "trained_branch_checkpoint",
+    "updates": 20000
+  },
+  {
+    "branch": 3,
+    "model_id": "P10_vainf_ema_full_branch_3",
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_03",
+    "sha256": "2339d4e543470ef71143494ae528e13484cf1576744d9642d268f9aa6305d3b5",
+    "status": "status file present",
+    "status_record": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_03/status.txt",
+    "type": "trained_branch_checkpoint",
+    "updates": 20000
+  },
+  {
+    "branch": 0,
+    "model_id": "P13_l2sp_branch_0",
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/runs/formal_l2sp_baseline/branch_00",
+    "sha256": "56ffc773b11a2ce7ba90da3cb36becc94badd6441fcbd31cb0fdb96ddf77d1d2",
+    "status": "status file present",
+    "status_record": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/runs/formal_l2sp_baseline/branch_00/status.txt",
+    "type": "trained_branch_checkpoint",
+    "updates": 20000
+  },
+  {
+    "branch": 1,
+    "model_id": "P13_l2sp_branch_1",
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/runs/formal_l2sp_baseline/branch_01",
+    "sha256": "eea884e1de8e55bc209cf435fac850eabcb42fbc8769d4932d03cafaea7b062d",
+    "status": "status file present",
+    "status_record": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/runs/formal_l2sp_baseline/branch_01/status.txt",
+    "type": "trained_branch_checkpoint",
+    "updates": 20000
+  },
+  {
+    "branch": 2,
+    "model_id": "P13_l2sp_branch_2",
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/runs/formal_l2sp_baseline/branch_02",
+    "sha256": "83305fa92b9a1c5c85689c1c9b1ab432dcc4894a968a0dce233f3aef837f4f03",
+    "status": "status file present",
+    "status_record": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/runs/formal_l2sp_baseline/branch_02/status.txt",
+    "type": "trained_branch_checkpoint",
+    "updates": 20000
+  },
+  {
+    "branch": 3,
+    "model_id": "P13_l2sp_branch_3",
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/runs/formal_l2sp_baseline/branch_03",
+    "sha256": "670e9fc628baeac014161a36aa6dbe50233d2cf04e7b1abf95b910c84626be26",
+    "status": "status file present",
+    "status_record": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/runs/formal_l2sp_baseline/branch_03/status.txt",
+    "type": "trained_branch_checkpoint",
+    "updates": 20000
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0001",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "b2a061c3e07cc58c1c8d222c1a1d56ba4ad71490dfd1fa6366f058f50eac4f61",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/final_fid.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0003",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "033f88316096c54647ad769d3e0ba78729ee001caa333efeefc24dd37165773a",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/horizon_branch0_plus2k_branch2_minus2k/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0004",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "d7054e3ea897813bba4a25853f9e50af4f0ab86fe19f8cc19d6c141f893d6cc8",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b2_to_b0/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0005",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "ad117410a19ee28454ad17c65f3964decf5e2ae7db74a05b20254a110ee7d5e2",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b1_to_b2/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0006",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "89238a226bf2b88de444a20b5a3283ebf158e132d496cb3c493e949fc0138418",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/coarse_09/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0007",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "aae990096bee2dc24f97621b42fbe8af3545cf1d449a797b69f5f5e9d92bfe83",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b2_to_b3/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0008",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "e70efa4ab5d70b1e9bbb6d9d57dde52c42e6ecd4c156e82781a385ae5cb549a1",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b1_to_b3/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0009",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "73051a4d3e39fa06803df5594114340e46f456d3944de06acca753e5d8701b92",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/coarse_05/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0010",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "609e466263b983569d7bc34d6471b4e9e08ad4c643bb5cf80b88a4e6ab908ad6",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b0_to_b3/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0011",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "65889fe89074a986757ad77f2307bf26b6fc383b1b5019c9bf0616886ffea738",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b0_to_b1/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0012",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "6ccece2c983b2c9a02ee1324f284eb0dce146be6e1dabe98a8b2058ab7f821d4",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/coarse_01/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0013",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "ec7cd22b941019c2d34b1dca60c58e515960e8f7f862560dee856705a2e59206",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/horizon_branch2_plus2k_branch0_minus2k/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0014",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "0125c5f188a467d4fde9af05b7cf8deb406553c46a65eee56909f3b3a74ecf74",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/coarse_08/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0015",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "b100fae870519668ea8278b7f1b8c48523a5ebd7850f37ca6e1af608a5654546",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/coarse_12/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0016",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "467c1caf283164ad0491f6a3e4ab35bf7a643c2080ccc4f7a27ced1d520fbc25",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/coarse_07/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0017",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "3ba17a42ccd5732117d186f3ddbd3e1aa9fadaad3df2dba08a6292ee1886f83c",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/coarse_03/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0018",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "f109ecce5515941b7c30df8c3e7171417264020d1fe769b2c7f0189aac1284b7",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b0_to_b2/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0019",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "f681cddbb680d1213367134caabb3f3717fda7f3598b78311dca34b4f6ec8cb8",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/coarse_16/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0020",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "ed194aa600c07534fa8f6b026cd2472bb717a4f1b6c01e38be9b789c9a161bbb",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/coarse_15/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0021",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "eb7f43d9a4f3a35758e0a482ab1ff6850f211aca8fb3eb7f0c00e6599e0aa59e",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/coarse_02/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0022",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "bbe20dbd9f872554a30d58089a312138f9ed18b8b52306905a2ac974fe5c4f87",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/coarse_13/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0024",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "7e73c9aacc3bcb4a290a0d9504dc8772bdfd0ab006d0efeeca2f68381c311166",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b3_to_b2/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0025",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "0f22ca6e31ae11addf1a9bb029c55878c1470d22e08eed1e2e887245c3bbeb20",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/coarse_00/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0026",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "4aa17f75aaa119ef6d7ac4f7f0907946b3cd9894b290d10bc66eda81cf328068",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b3_to_b1/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0027",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "1a796fc670a76968aec6eb4112210c36713ec83cdbd695b421ef2049d1ee8c8c",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/coarse_06/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0028",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "9de0d02bab9b5fba14ffd3b5302cea11d15cb77f4cda429ec4d825809eccce8c",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/coarse_14/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0029",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "cba801a5e9ec3cd6dae4c7a695606078516a90b561d5af1ab0dde1527968d689",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/horizon_equal_10k/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0030",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "cc78f74c3b23a23b39bc4b18b15e9c752b5aa905e7816d11df5277627b8ef107",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/coarse_04/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0031",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "d107a67ccd054a53c65ced05b89b621604d05c2a05ae4bf4991c01f601c42f1f",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/coarse_10/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0032",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "2161652ab005e32f79fed7476258450e268c1269ce660f893c242141725ee97e",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b1_to_b0/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0033",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "9620c81e51289b622463cd32a233f95407d3e4bab17745d83ee973e2c2ecfc71",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b2_to_b1/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0034",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "44ebe88bd21d227462f6a12e47ffe4eccd7e4a3e231fa581c738950b64604eae",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b3_to_b0/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0035",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "5209c304178925a68b128520a0f35614b42e4f8678559a0a409edf2ab2ea918d",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/fixed_skew/evaluation/fid_50k.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0036",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "8f1bc09823968588d00cfe320133300d16fd82810a00ce0018693885735dc70e",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/merge_aware/evaluation/fid_50k.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0037",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "ef85eb124e7ce168a02e6bd2d9e2e7673079d48050b065065cbcbf24d3bf7ee0",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/equal/evaluation/fid_50k.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "google_non_ema",
+    "model_id": "DEME-0038",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "79b345362b6641d2cbb4eb54c658fd44d9d1de13fa2ef9422fecceccc36f4273",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/local_loss/evaluation/fid_50k.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0039",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "3dc80ee8d85a2c3ff2ab859ce2695836684794f3a01731e531291c46612b206f",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/final_fid.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0040",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "94620727b203b777c4c3304ed57cd6bf7b1546592e72417adc58679e3a18f7bd",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/final_fid_refined.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0041",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "9116b15d9b01cb0a6d1914de0e1c83d151ee603792f64cc518aea833cdfa53e7",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_11/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0042",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "faf8212ab4a6023844a59a005102c1520f71a5f3e2b1b06ab5df139627ffb873",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_27/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0043",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "4a97fbb9a12fb23d8004ffb7e09cdf1417c8968cd36996404fcc063527258827",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_14/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0044",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "683068852e28093f500df92995318ce4892609b79fc624ad5a07c28983022a5a",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_33/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0045",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "430ecd5a0b2478c9a6935526e46a631fadc3e20eb9c15d37289a88889e71ccbc",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_15/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0047",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "b4a19a343c0ba18d2d6fdc0aa5a8f05c2f9de8ea80140a8f8778a179dfef893f",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_03/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0048",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "c213eb481b8ad208e900acb65792a160575efcd902ce114c9447ef2721de380c",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_06/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0049",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "72cb957001d18500dcc641312645b56813700854dbf01772120d523f3b5e71ff",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_23/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0050",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "0eb36ce07758721822e958ca45cdabf7167e0ec3adbc068442d9e73a4f020036",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_07/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0051",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "c33b70073ab8380008e231bf9a72143d4db380b083ad056aa17378aaa64ac71f",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_29/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0052",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "894c305349beeffb8a76a22973fc5651906d5b039bc0ff06f01ed9ddcba1a47e",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_05/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0053",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "fb37c75671b8928842228210b7b1afd370970358017f3e0020a65f1633cd876c",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/coarse_09/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0054",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "93fb133bd6fa6b274ef04351d41de601bc168728b4aec9aa3adf815719d41f13",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_37/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0055",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "12fd414d21906701b876dfe70088e1032401e5a0e18f5b01c985bb8b743fc67f",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/coarse_05/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0056",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "7ecd2aca5d69928b50d0c3445245615def203e2625fbc3eeaca5c9e9749eedfd",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_04/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0057",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "2a3b577447c0c1f9ec505ea0bb27889dca46fec9c0e2977fa9ba4e184bffea72",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_35/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0058",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "c6347873f8a459a680788f792418317570020c51a354de5e6580f6c4678fe818",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/coarse_01/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0059",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "459f5f37ba4d0ba52427e32e1e37a395452189b63764865a56fbe6399c0fc238",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/coarse_08/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0060",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "6f071677802c802b7cf7cec5c678f82b03736a63e7465228d150b8d9de09d9ce",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/coarse_12/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0061",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "91463b404b6c4c8f1fb9462b6bdda3c1bae1cf4023c002dc5e74f96de2b0cd9e",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_12/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0062",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "f8aa113b679dd2b5a481959b445513e5863c52fa60778ea05a9f6299b292b710",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/coarse_07/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0063",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "649e1a2242a4caacc24a22129b568340d64568e21596763436b92e417b9d6124",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/coarse_03/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0064",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "28fbb6fdbbf8ebdabc43558213c67ffcfad04b1de45d487000fde804040a6bbd",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_20/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0065",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "c73362d41ed6909698b5949695b0a140851d22a9c52efc8d8d86c2a49310a823",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/coarse_16/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0066",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "75cc180a753c09860adbd0afa352c736112b37f9bb9614f831fa53bab6dcb3d7",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/coarse_15/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0067",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "fb7a9501788c42bdb17b488c9714050e5663e798deb34503a4753b869d32a9e5",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_32/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0068",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "ebf5bc9cf5832f8ace805ec03d79a313f2deab107821bb9073c8d64c6583a6d6",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_25/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0069",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "10e5caad4c17379e1c2e77df537b8e05c21c489bb0da8e959c00fdf1a70d3783",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_08/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0070",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "3707e0f8238d767098d7f4b91e8fd93bee230586d017ef0555eccb517a9fe54b",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/coarse_02/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0071",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "f739218c73c98c23bbc9dc4b4dafe5ac24df21122c2626e2fe10bd85346f6ea1",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_34/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0072",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "9d4dd9580c70b29c3783ae9d79debb12f072a5264188cb0a5dc3849e0bc2e3e1",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/coarse_13/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0073",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "e03d4ed20a071765347fe11b46b5f68b1a04a79a9963478bb856e7ded8f28eed",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_22/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0074",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "df05a70ccafae633110b705d3357d89685b7485acd21682f88315c292605c58d",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_26/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0076",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "5b89681aa1a7f62accf0b0c47493b85e4622a457e038046d37fecafda3ec72dc",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_00/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0077",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "fe9205886ed22557d12d3ab80548519347dee4061440a33285aa1c14a4013a71",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_24/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0079",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "f961ba2b0b928f5639589dae97252242428aa5fc4c334d1c7e2390cb05643665",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_31/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0080",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "b632cf34026c187630e3510b1ebd435fa3161f4e0616cdf531652812be0049f5",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/coarse_06/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0081",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "7bebc9115cbcbc0f52b1e2ea68ddaa5b2517075e19e0473a96be9a4cbb9c7fe3",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/coarse_14/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0082",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "5a830ebce6cc218c1ca0a68d86bdc6e116e9c74547de15e7ed76712b9fdff82d",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_17/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0083",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "2234e8ec3a4e25a1ff6516f60a257ac83161b8b84b2e65e7fa3723b049150475",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/coarse_04/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0084",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "c1b2d331ea4ea8d4b21f384f968d49963ff5bf406d1edf9daa4f1a4809268ba5",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_10/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0085",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "63c666f7cf8e0e230eb8d005e237f502b0253f2a3d7cafbd1c9a0683e1fb7950",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_13/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0086",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "b2c4c173b2ecdbc9a72e7a99f4e8af9db21089d5d419801e9cda86699a8fe78a",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/coarse_10/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0087",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "23ed8e22007dd74c31feca744c35110ede70c478c07e44e87aefd40e091ccf39",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_18/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0088",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "f3b6512e7859b7ac2c8ce2f65ea617baafc5d13ee9e8040fa78715d1b8f1afd6",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_02/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0089",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "8a8195fa66129c3bf5a57cbc57713204aac7d9eb49929e3b799391314d77e947",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_19/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0090",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "b0f737bc77ef4f9854aa753a09841fbabb219da76ef392b76bdb173e77af878e",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_21/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0091",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "913eae4bec21abaa761e03bba0b53da0f22a11f4082ef210aa15fedac8bd99ca",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_01/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0092",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "b198354f9081e8e42cef0f95235d580c1a39fc61b82c2f57f37429fa71f8ebe0",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_28/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0093",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "378b49a9bc3ec11041819803e8b67f7b1d20cef27b9f74d85696bd5a33aeb9d5",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_16/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0094",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "b3a5b4054613e6e3880aa543c90e96d0802786a808b598b60c7db053f5d0c924",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_36/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0095",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "2d05173cfdfee87aabeb857749810970d9a81cfcb5748c98bf68caf40dfd6dcf",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/finefix_30/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0096",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "b11cb4996833b1ad3990984818e041f36a3cbb41fa136414da57c25d4eedea32",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_CLOSURE_20261104/merge_control_5k/confirmation_50k/scale_matched/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0097",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "8c14fd3f7358f1138db4b0fd4624fbc0591b7239c0c08c89062b05819b1ba30e",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_CLOSURE_20261104/merge_control_5k/confirmation_50k/b0_off_normalized/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0098",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "8b35ac541b3dfe5343c687fe3a9f6d262477d00427e1d5b6a284803f3bc373e5",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_CLOSURE_20261104/merge_control_5k/search/b2_off_normalized/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0099",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "1e33684dd7dff39da4faee92db35b6cf3ed292a447ea940756299cb226c841a4",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_CLOSURE_20261104/merge_control_5k/search/b1_off_normalized/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": null,
+    "model_id": "DEME-0101",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "83c95858ca0845ce9eb82bc816dcb92a287efde9124e7f5d50883806fb2d2875",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_CLOSURE_20261104/merge_control_5k/search/b3_off_normalized/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "vainf_ema",
+    "model_id": "DEME-0104",
+    "sampling_protocol": "P100_legacy_endpoint",
+    "sha256": "1558dbe3fb093b0857d473e376b711eeda1b186c557be5e85b3a56300cd49f0f",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/evaluation/nonema_raw_p100/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "vainf_ema",
+    "model_id": "DEME-0105",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "6d2029a1893c694d1a46e19548cf636a576dda27b2f64122766afcfe780d91b1",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/evaluation/ema_deme_equal_p50/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "vainf_ema",
+    "model_id": "DEME-0108",
+    "sampling_protocol": "P100_legacy_endpoint",
+    "sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P100_legacy_explore4992_seed20261109/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "vainf_ema",
+    "model_id": "DEME-0109",
+    "sampling_protocol": "P100_legacy_endpoint",
+    "sha256": "20e2e0629ff799d734c635b9a29309530f715fd22c1df70c7e420c3027e11403",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p75_P100_legacy_explore4992_seed20261109/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "vainf_ema",
+    "model_id": "DEME-0111",
+    "sampling_protocol": "P100_corrected",
+    "sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/ema_raw_P100_corrected_explore4992_seed20261109/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "vainf_ema",
+    "model_id": "DEME-0115",
+    "sampling_protocol": "P100_legacy_endpoint",
+    "sha256": "5635cf0eab796daae3245cad78598f8539a23a99896abb20b87f3d9db55ef1bb",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p0_P100_legacy_explore4992_seed20261109/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "vainf_ema",
+    "model_id": "DEME-0123",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "becf1dd5774a99fa039132067f6f546ed38473e5ef752b066eb5cdcb1ae94dfa",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_POOLED_CONTROL_P12_20261110/runs/evaluations/pooled80k_p50_50000_seed20261024/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "vainf_ema",
+    "model_id": "DEME-0125",
+    "sampling_protocol": "P100_corrected",
+    "sha256": "2a39463235bb41589e6b3d931052e4ecd497a9ff8889c5f13ed2b2daf1f13400",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/runs/evaluations/l2sp_deme_equal_p100_corrected_50000_seed20261024/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "vainf_ema",
+    "model_id": "DEME-0126",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "65048b607460ba6da59efe38c73c4924737b107816951340cd707a217befe88c",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_L2SP_TRAINING_P13_20261111/runs/evaluations/l2sp_deme_scale_0p5_p50_50000_seed20261024/result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  },
+  {
+    "base_id": "vainf_ema",
+    "model_id": "P8-EMA-RAW-P50-50K",
+    "sampling_protocol": "P50_leading_DDIM",
+    "sha256": "6a445c5ba3c6e6cf20a002be351cd813f6b81a1313cd77dfab03650439ee69f3",
+    "source_result": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/evidence/historical_anchors/p8_ema_raw_p50_result.json",
+    "type": "merged_or_evaluated_checkpoint"
+  }
+]

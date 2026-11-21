@@ -1,0 +1,67 @@
+{
+  "protocol_id": "P17_POSTMERGE_FOUR_EXPERT_KD_AB_V1",
+  "variant": "A",
+  "objective": "L_noise",
+  "preregistration_sha256": "e0dd3aec53662d430ee2a8c5cbdb4be9af5d40ddc461e26e0f9ce2b0d1bcb4d4",
+  "student_checkpoint_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/merge_models/ema_scale_0p5/diffusion_pytorch_model.bin",
+  "student_checkpoint_sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+  "student_initial_state_digest": "e9813c5e8519de754b6a29156f65e4f5442b3afe854974908b425809ef74cca9",
+  "student_parameters": 36237827,
+  "student_trainable_parameters": 36237827,
+  "projection_count": 9,
+  "state_tensor_count": 337,
+  "teachers": [],
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 2e-05,
+    "betas": [
+      0.95,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 1e-06
+  },
+  "lr_scheduler": {
+    "name": "cosine",
+    "warmup_optimizer_updates": 100,
+    "total_optimizer_updates": 2000
+  },
+  "train_seed": 20261118,
+  "microbatch": 16,
+  "gradient_accumulation": 4,
+  "effective_batch": 64,
+  "optimizer_updates": 2000,
+  "input_microbatches": 8000,
+  "input_stream_manifest_sha256": "94a11adc21240c77e5c6b04ea5346b478c7d8b11eb2322e4a5417dfa6a459951",
+  "precision": "FP32",
+  "ema_shadow": false,
+  "gradient_clipping": false,
+  "noise_scheduler": "DDPMScheduler 1000 linear beta_start=0.0001 beta_end=0.02 epsilon",
+  "prediction_type": "epsilon",
+  "environment": {
+    "python": "3.9.25 (main, Nov  3 2025, 22:33:05) \n[GCC 11.2.0]",
+    "torch": "2.0.0+cu118",
+    "torch_cuda": "11.8",
+    "diffusers": "0.15.0.dev0",
+    "diffusers_source": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/diffusers/__init__.py",
+    "torchvision": "0.15.1+cu118",
+    "pytorch_fid_source": "/raid/huanghonglin/workspace/Generative/P06_20261020_01/env/lib/python3.9/site-packages/pytorch_fid/__init__.py",
+    "pytorch_fid_version_expected": "0.3.0",
+    "cuda_visible_device_count": 1,
+    "cuda_device_name": "Tesla V100-SXM2-32GB",
+    "authorized_gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b"
+  },
+  "authorized_gpu_before": {
+    "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+    "name": "Tesla V100-SXM2-32GB",
+    "memory_used_mib": 27538,
+    "memory_free_mib": 4955,
+    "utilization_percent": 0
+  },
+  "code_sha256": {
+    "p17_common.py": "22f081814ee08c1d3973be3ba1a8e948afc77b546682f80b606ab5b04624d10b",
+    "prepare_p17_preflight.py": "b64babcd238e861fac31909ea8bc333df87b3b630be5583e2a6114779d8d26a1",
+    "run_p17_fid50k.py": "e25de246fcae40c463d4158497d84a0fb6da6dfd208208bd9a92b8e12b659b4a",
+    "train_p17.py": "d1a6769d9e98139938f1d68028323992a6b40793549767f93c668dda51be2d0e"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "A": {
+    "variant": "A",
+    "updates": 2000,
+    "events": 8000,
+    "event_aggregate_sha256": "423f3cf9df733d0359273937b7ca11c9b78c740b846e23d7491cbed4f580c743",
+    "checkpoint_steps": [
+      500,
+      1000,
+      1500,
+      2000
+    ],
+    "initial_state_digest": "e9813c5e8519de754b6a29156f65e4f5442b3afe854974908b425809ef74cca9",
+    "training_data_identity": {
+      "dataset_manifest_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_train/dataset_manifest.json",
+      "dataset_manifest_sha256": "595712979f9162fda38f9951011e4aa0f2cd868b663686bfbbe1eba9f618684c",
+      "pixel_tensor_shape": [
+        50000,
+        3,
+        32,
+        32
+      ],
+      "pixel_tensor_dtype": "torch.uint8",
+      "ordered_decoded_rgb_pixel_sha256": "28543e0281cbc3c16c0809c2c80100125231fb65d1164b3065bd2dda57476602",
+      "source_image_count": 50000,
+      "source_directory": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_train"
+    },
+    "raw_checkpoint": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/runs/training/A/final_raw/diffusion_pytorch_model.bin",
+      "size_bytes": 145124127,
+      "sha256": "ee0f557997ee6c666e829109ead6b5e720c3563d04bf4f13bb4fef38327b9d31",
+      "expected_sha256": null,
+      "matches_expected": true
+    },
+    "ema_checkpoint": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/runs/training/A/final_ema/diffusion_pytorch_model.bin",
+      "size_bytes": 145123295,
+      "sha256": "cb66685d1ab7b0960ec13595857cc4ef8fcdae79d454b6c11a71b1330148d57a",
+      "expected_sha256": null,
+      "matches_expected": true
+    },
+    "update_log": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/runs/training/A/update_log.jsonl",
+      "size_bytes": 1092436,
+      "sha256": "ca2d3a30145dcf935a0fd54ca7dc0c0721c50f9e76aeb8ab1f2ebe653d906361",
+      "expected_sha256": null,
+      "matches_expected": true
+    },
+    "event_log": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/runs/training/A/input_events.jsonl",
+      "size_bytes": 1622890,
+      "sha256": "38d05f1cf82c2668c7c613f8590a8ddccbcff2ded31a0ddab6a85ee7277bc00c",
+      "expected_sha256": null,
+      "matches_expected": true
+    },
+    "summary": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/runs/training/A/training_summary.json",
+      "size_bytes": 3932,
+      "sha256": "331b2dfad17b2a5cb75b043e6dd90d2750d060188532980824965ae6faa24460",
+      "expected_sha256": null,
+      "matches_expected": true
+    },
+    "gradient_norm_min": 0.007566745858639479,
+    "gradient_norm_max": 0.02534896321594715,
+    "gradient_clip_steps": 0,
+    "loss_start": 0.037536860909312963,
+    "loss_end": 0.03003887739032507,
+    "ema_decay_first": 0.0,
+    "ema_decay_last": 0.9966562984751179
+  },
+  "B": {
+    "variant": "B",
+    "updates": 2000,
+    "events": 8000,
+    "event_aggregate_sha256": "423f3cf9df733d0359273937b7ca11c9b78c740b846e23d7491cbed4f580c743",
+    "checkpoint_steps": [
+      500,
+      1000,
+      1500,
+      2000
+    ],
+    "initial_state_digest": "e9813c5e8519de754b6a29156f65e4f5442b3afe854974908b425809ef74cca9",
+    "training_data_identity": {
+      "dataset_manifest_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_train/dataset_manifest.json",
+      "dataset_manifest_sha256": "595712979f9162fda38f9951011e4aa0f2cd868b663686bfbbe1eba9f618684c",
+      "pixel_tensor_shape": [
+        50000,
+        3,
+        32,
+        32
+      ],
+      "pixel_tensor_dtype": "torch.uint8",
+      "ordered_decoded_rgb_pixel_sha256": "28543e0281cbc3c16c0809c2c80100125231fb65d1164b3065bd2dda57476602",
+      "source_image_count": 50000,
+      "source_directory": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_train"
+    },
+    "raw_checkpoint": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/runs/training/B/final_raw/diffusion_pytorch_model.bin",
+      "size_bytes": 145124127,
+      "sha256": "586c396c20d7f8ff481f3c999ea78d60f49671b41c0ac46a7edaff7d50435acc",
+      "expected_sha256": null,
+      "matches_expected": true
+    },
+    "ema_checkpoint": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/runs/training/B/final_ema/diffusion_pytorch_model.bin",
+      "size_bytes": 145123295,
+      "sha256": "e5c166c112de75e400e719b06769f53b23db4403e568451a42022e51953d9db5",
+      "expected_sha256": null,
+      "matches_expected": true
+    },
+    "update_log": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/runs/training/B/update_log.jsonl",
+      "size_bytes": 1139275,
+      "sha256": "d82b83120edaeedc9aaa023f13a1571ea059be05bdb853e0af201e9646ccc94e",
+      "expected_sha256": null,
+      "matches_expected": true
+    },
+    "event_log": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/runs/training/B/input_events.jsonl",
+      "size_bytes": 1622890,
+      "sha256": "be6fc3f50b6a47cde028c0d601f5c136fd870994bcaaaeb3d47cfae31aeb8fe6",
+      "expected_sha256": null,
+      "matches_expected": true
+    },
+    "summary": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/runs/training/B/training_summary.json",
+      "size_bytes": 4553,
+      "sha256": "eb071e1e5c378314c36fc59b19f3e01c89d9e0134a24f269f4f68de7ef5abbe3",
+      "expected_sha256": null,
+      "matches_expected": true
+    },
+    "gradient_norm_min": 0.007567111402750015,
+    "gradient_norm_max": 0.02549469843506813,
+    "gradient_clip_steps": 0,
+    "loss_start": 0.037571431370452046,
+    "loss_end": 0.03006272786296904,
+    "ema_decay_first": 0.0,
+    "ema_decay_last": 0.9966562984751179
+  }
+}

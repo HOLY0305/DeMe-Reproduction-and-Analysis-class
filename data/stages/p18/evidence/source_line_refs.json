@@ -1,0 +1,139 @@
+{
+  "P10_launch_and_locked_config": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/scripts/run_ema_full_deme.sh",
+    "relative_path": "deliverables/DEME_BASE_SENSITIVITY_20261108/scripts/run_ema_full_deme.sh",
+    "sha256": "a60c65a7af4bac240b29545811c8dcd09625779af8243968dab342c0f21d23d2",
+    "line_ranges": [
+      {
+        "start": 50,
+        "end": 62
+      },
+      {
+        "start": 108,
+        "end": 120
+      }
+    ]
+  },
+  "P10_trainer": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/scripts/train_unconditional_deme_full.py",
+    "relative_path": "deliverables/DEME_REPRO_ALIGNMENT_20261028/scripts/train_unconditional_deme_full.py",
+    "sha256": "33cb0ae2a5a0279bb2ed215621a3facc9d2b666b4a48fd58dc4aa63ed607faed",
+    "line_ranges": [
+      {
+        "start": 525,
+        "end": 595
+      },
+      {
+        "start": 625,
+        "end": 635
+      },
+      {
+        "start": 656,
+        "end": 663
+      },
+      {
+        "start": 909,
+        "end": 963
+      },
+      {
+        "start": 982,
+        "end": 1004
+      },
+      {
+        "start": 1023,
+        "end": 1049
+      }
+    ]
+  },
+  "P17_trainer": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/scripts/train_p17.py",
+    "relative_path": "deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/scripts/train_p17.py",
+    "sha256": "d1a6769d9e98139938f1d68028323992a6b40793549767f93c668dda51be2d0e",
+    "line_ranges": [
+      {
+        "start": 23,
+        "end": 28
+      },
+      {
+        "start": 83,
+        "end": 118
+      },
+      {
+        "start": 124,
+        "end": 143
+      },
+      {
+        "start": 149,
+        "end": 183
+      },
+      {
+        "start": 242,
+        "end": 272
+      }
+    ]
+  },
+  "P17_shared_input_and_teacher_helpers": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/scripts/p17_common.py",
+    "relative_path": "deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/scripts/p17_common.py",
+    "sha256": "22f081814ee08c1d3973be3ba1a8e948afc77b546682f80b606ab5b04624d10b",
+    "line_ranges": [
+      {
+        "start": 162,
+        "end": 215
+      },
+      {
+        "start": 220,
+        "end": 237
+      },
+      {
+        "start": 266,
+        "end": 310
+      }
+    ]
+  },
+  "P11_sampler": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/scripts/run_p11_sampling.py",
+    "relative_path": "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/scripts/run_p11_sampling.py",
+    "sha256": "a314e540d2e7ebf89092ab1efc191566249039add55c3e4f9469b29e50d8d545",
+    "line_ranges": [
+      {
+        "start": 111,
+        "end": 130
+      },
+      {
+        "start": 338,
+        "end": 348
+      }
+    ]
+  },
+  "P17_FID_wrapper": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/scripts/run_p17_fid50k.py",
+    "relative_path": "deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/scripts/run_p17_fid50k.py",
+    "sha256": "e25de246fcae40c463d4158497d84a0fb6da6dfd208208bd9a92b8e12b659b4a",
+    "line_ranges": [
+      {
+        "start": 51,
+        "end": 82
+      },
+      {
+        "start": 92,
+        "end": 123
+      },
+      {
+        "start": 155,
+        "end": 165
+      }
+    ]
+  },
+  "P15_historical_P50_wrapper_used_for_context": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/验收/code/historical_refs/P15_P50_wrapper.py",
+    "relative_path": "deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/验收/code/historical_refs/P15_P50_wrapper.py",
+    "sha256": "bab83d68a24607214c74e022056b775532d572df8752f4cc318b82917abdb3a6",
+    "line_ranges": [
+      {
+        "start": 1,
+        "end": 62
+      }
+    ]
+  }
+}

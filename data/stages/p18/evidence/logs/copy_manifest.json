@@ -1,0 +1,109 @@
+{
+  "copied_read_only_evidence": [
+    {
+      "source": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/training/A_control/update_log.jsonl",
+      "destination": "evidence/logs/p17_raw/A_update_log.jsonl",
+      "source_sha256": "9b1b301af93ced1245268fa7661cbb725605af26188f32417c6915eb3eb67a25",
+      "copy_sha256": "9b1b301af93ced1245268fa7661cbb725605af26188f32417c6915eb3eb67a25",
+      "bytes": 467507
+    },
+    {
+      "source": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/training/A_control/input_events.jsonl",
+      "destination": "evidence/logs/p17_raw/A_input_events.jsonl",
+      "source_sha256": "edcd39f6410f2888d3f3f0a8a7487b89500676aa140afa6bd4c9b55f8c74cb3a",
+      "copy_sha256": "edcd39f6410f2888d3f3f0a8a7487b89500676aa140afa6bd4c9b55f8c74cb3a",
+      "bytes": 814890
+    },
+    {
+      "source": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/training/A_control/run_config.json",
+      "destination": "evidence/logs/p17_raw/A_run_config.json",
+      "source_sha256": "f621da381942a96c78e237af7e662e07c839288ec0f8a3e619ffb5b95be136ce",
+      "copy_sha256": "f621da381942a96c78e237af7e662e07c839288ec0f8a3e619ffb5b95be136ce",
+      "bytes": 2750
+    },
+    {
+      "source": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/training/A_control/training_summary.json",
+      "destination": "evidence/logs/p17_raw/A_training_summary.json",
+      "source_sha256": "2a761e83ed3e15932ca6e18f88c2b951d14dea505186aa4bff74ea428d834052",
+      "copy_sha256": "2a761e83ed3e15932ca6e18f88c2b951d14dea505186aa4bff74ea428d834052",
+      "bytes": 3510
+    },
+    {
+      "source": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/evaluation/A_P50/fid_result_p17.json",
+      "destination": "evidence/identity/p50_original_json/P17_A_fid_result.json",
+      "source_sha256": "51921b7aee72612f6846a57a4d5761fbbd9105f5e71727759efd36e1566c1cfc",
+      "copy_sha256": "51921b7aee72612f6846a57a4d5761fbbd9105f5e71727759efd36e1566c1cfc",
+      "bytes": 6639
+    },
+    {
+      "source": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/evaluation/A_P50/evaluations/scale_s0p5_P50_confirm50000_seed20261024/noise_bank_hashes.json",
+      "destination": "evidence/identity/p50_original_json/P17_A_noise_bank_hashes.json",
+      "source_sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+      "copy_sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+      "bytes": 248926
+    },
+    {
+      "source": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/training/B_expertKD/update_log.jsonl",
+      "destination": "evidence/logs/p17_raw/B_update_log.jsonl",
+      "source_sha256": "921ff15f46425b0ec2691e342c4f20f9d73db5c489983fef638d24b305099fb2",
+      "copy_sha256": "921ff15f46425b0ec2691e342c4f20f9d73db5c489983fef638d24b305099fb2",
+      "bytes": 511352
+    },
+    {
+      "source": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/training/B_expertKD/input_events.jsonl",
+      "destination": "evidence/logs/p17_raw/B_input_events.jsonl",
+      "source_sha256": "edcd39f6410f2888d3f3f0a8a7487b89500676aa140afa6bd4c9b55f8c74cb3a",
+      "copy_sha256": "edcd39f6410f2888d3f3f0a8a7487b89500676aa140afa6bd4c9b55f8c74cb3a",
+      "bytes": 814890
+    },
+    {
+      "source": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/training/B_expertKD/run_config.json",
+      "destination": "evidence/logs/p17_raw/B_run_config.json",
+      "source_sha256": "6806e59cc9ecc3397dd143e2dd0d09157628308102578d707347ca5309a9f94d",
+      "copy_sha256": "6806e59cc9ecc3397dd143e2dd0d09157628308102578d707347ca5309a9f94d",
+      "bytes": 244729
+    },
+    {
+      "source": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/training/B_expertKD/training_summary.json",
+      "destination": "evidence/logs/p17_raw/B_training_summary.json",
+      "source_sha256": "3a2747a779f326a21f67b0baf1c3863b2104d2a592197742e64d8bfc1385e123",
+      "copy_sha256": "3a2747a779f326a21f67b0baf1c3863b2104d2a592197742e64d8bfc1385e123",
+      "bytes": 4098
+    },
+    {
+      "source": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/evaluation/B_P50/fid_result_p17.json",
+      "destination": "evidence/identity/p50_original_json/P17_B_fid_result.json",
+      "source_sha256": "b7a2a44dbc0b490aaa85fc106064af60eeec2bdd577551c865b7d807bbae76de",
+      "copy_sha256": "b7a2a44dbc0b490aaa85fc106064af60eeec2bdd577551c865b7d807bbae76de",
+      "bytes": 6641
+    },
+    {
+      "source": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/evaluation/B_P50/evaluations/scale_s0p5_P50_confirm50000_seed20261024/noise_bank_hashes.json",
+      "destination": "evidence/identity/p50_original_json/P17_B_noise_bank_hashes.json",
+      "source_sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+      "copy_sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+      "bytes": 248926
+    },
+    {
+      "source": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/result.json",
+      "destination": "evidence/identity/p50_original_json/P11_P50_result.json",
+      "source_sha256": "9f2bbee478380fbeee3ef4b8ebe38bba1767f3d18c40ba742ce337c97ff2af16",
+      "copy_sha256": "9f2bbee478380fbeee3ef4b8ebe38bba1767f3d18c40ba742ce337c97ff2af16",
+      "bytes": 3733
+    },
+    {
+      "source": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/noise_bank_hashes.json",
+      "destination": "evidence/identity/p50_original_json/P11_P50_noise_bank_hashes.json",
+      "source_sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+      "copy_sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+      "bytes": 248926
+    }
+  ],
+  "not_copied": [
+    "P10/P11/P17 checkpoint weights",
+    "50,000 P50 PNG samples",
+    "all 10,000 CIFAR-10 test images"
+  ],
+  "files_written_only_under_P18_root": true,
+  "protocol_id": "P18_P17_COMMON_DEGRADATION_READONLY_AUDIT_V1"
+}

@@ -1,0 +1,91 @@
+{
+  "class": "diffusers.training_utils.EMAModel",
+  "explicit_P10_arguments": {
+    "decay": 0.9999,
+    "use_ema_warmup": true,
+    "inv_gamma": 1.0,
+    "power": 0.75,
+    "model_cls": "UNet2DModel",
+    "model_config": "model.config"
+  },
+  "P10_default_arguments_verified_from_imported_source": {
+    "min_decay": 0.0,
+    "update_after_step": 0,
+    "initial_device": "CPU before .to(accelerator.device)"
+  },
+  "initial_shadow": "clone of all model.parameters() after nine Projections have been added; step 0 equals raw Student",
+  "ema_step_call": "after a successful synchronized optimizer update; only if optimizer step was not skipped",
+  "P10_call_order": [
+    "optimizer.step",
+    "lr_scheduler.step",
+    "optimizer.zero_grad",
+    "EMAModel.step(model.parameters())"
+  ],
+  "P10_shadow_update_rule": "optimization_step += 1; d=get_decay(step); for requires_grad p: s -= (1-d)*(s-p)",
+  "decay_rule": "step=max(0, optimization_step-update_after_step-1); if step<=0 d=0 else d=min(1-(1+step/inv_gamma)^(-power),decay), then max(d,min_decay)",
+  "tracking": "all Student parameters, including nine Projection modules",
+  "status": "PASS",
+  "P10_launcher_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/scripts/run_ema_full_deme.sh",
+  "P10_launcher_sha256": "a60c65a7af4bac240b29545811c8dcd09625779af8243968dab342c0f21d23d2",
+  "P10_trainer_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/scripts/train_unconditional_deme_full.py",
+  "P10_trainer_sha256": "33cb0ae2a5a0279bb2ed215621a3facc9d2b666b4a48fd58dc4aa63ed607faed",
+  "P10_run_config_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/run_config.txt",
+  "P10_run_config_sha256": "8bfb5f9291efe004cf7abab9bd6fd4f1faeae5ea53f98dc04525daa3e07f6d2c",
+  "P10_executed_branch0_command_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_00/command.txt",
+  "P10_executed_branch0_command_sha256": "494b011ddab8ce063c54b5b7a619396b0a1ebb84124f53c5c7719e0b362dcaaa",
+  "P10_source_sha256_manifest_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/source_sha256.txt",
+  "P10_source_sha256_manifest_sha256": "cf7f7c30b04de732cef4f1de3dc37e71d314cd4514dc2838ea9928add749e43b",
+  "P10_branch_commands": {
+    "B0": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_00/command.txt",
+      "sha256": "494b011ddab8ce063c54b5b7a619396b0a1ebb84124f53c5c7719e0b362dcaaa",
+      "explicit_ema_overrides": []
+    },
+    "B1": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_01/command.txt",
+      "sha256": "a6ec5505a8c023b4231da142f4607fa363029ddfc02274459db48cec0052e458",
+      "explicit_ema_overrides": []
+    },
+    "B2": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_02/command.txt",
+      "sha256": "0a350f967177442eb6a852a1aeef8248a9e9183d7304bc014ec18ccc54b7b2b1",
+      "explicit_ema_overrides": []
+    },
+    "B3": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_03/command.txt",
+      "sha256": "ec274ca1891b6b13cae24d363ac1b97d6200e8f10584ebccda15b61996a64e3c",
+      "explicit_ema_overrides": []
+    }
+  },
+  "P10_base_teacher_consistency": {
+    "trainer_uses_teacher_forward_no_grad": true,
+    "output_loss": "F.mse_loss(model_final_features, teacher_final_features)",
+    "total_loss": "loss + kd_loss",
+    "prediction_type": "epsilon",
+    "kd_mid_layer_flag_absent_from_executed_command": true,
+    "P10_contract_helper_path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/deme_contracts.py",
+    "P10_contract_helper_sha256": "c2b457605e885a5161fba56513895cf0e7744df4519f7bdbdb4896b5271ea702"
+  },
+  "imported_EMAModel_source_path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/diffusers/training_utils.py",
+  "imported_EMAModel_source_sha256": "bbd89f4b42ddd2180319c41a9a33b4e06fe1f9eb1839aed1092583cd71c23793",
+  "imported_EMAModel_signature_defaults": {
+    "decay": "0.9999",
+    "min_decay": "0.0",
+    "update_after_step": "0",
+    "use_ema_warmup": "False",
+    "inv_gamma": "1.0",
+    "power": "0.6666666666666666",
+    "model_cls": "None",
+    "model_config": "None"
+  },
+  "P10_cli_ema_defaults_verified": {
+    "ema_max_decay": 0.9999,
+    "ema_inv_gamma": 1.0,
+    "ema_power": 0.75
+  },
+  "P10_EMA_step_semantics": {
+    "first_successful_update_decay": 0.0,
+    "second_successful_update_decay": 0.4053964424986395,
+    "step_2000_decay": 0.9966562984751179
+  }
+}

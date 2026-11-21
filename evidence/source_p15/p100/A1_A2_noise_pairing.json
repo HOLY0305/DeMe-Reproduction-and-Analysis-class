@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "a1_batches": 3125,
+  "a2_batches": 3125,
+  "missing_keys": [],
+  "mismatch_keys": [],
+  "exact_match": true
+}

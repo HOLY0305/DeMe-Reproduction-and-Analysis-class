@@ -1,0 +1,31 @@
+{
+  "package": "DEME_P17_Luna_Taskbook_20261118",
+  "version": "P17-v1",
+  "files": [
+    {
+      "file": "P17_CHECKLIST.md",
+      "bytes": 2248,
+      "sha256": "e5363a938895328d4062443b5762486bd6910c7267b11cafc5586568b5bbc7bf"
+    },
+    {
+      "file": "P17_LUNA_COMMAND.txt",
+      "bytes": 1662,
+      "sha256": "6e84ccee13bba9b93bc9f02015b657ab22f5d8f422b0400ebda986040a2f1cc9"
+    },
+    {
+      "file": "P17_PREREGISTRATION.json",
+      "bytes": 3224,
+      "sha256": "e0dd3aec53662d430ee2a8c5cbdb4be9af5d40ddc461e26e0f9ce2b0d1bcb4d4"
+    },
+    {
+      "file": "P17_TASKBOOK.md",
+      "bytes": 26264,
+      "sha256": "fb77dc1ebd557260d0d19f407a02e064193dc15cf70551ace00b56ea06f8b812"
+    },
+    {
+      "file": "README_START_HERE.md",
+      "bytes": 890,
+      "sha256": "424711b7532702f9fb81e566a94a079405efc4bbdddc407b805a5db1bb8d97c4"
+    }
+  ]
+}

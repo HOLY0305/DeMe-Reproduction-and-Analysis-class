@@ -1,0 +1,9 @@
+{
+  "stage": "training/B",
+  "status": "COMPLETE",
+  "updated_utc": "2026-11-19T08:21:49Z",
+  "pid": 3557396,
+  "optimizer_updates": 2000,
+  "input_event_cursor": 8000,
+  "ema_checkpoint_sha256": "e5c166c112de75e400e719b06769f53b23db4403e568451a42022e51953d9db5"
+}

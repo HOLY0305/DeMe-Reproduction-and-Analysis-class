@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "image_index_stream_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/preflight/image_index_stream.npy",
+  "image_index_stream_sha256": "565a0ca3b0f9a93f93083a18a47678098698f360cee437bbcc3a2f7f03820f37",
+  "expected_event_hashes_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/preflight/expected_input_event_sha256.json",
+  "expected_event_hashes_sha256": "c0ee557eb1953920040f8a23f6e65b364e11f768487933186aecc44ac6cd3405",
+  "input_manifest_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/验收/evidence/data/input_stream_manifest.json",
+  "input_manifest_sha256": "94a11adc21240c77e5c6b04ea5346b478c7d8b11eb2322e4a5417dfa6a459951",
+  "event_count": 8000,
+  "examples": 128000,
+  "event_aggregate_sha256": "423f3cf9df733d0359273937b7ca11c9b78c740b846e23d7491cbed4f580c743",
+  "expected_aggregate_sha256": "423f3cf9df733d0359273937b7ca11c9b78c740b846e23d7491cbed4f580c743",
+  "every_event_regenerated_and_matched": true,
+  "mismatches": [],
+  "A_B_event_pairing": "both arms will load this same immutable ordered stream and regenerate each event hash before use",
+  "train_preprocess": "RGB32 uint8 /255 then Normalize([0.5],[0.5]) -> [-1,1], matching P10 Resize32/RandomCrop32/no flip"
+}

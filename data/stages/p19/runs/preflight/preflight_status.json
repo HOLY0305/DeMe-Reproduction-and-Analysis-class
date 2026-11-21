@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "completed_utc": "2026-11-19T07:38:25Z",
+  "authorized_gpu": {
+    "timestamp": "2026/11/19 15:36:51.517",
+    "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+    "name": "Tesla V100-SXM2-32GB",
+    "memory_used_mib": 27538,
+    "memory_free_mib": 4955,
+    "utilization_percent": 0
+  },
+  "package_manifest_sha256": "5b6ed7f9d0db96d2fa259a678137c11af29b79ca3e172d8f0eec2ab4ffceba91",
+  "source_manifest_sha256": "930a9dcf09a76267d93f2fc044e9a953ecd562df8ad5711350e622ed3f9fab92",
+  "ema_resolved_config_sha256": "ebd1979f404c78da4c6cb0509d93dd6d0abd1bec11bf033e187a3d0cf1bb5666",
+  "asset_identity": "PASS",
+  "input_stream": "PASS",
+  "loss_gradient": "PASS",
+  "smoke": "PASS",
+  "fid_compatibility": "PASS",
+  "formal_config_hash": "2bfb56523bbb55add703ce5cd91d329d56b5bf7b01bfc5d9ee421bc763bfbd0a",
+  "student_initial_state_digest": "e9813c5e8519de754b6a29156f65e4f5442b3afe854974908b425809ef74cca9",
+  "formal_updates": 2000,
+  "fid_calls": 0
+}

@@ -1,0 +1,112 @@
+{
+  "status": "passed",
+  "authorized_gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+  "checkpoint_resume": "checkpoint-4 -> optimizer update 5 succeeded",
+  "trainable_parameters": 36237827,
+  "identity_projection_audit": {
+    "status": "passed",
+    "base_weight_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+    "input_shape": [
+      1,
+      3,
+      32,
+      32
+    ],
+    "timestep": 500,
+    "max_abs_output_error": 0.0,
+    "mean_abs_output_error": 0.0,
+    "allclose_rtol": 1e-05,
+    "allclose_atol": 1e-06,
+    "projection_count": 9,
+    "projection_parameter_count": 491520,
+    "projection_nonzero_parameters": 2048
+  },
+  "student_teacher_code_audit": {
+    "teacher_requires_grad_false": true,
+    "teacher_forward_uses_no_grad_wrapper": true,
+    "source": "scripts/train_minsnr_deme.py lines 564-587, 951"
+  },
+  "optimizer_updates_observed": [
+    {
+      "step": 1,
+      "elapsed_seconds": 1.240607,
+      "weighted_noise_loss": 0.02897193,
+      "unweighted_noise_mse": 0.10851821,
+      "snr_weight_mean": 0.64500445,
+      "snr_weight_min": 0.00597153,
+      "snr_weight_max": 1.0,
+      "consistency_loss": 0.0
+    },
+    {
+      "step": 2,
+      "elapsed_seconds": 0.369776,
+      "weighted_noise_loss": 0.02127079,
+      "unweighted_noise_mse": 0.0594951,
+      "snr_weight_mean": 0.76002711,
+      "snr_weight_min": 0.24435462,
+      "snr_weight_max": 1.0,
+      "consistency_loss": 0.0
+    },
+    {
+      "step": 3,
+      "elapsed_seconds": 0.400266,
+      "weighted_noise_loss": 0.02408442,
+      "unweighted_noise_mse": 0.05412882,
+      "snr_weight_mean": 0.79571867,
+      "snr_weight_min": 0.28712732,
+      "snr_weight_max": 1.0,
+      "consistency_loss": 0.0
+    },
+    {
+      "step": 4,
+      "elapsed_seconds": 0.38432,
+      "weighted_noise_loss": 0.02525054,
+      "unweighted_noise_mse": 0.08368284,
+      "snr_weight_mean": 0.6903646,
+      "snr_weight_min": 0.0112985,
+      "snr_weight_max": 1.0,
+      "consistency_loss": 1e-08
+    },
+    {
+      "step": 5,
+      "elapsed_seconds": 0.384229,
+      "weighted_noise_loss": 0.03169036,
+      "unweighted_noise_mse": 0.0692923,
+      "snr_weight_mean": 0.75848305,
+      "snr_weight_min": 0.26164734,
+      "snr_weight_max": 1.0,
+      "consistency_loss": 5e-08
+    },
+    {
+      "step": 5,
+      "elapsed_seconds": 0.807291,
+      "weighted_noise_loss": 0.03169036,
+      "unweighted_noise_mse": 0.0692923,
+      "snr_weight_mean": 0.75848305,
+      "snr_weight_min": 0.26164734,
+      "snr_weight_max": 1.0,
+      "consistency_loss": 5e-08
+    }
+  ],
+  "lr_warmup_note": "The first optimizer update had learning_rate=0 due to the fixed 500-step warmup; the trainer snapshot therefore reported no parameter change on that first update. The final EMA checkpoint after optimizer updates 1-5 differs from the base in both backbone and Projection weights, as measured below.",
+  "student_vs_base_checkpoint_difference": {
+    "backbone_l2": 0.005620056045741164,
+    "backbone_max_abs": 2.1457672119140625e-06,
+    "backbone_changed_elements": 35620238,
+    "projection_l2": 0.000717479420631311,
+    "projection_max_abs": 2.1457672119140625e-06,
+    "projection_changed_elements": 491469
+  },
+  "peak_cuda_allocated_mib": 1896.4990234375,
+  "peak_cuda_reserved_mib": 2042.0,
+  "initial_run_real_seconds": 70.32,
+  "resume_run_real_seconds": 64.65,
+  "notes": [
+    "Formula audit passed separately; timestep-specific loss weights were logged and finite.",
+    "The five-update final checkpoint is EMA-shadow output.",
+    "No FID was computed for preflight."
+  ],
+  "logical_progress_updates": 5,
+  "optimizer_update_invocations_including_resume_replay": 6,
+  "resume_replay_note": "The initial process reached checkpoint-5. To verify restore, the second process resumed checkpoint-4 and recomputed logical step 5; this replay is a preflight invocation, not a sixth logical update."
+}

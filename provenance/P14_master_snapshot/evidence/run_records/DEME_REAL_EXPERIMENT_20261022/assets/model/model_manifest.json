@@ -1,0 +1,73 @@
+{
+  "repo_id": "google/ddpm-cifar10-32",
+  "revision": "267b167dc01f0e4e61923ea244e8b988f84deb80",
+  "license": "apache-2.0 (model card)",
+  "snapshot_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/model/google-ddpm-cifar10-32-267b167",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size_bytes": 1300,
+      "sha256": "5b6faaf3775d69180f427b0a9c36925a36888af49f6fe3985f5a1fc78082956a"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 2977,
+      "sha256": "a5552a1a9ca743db1788cc714841ef44366e91437e2fde1c85aea7152f11e317"
+    },
+    {
+      "path": "config.json",
+      "size_bytes": 699,
+      "sha256": "49579448cd5728fb83f14186de12464eee143d2f5dccb11b8e13744d712eae9d"
+    },
+    {
+      "path": "diffusion_pytorch_model.bin",
+      "size_bytes": 143101489,
+      "sha256": "ac3416a548879738893e935b42cab9119f51745b62bec4b6d8375e4d86e98ea4"
+    },
+    {
+      "path": "diffusion_pytorch_model.safetensors",
+      "size_bytes": 143020084,
+      "sha256": "1558dbe3fb093b0857d473e376b711eeda1b186c557be5e85b3a56300cd49f0f"
+    },
+    {
+      "path": "images/generated_image_0.png",
+      "size_bytes": 2605,
+      "sha256": "c8fef11832aadf5e40502e35ee23195cd42b9987382ebaf6a699ea6de9ef9b6b"
+    },
+    {
+      "path": "images/generated_image_1.png",
+      "size_bytes": 2301,
+      "sha256": "e227dda5a9fbdc2e9dc1cddaee823ed8d830a9ebe563d30937ba20b9903c3d36"
+    },
+    {
+      "path": "images/generated_image_2.png",
+      "size_bytes": 2491,
+      "sha256": "0e50f377b425b12e8c14844ddc882ea9fce1f112077991c518b7357df965072a"
+    },
+    {
+      "path": "images/generated_image_3.png",
+      "size_bytes": 2091,
+      "sha256": "ad175b94e4f4f9e13ec3dae7d314e6cad4e3d1ff95a43d76c4efb89f7d68b657"
+    },
+    {
+      "path": "model_index.json",
+      "size_bytes": 180,
+      "sha256": "f0fe13ac3b4ae424cc9bd6d3dadf02c0dc8621d4f793659faf0915427d575dd0"
+    },
+    {
+      "path": "modeling_ddpm.py",
+      "size_bytes": 2787,
+      "sha256": "ce95f9a9bdf8b4da96ed2f25ce1b68568bfb22c46f966f6f5e86d0158c9243b6"
+    },
+    {
+      "path": "scheduler_config.json",
+      "size_bytes": 256,
+      "sha256": "da5d9d26605d2aab854e8f2f2b26d3a407618de17b948bdb7d3846fb0561c7d3"
+    }
+  ],
+  "load_validation": {
+    "loader": "pinned DeMe environment Diffusers DDPMPipeline.from_pretrained(local_files_only=True)",
+    "result": "passed on CPU",
+    "adapter_initialization": "passed; 9 channel adapters, max identity deviation 0.0"
+  }
+}

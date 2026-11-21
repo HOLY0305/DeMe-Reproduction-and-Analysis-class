@@ -1,0 +1,121 @@
+{
+  "task": "P11 pre-registered EMA merge scale exploration summary",
+  "exploration_count": 4992,
+  "seed": 20261109,
+  "historical_confirmation_seed": 20261024,
+  "selection_rule": {
+    "candidates": [
+      0.5,
+      0.75
+    ],
+    "pass_if_fid_candidate_minus_equal_at_most": -0.5,
+    "pass_if_fid_candidate_minus_raw_at_most": 0.25,
+    "one_confirmation_per_protocol": true,
+    "if_candidate_difference_abs_at_most": 0.25,
+    "tie_rule": "choose 0.75"
+  },
+  "protocols": {
+    "P50": {
+      "count_by_scale": {
+        "0.0": 4992,
+        "0.5": 4992,
+        "0.75": 4992,
+        "1.0": 4992
+      },
+      "fid_by_scale": {
+        "0.0": 11.937586608454524,
+        "0.5": 10.24710790005173,
+        "0.75": 10.58360946138697,
+        "1.0": 11.648459522110613
+      },
+      "delta_vs_raw_by_scale": {
+        "0.0": 0.0,
+        "0.5": -1.690478708402793,
+        "0.75": -1.3539771470675532,
+        "1.0": -0.2891270863439104
+      },
+      "delta_vs_equal_by_scale": {
+        "0.0": 0.2891270863439104,
+        "0.5": -1.4013516220588826,
+        "0.75": -1.0648500607236429,
+        "1.0": 0.0
+      },
+      "same_initial_noise_hashes_all_four_scales": true,
+      "exploration_bank_independent_of_historical_50k_bank_verified": true,
+      "eligible_candidates": [
+        {
+          "scale": 0.5,
+          "fid": 10.24710790005173,
+          "delta_vs_raw": -1.690478708402793,
+          "delta_vs_equal": -1.4013516220588826,
+          "meets_preregistered_rule": true
+        },
+        {
+          "scale": 0.75,
+          "fid": 10.58360946138697,
+          "delta_vs_raw": -1.3539771470675532,
+          "delta_vs_equal": -1.0648500607236429,
+          "meets_preregistered_rule": true
+        }
+      ],
+      "selected_for_50k_confirmation": 0.5,
+      "result_paths": {
+        "0.0": "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p0_P50_explore4992_seed20261109/result.json",
+        "0.5": "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P50_explore4992_seed20261109/result.json",
+        "0.75": "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p75_P50_explore4992_seed20261109/result.json",
+        "1.0": "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s1p0_P50_explore4992_seed20261109/result.json"
+      }
+    },
+    "P100_legacy": {
+      "count_by_scale": {
+        "0.0": 4992,
+        "0.5": 4992,
+        "0.75": 4992,
+        "1.0": 4992
+      },
+      "fid_by_scale": {
+        "0.0": 9.20562635115914,
+        "0.5": 8.90003315649443,
+        "0.75": 9.143389324084637,
+        "1.0": 9.696590801667071
+      },
+      "delta_vs_raw_by_scale": {
+        "0.0": 0.0,
+        "0.5": -0.30559319466470924,
+        "0.75": -0.062237027074502294,
+        "1.0": 0.49096445050793136
+      },
+      "delta_vs_equal_by_scale": {
+        "0.0": -0.49096445050793136,
+        "0.5": -0.7965576451726406,
+        "0.75": -0.5532014775824337,
+        "1.0": 0.0
+      },
+      "same_initial_noise_hashes_all_four_scales": true,
+      "exploration_bank_independent_of_historical_50k_bank_verified": null,
+      "eligible_candidates": [
+        {
+          "scale": 0.5,
+          "fid": 8.90003315649443,
+          "delta_vs_raw": -0.30559319466470924,
+          "delta_vs_equal": -0.7965576451726406,
+          "meets_preregistered_rule": true
+        },
+        {
+          "scale": 0.75,
+          "fid": 9.143389324084637,
+          "delta_vs_raw": -0.062237027074502294,
+          "delta_vs_equal": -0.5532014775824337,
+          "meets_preregistered_rule": true
+        }
+      ],
+      "selected_for_50k_confirmation": 0.75,
+      "result_paths": {
+        "0.0": "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p0_P100_legacy_explore4992_seed20261109/result.json",
+        "0.5": "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P100_legacy_explore4992_seed20261109/result.json",
+        "0.75": "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p75_P100_legacy_explore4992_seed20261109/result.json",
+        "1.0": "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s1p0_P100_legacy_explore4992_seed20261109/result.json"
+      }
+    }
+  }
+}

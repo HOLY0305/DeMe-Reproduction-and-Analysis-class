@@ -1,0 +1,14 @@
+experiment=Full L2-SP-DeMe on P10 VainF EMA base
+gpu_uuid=GPU-a413347d-e341-ea31-7b08-2edac0221c5b
+upstream_P10_trainer_sha256=33cb0ae2a5a0279bb2ed215621a3facc9d2b666b4a48fd58dc4aa63ed607faed
+base_sha256=7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9
+branches=B0:[0,250); B1:[250,500); B2:[500,750); B3:[750,1000)
+updates_per_branch=20000; total_updates=80000; seed_per_branch=20261028
+anchor_lambda=1e-6; penalty=0.5*lambda*sum((trainable_student_parameter-initial_student_parameter)^2); no parameter-count normalization
+anchor_scope=full Student U-Net plus 9 identity-initialized Channel-wise Projections; excludes Teacher, EMA shadows, optimizer state
+effective_batch=64 nominal; microbatch=16; accumulation=4; FP32
+optimizer=AdamW betas=(0.95,0.999), weight_decay=1e-6, eps=1e-8
+learning_rate=2e-4; scheduler=cosine; warmup=500 per branch
+consistency=unchanged P10 frozen-Teacher loss; probabilistic global timestep ratio=0.4
+ema=enabled; evaluation uses final EMA expert parameters
+checkpointing_steps=1000; checkpoints_total_limit=2; resume=latest full Accelerate state plus saved anchor_reference.pt

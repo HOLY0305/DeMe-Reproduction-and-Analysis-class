@@ -1,0 +1,24 @@
+{
+  "A": {
+    "variant": "A",
+    "sample_count": 50000,
+    "manifest": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/runs/evaluation/A_EMA/sample_files_sha256.jsonl",
+      "size_bytes": 16188845,
+      "sha256": "4041a79aa7bd5fcc21210f315558d52f42f6b2a5271b4342bc1f22dffcf82a12",
+      "expected_sha256": null,
+      "matches_expected": true
+    }
+  },
+  "B": {
+    "variant": "B",
+    "sample_count": 50000,
+    "manifest": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/runs/evaluation/B_EMA/sample_files_sha256.jsonl",
+      "size_bytes": 16188843,
+      "sha256": "9f82959760db79d055a846b7f4bc4958b85b680b286a72e7125dd39b7991a1dd",
+      "expected_sha256": null,
+      "matches_expected": true
+    }
+  }
+}

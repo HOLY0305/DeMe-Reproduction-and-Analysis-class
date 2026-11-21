@@ -1,0 +1,103 @@
+{
+  "status": "completed",
+  "method": "paired nonparametric bootstrap of image indices; same multinomial counts applied to all arms",
+  "sample_count_per_arm": 50000,
+  "bootstrap_replicates": 1000,
+  "bootstrap_seed": 20262710,
+  "sample_seed": 20261401,
+  "ddim_steps": 50,
+  "fid_dims": 2048,
+  "fid_batch_size": 32,
+  "reference_stats": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+  "reference_stats_resampled": false,
+  "training_seed_resampled": false,
+  "point_fids": {
+    "equal": 10.73121413090621,
+    "fixed_skew": 10.748534113009327,
+    "local_loss": 10.837487877482545,
+    "merge_aware": 10.79940742027486
+  },
+  "contrasts_vs_equal": {
+    "fixed_skew_minus_equal": {
+      "point_difference": 0.01731998210311758,
+      "bootstrap_mean": 0.017191637915231695,
+      "bootstrap_se": 0.01212748955399494,
+      "percentile_95_ci": [
+        -0.005630312947261018,
+        0.04067895359066113
+      ],
+      "bootstrap_probability_difference_below_zero": 0.08
+    },
+    "local_loss_minus_equal": {
+      "point_difference": 0.10627374657633482,
+      "bootstrap_mean": 0.1062615246243787,
+      "bootstrap_se": 0.01872975644429102,
+      "percentile_95_ci": [
+        0.06981307786163313,
+        0.14237375772347746
+      ],
+      "bootstrap_probability_difference_below_zero": 0.0
+    },
+    "merge_aware_minus_equal": {
+      "point_difference": 0.06819328936865077,
+      "bootstrap_mean": 0.06657756444976372,
+      "bootstrap_se": 0.03254496881983819,
+      "percentile_95_ci": [
+        0.0015868373763950681,
+        0.12745358591204195
+      ],
+      "bootstrap_probability_difference_below_zero": 0.024
+    }
+  },
+  "features": {
+    "equal": {
+      "feature_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/evaluation/paired_fid_bootstrap_50k_seed20261401/features_equal.npy",
+      "feature_sha256": "a5609cbf4f2882bc6618677ca45c20fbd0c0e69aacea7aca1dcdc7f4ee7dc2c8",
+      "shape": [
+        50000,
+        2048
+      ],
+      "dtype": "float32",
+      "recomputed_fid_50k": 10.73121413090621,
+      "saved_fid_50k": 10.73121413090621,
+      "fid_recompute_error": 0.0
+    },
+    "fixed_skew": {
+      "feature_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/evaluation/paired_fid_bootstrap_50k_seed20261401/features_fixed_skew.npy",
+      "feature_sha256": "67d7c5448950d86eb167fe30798f54e40381d58bfe9e42efd8f283d44ee914b2",
+      "shape": [
+        50000,
+        2048
+      ],
+      "dtype": "float32",
+      "recomputed_fid_50k": 10.748534113009327,
+      "saved_fid_50k": 10.748534113009327,
+      "fid_recompute_error": 0.0
+    },
+    "local_loss": {
+      "feature_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/evaluation/paired_fid_bootstrap_50k_seed20261401/features_local_loss.npy",
+      "feature_sha256": "ebf861e5c2016f92f9bd2d992c4ba5803092d72f1f390248df638d4d517b543f",
+      "shape": [
+        50000,
+        2048
+      ],
+      "dtype": "float32",
+      "recomputed_fid_50k": 10.837487877482545,
+      "saved_fid_50k": 10.837487877482545,
+      "fid_recompute_error": 0.0
+    },
+    "merge_aware": {
+      "feature_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/evaluation/paired_fid_bootstrap_50k_seed20261401/features_merge_aware.npy",
+      "feature_sha256": "07a0eaa21c6a18261b2f8bb7fca0500c050806a8a44bee6540f8e6f293542576",
+      "shape": [
+        50000,
+        2048
+      ],
+      "dtype": "float32",
+      "recomputed_fid_50k": 10.79940742027486,
+      "saved_fid_50k": 10.79940742027486,
+      "fid_recompute_error": 0.0
+    }
+  },
+  "interpretation_limit": "Intervals quantify finite-sample variation conditional on the four fixed trained models and the fixed CIFAR-10 reference statistics; they do not quantify training-seed variability."
+}

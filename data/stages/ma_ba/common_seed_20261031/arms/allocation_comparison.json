@@ -1,0 +1,56 @@
+{
+  "status": "completed",
+  "training_seed": 20261031,
+  "interpretation": "single-seed exploratory comparison; not a statistical claim",
+  "fid_50k_by_arm": {
+    "equal": 10.73121413090621,
+    "fixed_skew": 10.748534113009327,
+    "local_loss": 10.837487877482545,
+    "merge_aware": 10.79940742027486
+  },
+  "delta_fid_vs_equal": {
+    "equal": 0.0,
+    "fixed_skew": 0.01731998210311758,
+    "local_loss": 0.10627374657633482,
+    "merge_aware": 0.06819328936865077
+  },
+  "updates_per_branch": {
+    "equal": [
+      20100,
+      20100,
+      20100,
+      20100
+    ],
+    "fixed_skew": [
+      18500,
+      20100,
+      21800,
+      20100
+    ],
+    "local_loss": [
+      19000,
+      18900,
+      18900,
+      18900
+    ],
+    "merge_aware": [
+      14500,
+      17500,
+      12000,
+      12000
+    ]
+  },
+  "merge_weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "shared_sample_seed": 20261401,
+  "source_results": {
+    "equal": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/equal/evaluation/fid_50k.json",
+    "fixed_skew": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/fixed_skew/evaluation/fid_50k.json",
+    "local_loss": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/local_loss/evaluation/fid_50k.json",
+    "merge_aware": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/merge_aware/evaluation/fid_50k.json"
+  }
+}

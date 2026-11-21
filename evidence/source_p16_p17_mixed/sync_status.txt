@@ -1,0 +1,1 @@
+Windows synchronization status: `/mnt` is not a mountpoint in this session (`mountpoint -q /mnt` returned false). No Windows transfer target is mounted, so no copy was attempted. The completed Linux archive and SHA256 sidecar are at the paths reported by the finalization command; transfer can be performed by the user.

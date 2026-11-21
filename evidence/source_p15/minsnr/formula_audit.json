@@ -1,0 +1,124 @@
+{
+  "status": "passed",
+  "gamma": 5.0,
+  "prediction_type": "epsilon",
+  "formula": "min(SNR(t), gamma)/SNR(t) = min(1, gamma/SNR(t))",
+  "beta_schedule": "linear",
+  "num_train_timesteps": 1000,
+  "manual_beta_formula": "linspace(1e-4, 2e-2, 1000); alpha_bar=cumprod(1-beta)",
+  "checked_timesteps": [
+    {
+      "t": 0,
+      "alpha_bar": 0.9998999834060669,
+      "snr": 9997.340882002383,
+      "weight_code": 0.0005001329912638271,
+      "weight_manual": 0.000500050005000445,
+      "abs_error": 8.298626338215133e-08
+    },
+    {
+      "t": 129,
+      "alpha_bar": 0.8351115584373474,
+      "snr": 5.064706479865846,
+      "weight_code": 0.9872240414872848,
+      "weight_manual": 0.9872226116785418,
+      "abs_error": 1.4298087430697493e-06
+    },
+    {
+      "t": 130,
+      "alpha_bar": 0.8328654766082764,
+      "snr": 4.983204305768937,
+      "weight_code": 1.0,
+      "weight_manual": 1.0,
+      "abs_error": 0.0
+    },
+    {
+      "t": 249,
+      "alpha_bar": 0.5240853428840637,
+      "snr": 1.1012170670683772,
+      "weight_code": 1.0,
+      "weight_manual": 1.0,
+      "abs_error": 0.0
+    },
+    {
+      "t": 250,
+      "alpha_bar": 0.5214229822158813,
+      "snr": 1.0895278353109092,
+      "weight_code": 1.0,
+      "weight_manual": 1.0,
+      "abs_error": 0.0
+    },
+    {
+      "t": 499,
+      "alpha_bar": 0.07858723402023315,
+      "snr": 0.0852899340250283,
+      "weight_code": 1.0,
+      "weight_manual": 1.0,
+      "abs_error": 0.0
+    },
+    {
+      "t": 500,
+      "alpha_bar": 0.07779665291309357,
+      "snr": 0.0843595429997525,
+      "weight_code": 1.0,
+      "weight_manual": 1.0,
+      "abs_error": 0.0
+    },
+    {
+      "t": 749,
+      "alpha_bar": 0.003350550541654229,
+      "snr": 0.0033618144709508142,
+      "weight_code": 1.0,
+      "weight_manual": 1.0,
+      "abs_error": 0.0
+    },
+    {
+      "t": 750,
+      "alpha_bar": 0.003300158539786935,
+      "snr": 0.0033110856473620425,
+      "weight_code": 1.0,
+      "weight_manual": 1.0,
+      "abs_error": 0.0
+    },
+    {
+      "t": 999,
+      "alpha_bar": 4.035830352222547e-05,
+      "snr": 4.035993238062662e-05,
+      "weight_code": 1.0,
+      "weight_manual": 1.0,
+      "abs_error": 0.0
+    }
+  ],
+  "per_example_loss_probe": {
+    "timesteps": [
+      0,
+      250,
+      500,
+      750
+    ],
+    "unweighted_losses": [
+      1.0,
+      2.0,
+      3.0,
+      4.0
+    ],
+    "weights": [
+      0.000500132970046252,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "weighted_mean_code": 2.250124931335449,
+    "weighted_mean_hand": 2.2501250332425116,
+    "comparison_tolerance": 2e-06,
+    "demonstrates_timestep_specific_reweighting": true
+  },
+  "max_abs_weight_error": 1.4298087430697493e-06,
+  "weight_comparison_tolerance": 2e-06,
+  "note": "Diffusers stores alpha_bar in float32; independent formula uses float64, so comparison allows float32 rounding.",
+  "scheduler_config": {
+    "beta_start": 0.0001,
+    "beta_end": 0.02,
+    "beta_schedule": "linear"
+  },
+  "trainer_sha256": "4c1d4e4bc6df23efde8b2cb60147fe24a9d1107bed30eb5a7c740c974de732d7"
+}

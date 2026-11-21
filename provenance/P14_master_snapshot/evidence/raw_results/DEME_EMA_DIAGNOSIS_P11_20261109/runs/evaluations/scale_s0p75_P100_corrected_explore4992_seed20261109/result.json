@@ -1,0 +1,850 @@
+{
+  "status": "completed",
+  "task": "scale_s0p75_P100_corrected_explore4992_seed20261109",
+  "model_kind": "scale",
+  "scale": "0.75",
+  "merge_weights": [
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875
+  ],
+  "protocol": "P100_corrected",
+  "samples": 4992,
+  "batch_size": 16,
+  "seed": 20261109,
+  "seed_rule": "CUDA generator seed = seed + batch index; independent exploration bank uses seed 20261109",
+  "model_checkpoint": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/merge_models/ema_scale_0p75/diffusion_pytorch_model.bin",
+  "model_sha256": "20e2e0629ff799d734c635b9a29309530f715fd22c1df70c7e420c3027e11403",
+  "p10_ema_base_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+  "scheduler_config": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_PROTOCOL_STUDY_20261106/\u9a8c\u6536/assets/ema_diffusers/ddpm_ema_cifar10/scheduler/scheduler_config.json",
+  "scheduler_config_sha256": "a016364e7700d50d4e6400cf3b3bc161ef65ad1fbd75fa32efb4a35d42286066",
+  "scheduler_settings": {
+    "num_train_timesteps": 1000,
+    "beta_start": 0.0001,
+    "beta_end": 0.02,
+    "beta_schedule": "linear",
+    "trained_betas": null,
+    "clip_sample": true,
+    "set_alpha_to_one": true,
+    "steps_offset": 0,
+    "prediction_type": "epsilon",
+    "thresholding": false,
+    "dynamic_thresholding_ratio": 0.995,
+    "clip_sample_range": 1.0,
+    "sample_max_value": 1.0,
+    "_class_name": "DDPMScheduler",
+    "_diffusers_version": "0.17.0.dev0",
+    "variance_type": "fixed_large"
+  },
+  "eta": 0.0,
+  "clip_sample": true,
+  "prediction_type": "epsilon",
+  "sampler_source_sha256": "65dd25b865a0ae339d900e353903afa0c4447eaf8981a04d910136068b2aacc9",
+  "p11_script_sha256": "a314e540d2e7ebf89092ab1efc191566249039add55c3e4f9469b29e50d8d545",
+  "fid_reference": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+  "fid_reference_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+  "fid_implementation": "pytorch-fid==0.3.0; InceptionV3 pool3/2048D",
+  "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p75_P100_corrected_explore4992_seed20261109/samples",
+  "noise_hashes": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p75_P100_corrected_explore4992_seed20261109/noise_bank_hashes.json",
+  "noise_hash_count": 312,
+  "all_batch_noise_hashes_recorded": true,
+  "timesteps": [
+    999,
+    989,
+    979,
+    969,
+    959,
+    949,
+    938,
+    928,
+    918,
+    908,
+    898,
+    888,
+    878,
+    868,
+    858,
+    848,
+    838,
+    827,
+    817,
+    807,
+    797,
+    787,
+    777,
+    767,
+    757,
+    747,
+    737,
+    727,
+    716,
+    706,
+    696,
+    686,
+    676,
+    666,
+    656,
+    646,
+    636,
+    626,
+    616,
+    605,
+    595,
+    585,
+    575,
+    565,
+    555,
+    545,
+    535,
+    525,
+    515,
+    505,
+    494,
+    484,
+    474,
+    464,
+    454,
+    444,
+    434,
+    424,
+    414,
+    404,
+    394,
+    383,
+    373,
+    363,
+    353,
+    343,
+    333,
+    323,
+    313,
+    303,
+    293,
+    283,
+    272,
+    262,
+    252,
+    242,
+    232,
+    222,
+    212,
+    202,
+    192,
+    182,
+    172,
+    161,
+    151,
+    141,
+    131,
+    121,
+    111,
+    101,
+    91,
+    81,
+    71,
+    61,
+    50,
+    40,
+    30,
+    20,
+    10,
+    0
+  ],
+  "timestep_count": 100,
+  "transition_audit": {
+    "source": "P11 adjacent-list DDIM update",
+    "pair_count": 100,
+    "pairs": [
+      {
+        "t": 999,
+        "prev_timestep": 989
+      },
+      {
+        "t": 989,
+        "prev_timestep": 979
+      },
+      {
+        "t": 979,
+        "prev_timestep": 969
+      },
+      {
+        "t": 969,
+        "prev_timestep": 959
+      },
+      {
+        "t": 959,
+        "prev_timestep": 949
+      },
+      {
+        "t": 949,
+        "prev_timestep": 938
+      },
+      {
+        "t": 938,
+        "prev_timestep": 928
+      },
+      {
+        "t": 928,
+        "prev_timestep": 918
+      },
+      {
+        "t": 918,
+        "prev_timestep": 908
+      },
+      {
+        "t": 908,
+        "prev_timestep": 898
+      },
+      {
+        "t": 898,
+        "prev_timestep": 888
+      },
+      {
+        "t": 888,
+        "prev_timestep": 878
+      },
+      {
+        "t": 878,
+        "prev_timestep": 868
+      },
+      {
+        "t": 868,
+        "prev_timestep": 858
+      },
+      {
+        "t": 858,
+        "prev_timestep": 848
+      },
+      {
+        "t": 848,
+        "prev_timestep": 838
+      },
+      {
+        "t": 838,
+        "prev_timestep": 827
+      },
+      {
+        "t": 827,
+        "prev_timestep": 817
+      },
+      {
+        "t": 817,
+        "prev_timestep": 807
+      },
+      {
+        "t": 807,
+        "prev_timestep": 797
+      },
+      {
+        "t": 797,
+        "prev_timestep": 787
+      },
+      {
+        "t": 787,
+        "prev_timestep": 777
+      },
+      {
+        "t": 777,
+        "prev_timestep": 767
+      },
+      {
+        "t": 767,
+        "prev_timestep": 757
+      },
+      {
+        "t": 757,
+        "prev_timestep": 747
+      },
+      {
+        "t": 747,
+        "prev_timestep": 737
+      },
+      {
+        "t": 737,
+        "prev_timestep": 727
+      },
+      {
+        "t": 727,
+        "prev_timestep": 716
+      },
+      {
+        "t": 716,
+        "prev_timestep": 706
+      },
+      {
+        "t": 706,
+        "prev_timestep": 696
+      },
+      {
+        "t": 696,
+        "prev_timestep": 686
+      },
+      {
+        "t": 686,
+        "prev_timestep": 676
+      },
+      {
+        "t": 676,
+        "prev_timestep": 666
+      },
+      {
+        "t": 666,
+        "prev_timestep": 656
+      },
+      {
+        "t": 656,
+        "prev_timestep": 646
+      },
+      {
+        "t": 646,
+        "prev_timestep": 636
+      },
+      {
+        "t": 636,
+        "prev_timestep": 626
+      },
+      {
+        "t": 626,
+        "prev_timestep": 616
+      },
+      {
+        "t": 616,
+        "prev_timestep": 605
+      },
+      {
+        "t": 605,
+        "prev_timestep": 595
+      },
+      {
+        "t": 595,
+        "prev_timestep": 585
+      },
+      {
+        "t": 585,
+        "prev_timestep": 575
+      },
+      {
+        "t": 575,
+        "prev_timestep": 565
+      },
+      {
+        "t": 565,
+        "prev_timestep": 555
+      },
+      {
+        "t": 555,
+        "prev_timestep": 545
+      },
+      {
+        "t": 545,
+        "prev_timestep": 535
+      },
+      {
+        "t": 535,
+        "prev_timestep": 525
+      },
+      {
+        "t": 525,
+        "prev_timestep": 515
+      },
+      {
+        "t": 515,
+        "prev_timestep": 505
+      },
+      {
+        "t": 505,
+        "prev_timestep": 494
+      },
+      {
+        "t": 494,
+        "prev_timestep": 484
+      },
+      {
+        "t": 484,
+        "prev_timestep": 474
+      },
+      {
+        "t": 474,
+        "prev_timestep": 464
+      },
+      {
+        "t": 464,
+        "prev_timestep": 454
+      },
+      {
+        "t": 454,
+        "prev_timestep": 444
+      },
+      {
+        "t": 444,
+        "prev_timestep": 434
+      },
+      {
+        "t": 434,
+        "prev_timestep": 424
+      },
+      {
+        "t": 424,
+        "prev_timestep": 414
+      },
+      {
+        "t": 414,
+        "prev_timestep": 404
+      },
+      {
+        "t": 404,
+        "prev_timestep": 394
+      },
+      {
+        "t": 394,
+        "prev_timestep": 383
+      },
+      {
+        "t": 383,
+        "prev_timestep": 373
+      },
+      {
+        "t": 373,
+        "prev_timestep": 363
+      },
+      {
+        "t": 363,
+        "prev_timestep": 353
+      },
+      {
+        "t": 353,
+        "prev_timestep": 343
+      },
+      {
+        "t": 343,
+        "prev_timestep": 333
+      },
+      {
+        "t": 333,
+        "prev_timestep": 323
+      },
+      {
+        "t": 323,
+        "prev_timestep": 313
+      },
+      {
+        "t": 313,
+        "prev_timestep": 303
+      },
+      {
+        "t": 303,
+        "prev_timestep": 293
+      },
+      {
+        "t": 293,
+        "prev_timestep": 283
+      },
+      {
+        "t": 283,
+        "prev_timestep": 272
+      },
+      {
+        "t": 272,
+        "prev_timestep": 262
+      },
+      {
+        "t": 262,
+        "prev_timestep": 252
+      },
+      {
+        "t": 252,
+        "prev_timestep": 242
+      },
+      {
+        "t": 242,
+        "prev_timestep": 232
+      },
+      {
+        "t": 232,
+        "prev_timestep": 222
+      },
+      {
+        "t": 222,
+        "prev_timestep": 212
+      },
+      {
+        "t": 212,
+        "prev_timestep": 202
+      },
+      {
+        "t": 202,
+        "prev_timestep": 192
+      },
+      {
+        "t": 192,
+        "prev_timestep": 182
+      },
+      {
+        "t": 182,
+        "prev_timestep": 172
+      },
+      {
+        "t": 172,
+        "prev_timestep": 161
+      },
+      {
+        "t": 161,
+        "prev_timestep": 151
+      },
+      {
+        "t": 151,
+        "prev_timestep": 141
+      },
+      {
+        "t": 141,
+        "prev_timestep": 131
+      },
+      {
+        "t": 131,
+        "prev_timestep": 121
+      },
+      {
+        "t": 121,
+        "prev_timestep": 111
+      },
+      {
+        "t": 111,
+        "prev_timestep": 101
+      },
+      {
+        "t": 101,
+        "prev_timestep": 91
+      },
+      {
+        "t": 91,
+        "prev_timestep": 81
+      },
+      {
+        "t": 81,
+        "prev_timestep": 71
+      },
+      {
+        "t": 71,
+        "prev_timestep": 61
+      },
+      {
+        "t": 61,
+        "prev_timestep": 50
+      },
+      {
+        "t": 50,
+        "prev_timestep": 40
+      },
+      {
+        "t": 40,
+        "prev_timestep": 30
+      },
+      {
+        "t": 30,
+        "prev_timestep": 20
+      },
+      {
+        "t": 20,
+        "prev_timestep": 10
+      },
+      {
+        "t": 10,
+        "prev_timestep": 0
+      },
+      {
+        "t": 0,
+        "prev_timestep": -1
+      }
+    ],
+    "adjacent_transition_mismatch_count": 0,
+    "terminal_alpha_cumprod": "scheduler.final_alpha_cumprod"
+  },
+  "legacy_transition_audit": {
+    "step_stride_used_by_scheduler": 10,
+    "actual_prev_timestep_list": [
+      989,
+      979,
+      969,
+      959,
+      949,
+      939,
+      928,
+      918,
+      908,
+      898,
+      888,
+      878,
+      868,
+      858,
+      848,
+      838,
+      828,
+      817,
+      807,
+      797,
+      787,
+      777,
+      767,
+      757,
+      747,
+      737,
+      727,
+      717,
+      706,
+      696,
+      686,
+      676,
+      666,
+      656,
+      646,
+      636,
+      626,
+      616,
+      606,
+      595,
+      585,
+      575,
+      565,
+      555,
+      545,
+      535,
+      525,
+      515,
+      505,
+      495,
+      484,
+      474,
+      464,
+      454,
+      444,
+      434,
+      424,
+      414,
+      404,
+      394,
+      384,
+      373,
+      363,
+      353,
+      343,
+      333,
+      323,
+      313,
+      303,
+      293,
+      283,
+      273,
+      262,
+      252,
+      242,
+      232,
+      222,
+      212,
+      202,
+      192,
+      182,
+      172,
+      162,
+      151,
+      141,
+      131,
+      121,
+      111,
+      101,
+      91,
+      81,
+      71,
+      61,
+      51,
+      40,
+      30,
+      20,
+      10,
+      0,
+      -10
+    ],
+    "next_list_timestep_list": [
+      989,
+      979,
+      969,
+      959,
+      949,
+      938,
+      928,
+      918,
+      908,
+      898,
+      888,
+      878,
+      868,
+      858,
+      848,
+      838,
+      827,
+      817,
+      807,
+      797,
+      787,
+      777,
+      767,
+      757,
+      747,
+      737,
+      727,
+      716,
+      706,
+      696,
+      686,
+      676,
+      666,
+      656,
+      646,
+      636,
+      626,
+      616,
+      605,
+      595,
+      585,
+      575,
+      565,
+      555,
+      545,
+      535,
+      525,
+      515,
+      505,
+      494,
+      484,
+      474,
+      464,
+      454,
+      444,
+      434,
+      424,
+      414,
+      404,
+      394,
+      383,
+      373,
+      363,
+      353,
+      343,
+      333,
+      323,
+      313,
+      303,
+      293,
+      283,
+      272,
+      262,
+      252,
+      242,
+      232,
+      222,
+      212,
+      202,
+      192,
+      182,
+      172,
+      161,
+      151,
+      141,
+      131,
+      121,
+      111,
+      101,
+      91,
+      81,
+      71,
+      61,
+      50,
+      40,
+      30,
+      20,
+      10,
+      0,
+      null
+    ],
+    "adjacent_transition_mismatch_count": 9,
+    "mismatches": [
+      {
+        "index": 5,
+        "t": 949,
+        "actual_prev_from_step": 939,
+        "next_list_timestep": 938
+      },
+      {
+        "index": 16,
+        "t": 838,
+        "actual_prev_from_step": 828,
+        "next_list_timestep": 827
+      },
+      {
+        "index": 27,
+        "t": 727,
+        "actual_prev_from_step": 717,
+        "next_list_timestep": 716
+      },
+      {
+        "index": 38,
+        "t": 616,
+        "actual_prev_from_step": 606,
+        "next_list_timestep": 605
+      },
+      {
+        "index": 49,
+        "t": 505,
+        "actual_prev_from_step": 495,
+        "next_list_timestep": 494
+      },
+      {
+        "index": 60,
+        "t": 394,
+        "actual_prev_from_step": 384,
+        "next_list_timestep": 383
+      },
+      {
+        "index": 71,
+        "t": 283,
+        "actual_prev_from_step": 273,
+        "next_list_timestep": 272
+      },
+      {
+        "index": 82,
+        "t": 172,
+        "actual_prev_from_step": 162,
+        "next_list_timestep": 161
+      },
+      {
+        "index": 93,
+        "t": 61,
+        "actual_prev_from_step": 51,
+        "next_list_timestep": 50
+      }
+    ],
+    "terminal_timestep": 0,
+    "terminal_prev_from_step": -10,
+    "terminal_uses_final_alpha_cumprod": true
+  },
+  "fid": 9.59341402951236,
+  "generation_seconds": 740.6459516957402,
+  "fid_seconds": 12.619134321808815,
+  "model_load_seconds": 0.5875324159860611,
+  "peak_cuda_allocated_mib": 694.65087890625,
+  "peak_cuda_reserved_mib": 1192.0,
+  "gpu_before": {
+    "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+    "name": "Tesla V100-SXM2-32GB",
+    "memory_used_mib": 27538,
+    "memory_free_mib": 4955,
+    "utilization_percent": 0
+  },
+  "gpu_after": {
+    "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+    "name": "Tesla V100-SXM2-32GB",
+    "memory_used_mib": 27942,
+    "memory_free_mib": 4551,
+    "utilization_percent": 22
+  }
+}

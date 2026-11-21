@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "phase": "fine_equal_anchor_transfer_0.25",
+  "candidate_id": "fine_transfer_b3_to_b0",
+  "weights": [
+    0.5,
+    0.25,
+    0.25,
+    0.0
+  ],
+  "weights_sum": 1.0,
+  "samples": 5000,
+  "ddim_steps": 50,
+  "seed": 20261023,
+  "fid_5k": 15.235665569246464,
+  "elapsed_seconds": 754.598685503006,
+  "merged_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b3_to_b0/merge/diffusion_pytorch_model.bin",
+  "merged_sha256": "44ebe88bd21d227462f6a12e47ffe4eccd7e4a3e231fa581c738950b64604eae",
+  "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b3_to_b0/samples_5k"
+}

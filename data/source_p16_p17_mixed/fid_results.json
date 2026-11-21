@@ -1,0 +1,41 @@
+{
+  "task": "P16 P50 FID-50K status",
+  "status": "NOT_RUN_GATE_FAIL",
+  "p16_fid_runs_completed": 0,
+  "historical_baseline": {
+    "name": "Original P11 EMA DeMe s=0.5",
+    "status": "historical_completed_not_rerun",
+    "fid": 5.408982766483007,
+    "reported_rounded_fid": 5.4089827665,
+    "samples": 50000,
+    "model_sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+    "result_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/result.json",
+    "result_sha256": "9f2bbee478380fbeee3ef4b8ebe38bba1767f3d18c40ba742ce337c97ff2af16",
+    "fid_reference_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+    "noise_hash_count": 3125
+  },
+  "A": {
+    "status": "not_run_gate_fail",
+    "fid": null,
+    "samples": 0
+  },
+  "B": {
+    "status": "not_run_gate_fail",
+    "fid": null,
+    "samples": 0
+  },
+  "planned_protocol_not_executed": {
+    "sampler": "P50 leading 50-step DDIM",
+    "samples": 50000,
+    "batch_size": 16,
+    "batches": 3125,
+    "batch_seed_rule": "20261024 + batch_index",
+    "fid_reference_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+    "fid_implementation": "pytorch-fid==0.3.0; InceptionV3 pool3/2048D",
+    "sampler_script_sha256": "a314e540d2e7ebf89092ab1efc191566249039add55c3e4f9469b29e50d8d545",
+    "P15_wrapper_sha256": "bab83d68a24607214c74e022056b775532d572df8752f4cc318b82917abdb3a6",
+    "executed": false
+  },
+  "comparison_to_same_budget_A": null,
+  "simultaneous_superiority_claim_supported": false
+}

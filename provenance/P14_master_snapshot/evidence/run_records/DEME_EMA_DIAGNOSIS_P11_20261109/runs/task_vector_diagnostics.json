@@ -1,0 +1,603 @@
+{
+  "task": "P11 Task Vector magnitude and pairwise direction diagnostics",
+  "script_sha256": "e721bd541cd0d84f38c86c51ede3aef8238b51351054c6659091b99df22d6518",
+  "torch_version": "2.0.0+cu118",
+  "no_gpu_used": true,
+  "ema": {
+    "base_id": "ema",
+    "base_state_sha256": "5635cf0eab796daae3245cad78598f8539a23a99896abb20b87f3d9db55ef1bb",
+    "branch_checkpoint_sha256": [
+      "80a563ec6f3d8cfb7746b87acbe7ddbc2562396af324dd7929d5213c32d4c0b5",
+      "ab8671905adb797d91cae373296444367559a7ba69013fe52907d7e049ad635d",
+      "5490ac591e1cae49cd56cd1675a78e193cb52c58424874521548db2aaca4716e",
+      "2339d4e543470ef71143494ae528e13484cf1576744d9642d268f9aa6305d3b5"
+    ],
+    "branch_checkpoint_paths": [
+      "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_00/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_01/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_02/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_03/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin"
+    ],
+    "task_vector_definition": "tau_i = theta_i - theta_base",
+    "adapter_projection_group_mapping": "adapter_list.0-3 down, .4 mid, .5-8 up",
+    "dtype_tensor_counts": {
+      "torch.float32": 337
+    },
+    "groups": {
+      "global": {
+        "floating_tensor_count": 337,
+        "floating_parameter_elements": 36237827,
+        "base_l2_norm": 944.8396746977926,
+        "task_vector_l2_norms": [
+          70.63867175843777,
+          68.00355379406638,
+          66.84463897663514,
+          67.20148214343007
+        ],
+        "task_vector_relative_to_base": [
+          0.07476260115879615,
+          0.07197364337586411,
+          0.07074707039373154,
+          0.0711247462855796
+        ],
+        "pairwise_cosine": [
+          [
+            1.0,
+            0.23804424162645524,
+            0.23975192860755248,
+            0.23896091514398374
+          ],
+          [
+            0.23804424162645524,
+            1.0,
+            0.3415520705342973,
+            0.3362789595463219
+          ],
+          [
+            0.23975192860755248,
+            0.3415520705342973,
+            1.0,
+            0.6160587248768807
+          ],
+          [
+            0.23896091514398374,
+            0.3362789595463219,
+            0.6160587248768807,
+            1.0
+          ]
+        ],
+        "mean_task_vector_l2_norm": 48.17404892471273,
+        "mean_task_vector_relative_to_base": 0.05098647973278771,
+        "merge_delta_l2_norms": {
+          "0.5": 24.087024462356364,
+          "0.75": 36.130536693534545,
+          "1.0": 48.17404892471273
+        },
+        "merge_delta_relative_to_base": {
+          "0.5": 0.025493239866393853,
+          "0.75": 0.03823985979959078,
+          "1.0": 0.05098647973278771
+        }
+      },
+      "down": {
+        "floating_tensor_count": 112,
+        "floating_parameter_elements": 10403712,
+        "base_l2_norm": 459.23035131038614,
+        "task_vector_l2_norms": [
+          34.843909267692,
+          34.36636444053413,
+          35.09716096597891,
+          35.40197634300396
+        ],
+        "task_vector_relative_to_base": [
+          0.07587457834236566,
+          0.07483469753789526,
+          0.07642604820398145,
+          0.07708980088529983
+        ],
+        "pairwise_cosine": [
+          [
+            1.0,
+            0.19678840730312724,
+            0.2227556367145069,
+            0.2218212135501192
+          ],
+          [
+            0.19678840730312724,
+            1.0,
+            0.27227869379285485,
+            0.267944241427966
+          ],
+          [
+            0.2227556367145069,
+            0.27227869379285485,
+            1.0,
+            0.5596232260398477
+          ],
+          [
+            0.2218212135501192,
+            0.267944241427966,
+            0.5596232260398477,
+            1.0
+          ]
+        ],
+        "mean_task_vector_l2_norm": 23.904896442628218,
+        "mean_task_vector_relative_to_base": 0.05205426073084463,
+        "merge_delta_l2_norms": {
+          "0.5": 11.952448221314109,
+          "0.75": 17.928672331971164,
+          "1.0": 23.904896442628218
+        },
+        "merge_delta_relative_to_base": {
+          "0.5": 0.026027130365422316,
+          "0.75": 0.039040695548133476,
+          "1.0": 0.05205426073084463
+        }
+      },
+      "mid": {
+        "floating_tensor_count": 31,
+        "floating_parameter_elements": 2954240,
+        "base_l2_norm": 280.15430084002526,
+        "task_vector_l2_norms": [
+          22.735368617636027,
+          23.04514810915657,
+          22.44950662445362,
+          22.5907151988461
+        ],
+        "task_vector_relative_to_base": [
+          0.08115302370681242,
+          0.08225876968533814,
+          0.0801326503185572,
+          0.08063668889290383
+        ],
+        "pairwise_cosine": [
+          [
+            1.0,
+            0.1667962440212514,
+            0.18824165231928777,
+            0.1878143394906998
+          ],
+          [
+            0.1667962440212514,
+            1.0,
+            0.19327507552618678,
+            0.18930551486962421
+          ],
+          [
+            0.18824165231928777,
+            0.19327507552618678,
+            1.0,
+            0.481496473154268
+          ],
+          [
+            0.1878143394906998,
+            0.18930551486962421,
+            0.481496473154268,
+            1.0
+          ]
+        ],
+        "mean_task_vector_l2_norm": 14.806319218390529,
+        "mean_task_vector_relative_to_base": 0.05285058688727855,
+        "merge_delta_l2_norms": {
+          "0.5": 7.4031596091952645,
+          "0.75": 11.104739413792897,
+          "1.0": 14.806319218390529
+        },
+        "merge_delta_relative_to_base": {
+          "0.5": 0.026425293443639274,
+          "0.75": 0.039637940165458914,
+          "1.0": 0.05285058688727855
+        }
+      },
+      "up": {
+        "floating_tensor_count": 184,
+        "floating_parameter_elements": 22543872,
+        "base_l2_norm": 776.2063772021799,
+        "task_vector_l2_norms": [
+          56.88493131326179,
+          53.74230515514503,
+          52.07837087454932,
+          52.27024945061187
+        ],
+        "task_vector_relative_to_base": [
+          0.07328583348967367,
+          0.06923713426428946,
+          0.06709345916773417,
+          0.06734065963103643
+        ],
+        "pairwise_cosine": [
+          [
+            1.0,
+            0.26706735190761405,
+            0.25649483311790455,
+            0.25571672895772035
+          ],
+          [
+            0.26706735190761405,
+            1.0,
+            0.4001376403035474,
+            0.39449710956675504
+          ],
+          [
+            0.25649483311790455,
+            0.4001376403035474,
+            1.0,
+            0.6682275822620769
+          ],
+          [
+            0.25571672895772035,
+            0.39449710956675504,
+            0.6682275822620769,
+            1.0
+          ]
+        ],
+        "mean_task_vector_l2_norm": 39.000021512740865,
+        "mean_task_vector_relative_to_base": 0.05024439718379492,
+        "merge_delta_l2_norms": {
+          "0.5": 19.500010756370433,
+          "0.75": 29.25001613455565,
+          "1.0": 39.000021512740865
+        },
+        "merge_delta_relative_to_base": {
+          "0.5": 0.02512219859189746,
+          "0.75": 0.0376832978878462,
+          "1.0": 0.05024439718379492
+        }
+      },
+      "other": {
+        "floating_tensor_count": 10,
+        "floating_parameter_elements": 336003,
+        "base_l2_norm": 29.098505629563665,
+        "task_vector_l2_norms": [
+          4.7886885518753015,
+          4.911426371349132,
+          4.500887847565771,
+          4.4966523613209555
+        ],
+        "task_vector_relative_to_base": [
+          0.16456819511068166,
+          0.16878620620157186,
+          0.15467762863371695,
+          0.15453207180345443
+        ],
+        "pairwise_cosine": [
+          [
+            1.0,
+            0.16975293796768828,
+            0.17232769569553616,
+            0.18197884003424272
+          ],
+          [
+            0.16975293796768828,
+            1.0,
+            0.19319220542744447,
+            0.1828737057159789
+          ],
+          [
+            0.17232769569553616,
+            0.19319220542744447,
+            1.0,
+            0.43622546158429054
+          ],
+          [
+            0.18197884003424272,
+            0.1828737057159789,
+            0.43622546158429054,
+            1.0
+          ]
+        ],
+        "mean_task_vector_l2_norm": 3.0110046623522964,
+        "mean_task_vector_relative_to_base": 0.10347626440627793,
+        "merge_delta_l2_norms": {
+          "0.5": 1.5055023311761482,
+          "0.75": 2.2582534967642225,
+          "1.0": 3.0110046623522964
+        },
+        "merge_delta_relative_to_base": {
+          "0.5": 0.05173813220313896,
+          "0.75": 0.07760719830470846,
+          "1.0": 0.10347626440627793
+        }
+      }
+    }
+  },
+  "nonema": {
+    "base_id": "nonema",
+    "base_state_sha256": "0f22ca6e31ae11addf1a9bb029c55878c1470d22e08eed1e2e887245c3bbeb20",
+    "branch_checkpoint_sha256": [
+      "51b53ba425fb349cda5efd11c9f07eca2fbb4103b82e7e6f507446ae94687727",
+      "0aedc86bee8c63e47116b6177004c9960ab8d3338c46b986a19f808b5fd1dc2b",
+      "409962a73069b0a9ef4c8c8a2893af1c45d513218248c156cb3e8a53634a8f59",
+      "8d6ddbaa49625b906ddc557133ecac503ad7d4eff46f44e6559b46c2638a21e3"
+    ],
+    "branch_checkpoint_paths": [
+      "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/branch_00/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/branch_01/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/branch_02/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/branch_03/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin"
+    ],
+    "task_vector_definition": "tau_i = theta_i - theta_base",
+    "adapter_projection_group_mapping": "adapter_list.0-3 down, .4 mid, .5-8 up",
+    "dtype_tensor_counts": {
+      "torch.float32": 337
+    },
+    "groups": {
+      "global": {
+        "floating_tensor_count": 337,
+        "floating_parameter_elements": 36237827,
+        "base_l2_norm": 952.8701766869165,
+        "task_vector_l2_norms": [
+          71.97953873275235,
+          68.79887247297313,
+          67.25937444152825,
+          67.55992745345787
+        ],
+        "task_vector_relative_to_base": [
+          0.07553971201304854,
+          0.0722017271147928,
+          0.07058608411419261,
+          0.07090150275073198
+        ],
+        "pairwise_cosine": [
+          [
+            1.0,
+            0.2659753277565807,
+            0.26479435390278816,
+            0.26096253851063533
+          ],
+          [
+            0.2659753277565807,
+            1.0,
+            0.3748584897026735,
+            0.3680337897706048
+          ],
+          [
+            0.26479435390278816,
+            0.3748584897026735,
+            1.0,
+            0.6587547092329263
+          ],
+          [
+            0.26096253851063533,
+            0.3680337897706048,
+            0.6587547092329263,
+            1.0
+          ]
+        ],
+        "mean_task_vector_l2_norm": 49.75946870986785,
+        "mean_task_vector_relative_to_base": 0.05222061717040943,
+        "merge_delta_l2_norms": {
+          "0.5": 24.879734354933927,
+          "0.75": 37.31960153240089,
+          "1.0": 49.75946870986785
+        },
+        "merge_delta_relative_to_base": {
+          "0.5": 0.026110308585204713,
+          "0.75": 0.03916546287780707,
+          "1.0": 0.05222061717040943
+        }
+      },
+      "down": {
+        "floating_tensor_count": 112,
+        "floating_parameter_elements": 10403712,
+        "base_l2_norm": 463.0209058267148,
+        "task_vector_l2_norms": [
+          35.62815192152281,
+          34.91736348010161,
+          35.36678595981199,
+          35.629697658640225
+        ],
+        "task_vector_relative_to_base": [
+          0.07694717770444821,
+          0.07541206680021789,
+          0.07638269787552095,
+          0.07695051607880231
+        ],
+        "pairwise_cosine": [
+          [
+            1.0,
+            0.2343976993716429,
+            0.2548244721945442,
+            0.24842635103524002
+          ],
+          [
+            0.2343976993716429,
+            1.0,
+            0.3144667037725743,
+            0.3079032824049769
+          ],
+          [
+            0.2548244721945442,
+            0.3144667037725743,
+            1.0,
+            0.6099038373051914
+          ],
+          [
+            0.24842635103524002,
+            0.3079032824049769,
+            0.6099038373051914,
+            1.0
+          ]
+        ],
+        "mean_task_vector_l2_norm": 24.93098385188827,
+        "mean_task_vector_relative_to_base": 0.05384418616557817,
+        "merge_delta_l2_norms": {
+          "0.5": 12.465491925944136,
+          "0.75": 18.698237888916204,
+          "1.0": 24.93098385188827
+        },
+        "merge_delta_relative_to_base": {
+          "0.5": 0.026922093082789086,
+          "0.75": 0.040383139624183634,
+          "1.0": 0.05384418616557817
+        }
+      },
+      "mid": {
+        "floating_tensor_count": 31,
+        "floating_parameter_elements": 2954240,
+        "base_l2_norm": 282.7402669420035,
+        "task_vector_l2_norms": [
+          22.87483863618606,
+          23.041125140509497,
+          22.280423690662303,
+          22.36853423457036
+        ],
+        "task_vector_relative_to_base": [
+          0.08090407101751168,
+          0.08149219561017024,
+          0.07880173535817073,
+          0.07911336604615522
+        ],
+        "pairwise_cosine": [
+          [
+            1.0,
+            0.18466941567863052,
+            0.20107902720534396,
+            0.19684351311793477
+          ],
+          [
+            0.18466941567863052,
+            1.0,
+            0.2154209960625305,
+            0.21165092303160327
+          ],
+          [
+            0.20107902720534396,
+            0.2154209960625305,
+            1.0,
+            0.5246255781770969
+          ],
+          [
+            0.19684351311793477,
+            0.21165092303160327,
+            0.5246255781770969,
+            1.0
+          ]
+        ],
+        "mean_task_vector_l2_norm": 15.029686373177684,
+        "mean_task_vector_relative_to_base": 0.05315721929434487,
+        "merge_delta_l2_norms": {
+          "0.5": 7.514843186588842,
+          "0.75": 11.272264779883264,
+          "1.0": 15.029686373177684
+        },
+        "merge_delta_relative_to_base": {
+          "0.5": 0.026578609647172433,
+          "0.75": 0.03986791447075865,
+          "1.0": 0.05315721929434487
+        }
+      },
+      "up": {
+        "floating_tensor_count": 184,
+        "floating_parameter_elements": 22543872,
+        "base_l2_norm": 782.7944234274183,
+        "task_vector_l2_norms": [
+          57.99952565993362,
+          54.387858450624734,
+          52.48546081902698,
+          52.65428846511997
+        ],
+        "task_vector_relative_to_base": [
+          0.0740929213649558,
+          0.06947910820888423,
+          0.067048843538285,
+          0.06726451656946703
+        ],
+        "pairwise_cosine": [
+          [
+            1.0,
+            0.29186622549339614,
+            0.2795944983699469,
+            0.27698118139300126
+          ],
+          [
+            0.29186622549339614,
+            1.0,
+            0.43018942363525675,
+            0.4228332081047833
+          ],
+          [
+            0.2795944983699469,
+            0.43018942363525675,
+            1.0,
+            0.7057917844878867
+          ],
+          [
+            0.27698118139300126,
+            0.4228332081047833,
+            0.7057917844878867,
+            1.0
+          ]
+        ],
+        "mean_task_vector_l2_norm": 40.20523639833889,
+        "mean_task_vector_relative_to_base": 0.05136116864796082,
+        "merge_delta_l2_norms": {
+          "0.5": 20.102618199169445,
+          "0.75": 30.15392729875417,
+          "1.0": 40.20523639833889
+        },
+        "merge_delta_relative_to_base": {
+          "0.5": 0.02568058432398041,
+          "0.75": 0.03852087648597062,
+          "1.0": 0.05136116864796082
+        }
+      },
+      "other": {
+        "floating_tensor_count": 10,
+        "floating_parameter_elements": 336003,
+        "base_l2_norm": 29.394667667177007,
+        "task_vector_l2_norms": [
+          4.9482893435855875,
+          5.012981803785363,
+          4.676860476591943,
+          4.6949999679622465
+        ],
+        "task_vector_relative_to_base": [
+          0.16833969343055374,
+          0.17054051641424112,
+          0.15910574426443574,
+          0.15972284569166362
+        ],
+        "pairwise_cosine": [
+          [
+            1.0,
+            0.3032978352483371,
+            0.31334209315624895,
+            0.30501211290638947
+          ],
+          [
+            0.3032978352483371,
+            1.0,
+            0.32725726812909184,
+            0.3230359729052884
+          ],
+          [
+            0.31334209315624895,
+            0.32725726812909184,
+            1.0,
+            0.586745553558439
+          ],
+          [
+            0.30501211290638947,
+            0.3230359729052884,
+            0.586745553558439,
+            1.0
+          ]
+        ],
+        "mean_task_vector_l2_norm": 3.478255905307857,
+        "mean_task_vector_relative_to_base": 0.11832948562952406,
+        "merge_delta_l2_norms": {
+          "0.5": 1.7391279526539285,
+          "0.75": 2.6086919289808925,
+          "1.0": 3.478255905307857
+        },
+        "merge_delta_relative_to_base": {
+          "0.5": 0.05916474281476203,
+          "0.75": 0.08874711422214303,
+          "1.0": 0.11832948562952406
+        }
+      }
+    }
+  },
+  "interpretation_limit": "Task Vector cosine is an accumulated parameter displacement relation, not an instantaneous gradient-conflict measure."
+}

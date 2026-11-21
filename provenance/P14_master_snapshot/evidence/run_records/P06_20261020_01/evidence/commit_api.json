@@ -1,0 +1,61 @@
+{
+  "sha": "13d74a81b73706ec1dfea8c0ad08f395acba24f3",
+  "node_id": "C_kwDOOEAUyNoAKDEzZDc0YTgxYjczNzA2ZWMxZGZlYThjMGFkMDhmMzk1YWNiYTI0ZjM",
+  "commit": {
+    "author": {
+      "name": "MqLeet",
+      "email": "mqleet@gamil.com",
+      "date": "2025-06-06T11:35:50Z"
+    },
+    "committer": {
+      "name": "MqLeet",
+      "email": "mqleet@gamil.com",
+      "date": "2025-06-06T11:35:50Z"
+    },
+    "message": "update bib",
+    "tree": {
+      "sha": "dc65fc7d4caf6831906e9eb83008b392c6ebe460",
+      "url": "https://api.github.com/repos/MqLeet/DeMe/git/trees/dc65fc7d4caf6831906e9eb83008b392c6ebe460"
+    },
+    "url": "https://api.github.com/repos/MqLeet/DeMe/git/commits/13d74a81b73706ec1dfea8c0ad08f395acba24f3",
+    "comment_count": 0,
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "url": "https://api.github.com/repos/MqLeet/DeMe/commits/13d74a81b73706ec1dfea8c0ad08f395acba24f3",
+  "html_url": "https://github.com/MqLeet/DeMe/commit/13d74a81b73706ec1dfea8c0ad08f395acba24f3",
+  "comments_url": "https://api.github.com/repos/MqLeet/DeMe/commits/13d74a81b73706ec1dfea8c0ad08f395acba24f3/comments",
+  "author": null,
+  "committer": null,
+  "parents": [
+    {
+      "sha": "edb5a7f3e9b11ad361e7f9c1ab34c5aaf3a66be7",
+      "url": "https://api.github.com/repos/MqLeet/DeMe/commits/edb5a7f3e9b11ad361e7f9c1ab34c5aaf3a66be7",
+      "html_url": "https://github.com/MqLeet/DeMe/commit/edb5a7f3e9b11ad361e7f9c1ab34c5aaf3a66be7"
+    }
+  ],
+  "stats": {
+    "total": 14,
+    "additions": 8,
+    "deletions": 6
+  },
+  "files": [
+    {
+      "sha": "8fb1156ae63d3ab18d011b3b1a622d0c3cdd1026",
+      "filename": "README.md",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 6,
+      "changes": 14,
+      "blob_url": "https://github.com/MqLeet/DeMe/blob/13d74a81b73706ec1dfea8c0ad08f395acba24f3/README.md",
+      "raw_url": "https://github.com/MqLeet/DeMe/raw/13d74a81b73706ec1dfea8c0ad08f395acba24f3/README.md",
+      "contents_url": "https://api.github.com/repos/MqLeet/DeMe/contents/README.md?ref=13d74a81b73706ec1dfea8c0ad08f395acba24f3",
+      "patch": "@@ -105,12 +105,14 @@ to reproduce the results demonstrated in paper.\n    If you find our repo useful for your research, please consider citing our paper:\n \n    ```bibtex\n-   @InProceedings{ma2024decouple,\n-         title={Decouple-Then-Merge: Towards Better Training for Diffusion Models},\n-         author={Ma, Qianli and Ning, Xuefei and Liu, Dongrui and Niu, Li and Zhang, Linfeng},\n-         booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},\n-         year={2025}\n-         }\n+      @InProceedings{Ma_2025_CVPR,\n+      author    = {Ma, Qianli and Ning, Xuefei and Liu, Dongrui and Niu, Li and Zhang, Linfeng},\n+      title     = {Decouple-Then-Merge: Finetune Diffusion Models as Multi-Task Learning},\n+      booktitle = {Proceedings of the Computer Vision and Pattern Recognition Conference (CVPR)},\n+      month     = {June},\n+      year      = {2025},\n+      pages     = {23281-23291}\n+      }\n    ```\n \n "
+    }
+  ]
+}

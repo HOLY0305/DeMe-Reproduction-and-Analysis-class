@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "phase": "posthoc_horizon_sensitivity_5k",
+  "candidate_id": "horizon_equal_10k",
+  "weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "weights_sum": 1.0,
+  "samples": 5000,
+  "ddim_steps": 50,
+  "seed": 20261025,
+  "fid_5k": 15.163545312603674,
+  "elapsed_seconds": 758.27334856987,
+  "merged_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/horizon_equal_10k/merge/diffusion_pytorch_model.bin",
+  "merged_sha256": "cba801a5e9ec3cd6dae4c7a695606078516a90b561d5af1ab0dde1527968d689",
+  "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/horizon_equal_10k/samples_5k"
+}

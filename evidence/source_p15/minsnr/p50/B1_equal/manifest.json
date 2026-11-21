@@ -1,0 +1,47 @@
+[
+  {
+    "file": "command.txt",
+    "bytes": 378,
+    "sha256": "051b46d2cd5d7c7ce23b829c3878ca2d6c7e7e20a55bfb100564b9082b03b2a4"
+  },
+  {
+    "file": "gpu_after.csv",
+    "bytes": 195,
+    "sha256": "aea458d07b166ee3e014f0452b6cf7ea99c95b28303bb5ddc682279cbbe5569b"
+  },
+  {
+    "file": "gpu_before.csv",
+    "bytes": 195,
+    "sha256": "02eca0855634e2bbba5acfa4645c0e7371c22d131d19f8b42a4db9fcc8ff2493"
+  },
+  {
+    "file": "gpu_resume_before.csv",
+    "bytes": 195,
+    "sha256": "9f79e601095dfc90a1889d1b98406c387a7e072e950b54491a328cd200ac327d"
+  },
+  {
+    "file": "noise_bank_hashes.json",
+    "bytes": 248926,
+    "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa"
+  },
+  {
+    "file": "progress.json",
+    "bytes": 143,
+    "sha256": "aa7670c91ff36d3bbd06d999f92dc01640b047e0ad3bc361f764c61de0951a8e"
+  },
+  {
+    "file": "result.json",
+    "bytes": 4166,
+    "sha256": "da8fe698fef13f7fad0c9488ca2830b67a6032058d4f5e06919c580fc73a2724"
+  },
+  {
+    "file": "resume_stdout.log",
+    "bytes": 39405,
+    "sha256": "457cebbc9b5dc89e439bb989fd0db9487f2848547bc11b465578f3dfea9e5ba9"
+  },
+  {
+    "file": "run.log",
+    "bytes": 11384,
+    "sha256": "ea1be3bc4f77c64e39684112d02ade4c292d76e95514678bdbaa658fd716f306"
+  }
+]

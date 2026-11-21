@@ -1,0 +1,14 @@
+{
+  "status": "RUNNING",
+  "variant": "B",
+  "started_utc": "2026-11-19T10:32:44Z",
+  "final_ema_checkpoint": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/runs/training/B/final_ema/diffusion_pytorch_model.bin",
+    "size_bytes": 145123295,
+    "sha256": "e5c166c112de75e400e719b06769f53b23db4403e568451a42022e51953d9db5",
+    "expected_sha256": null,
+    "matches_expected": true
+  },
+  "training_summary_sha256": "eb071e1e5c378314c36fc59b19f3e01c89d9e0134a24f269f4f68de7ef5abbe3",
+  "protocol": "P50 leading DDIM, 50 steps, eta=0, seed=20261024+batch, count=50000, batch=16"
+}

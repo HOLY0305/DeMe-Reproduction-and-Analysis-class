@@ -1,0 +1,8 @@
+{
+  "stage": "preflight",
+  "status": "STOPPED_TECHNICAL",
+  "updated_utc": "2026-11-19T07:38:25Z",
+  "pid": 3519914,
+  "failure_type": "TypeError",
+  "failure_message": "stage_record() got multiple values for argument 'status'"
+}

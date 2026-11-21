@@ -1,0 +1,65 @@
+{
+  "status": "COMPLETE",
+  "scale": 0.75,
+  "model_sha256": "8de5d24a2922f43bbac92e131b3b6c70d0270f503d4f7aba1443736cb7829109",
+  "sample_count": 50000,
+  "noise_map_sha256": "256bf89f5d1bbce901adba168af4c0ec5fda112fb116cbb232130df5c30b97a9",
+  "started_utc": "2026-11-20T10:12:21Z",
+  "attempt": 1,
+  "multiprocessing_tmpdir": "/dev/shm/p20_tmp",
+  "gpu_before_fid": {
+    "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+    "name": "Tesla V100-SXM2-32GB",
+    "memory_total_mib": 32768,
+    "memory_used_mib": 27942,
+    "memory_free_mib": 4551,
+    "utilization_percent": 0,
+    "compute_processes": [
+      {
+        "pid": 501644,
+        "process_name": "/raid/huanghonglin/qwen38/src/llama.cpp/build-v100/bin/llama-server",
+        "used_memory_mib": 11394
+      },
+      {
+        "pid": 362407,
+        "process_name": "/raid/litengjun/local/llama.cpp/build-cuda12/bin/llama-server",
+        "used_memory_mib": 16138
+      },
+      {
+        "pid": 4087127,
+        "process_name": "/raid/huanghonglin/workspace/Generative/P06_20261020_01/env/bin/python3.9",
+        "used_memory_mib": 404
+      }
+    ],
+    "exclusive": false
+  },
+  "fid": 5.6759614238695235,
+  "completed_utc": "2026-11-20T10:15:26Z",
+  "elapsed_seconds": 185.2745623588562,
+  "gpu_after_fid": {
+    "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+    "name": "Tesla V100-SXM2-32GB",
+    "memory_total_mib": 32768,
+    "memory_used_mib": 27942,
+    "memory_free_mib": 4551,
+    "utilization_percent": 11,
+    "compute_processes": [
+      {
+        "pid": 501644,
+        "process_name": "/raid/huanghonglin/qwen38/src/llama.cpp/build-v100/bin/llama-server",
+        "used_memory_mib": 11394
+      },
+      {
+        "pid": 362407,
+        "process_name": "/raid/litengjun/local/llama.cpp/build-cuda12/bin/llama-server",
+        "used_memory_mib": 16138
+      },
+      {
+        "pid": 4087127,
+        "process_name": "/raid/huanghonglin/workspace/Generative/P06_20261020_01/env/bin/python3.9",
+        "used_memory_mib": 404
+      }
+    ],
+    "exclusive": false
+  }
+}

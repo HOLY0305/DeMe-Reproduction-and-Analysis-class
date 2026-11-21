@@ -1,0 +1,225 @@
+{
+  "status": "locked_before_final_fid",
+  "created_epoch": 1792907911.0954325,
+  "training_seed": 20261031,
+  "run_root": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031",
+  "gpu_active_time_measure": "sum per-process SM percent / 100 for 1-second nvidia-smi pmon samples",
+  "budget_definition": "B=max(T_merge_proxy+T_8K_total,T_local_probe+T_8K_total); T_8K_total is +2K updates per branch, 8K total",
+  "signal_costs": {
+    "local_probe_sm_active_seconds": 740.5000000000011,
+    "merge_proxy_sm_active_seconds": 3907.8900000000694,
+    "T_8K_total_sm_active_seconds": 1268.954999999999,
+    "common_post_prefix_budget_B_sm_active_seconds": 5176.8450000000685
+  },
+  "per_branch_training_rate": {
+    "0": {
+      "8k_to_12k_sm_active_seconds_for_4k_updates": 633.7399999999996,
+      "sm_active_seconds_per_update": 0.15843499999999988,
+      "8k_to_12k_wall_seconds_for_4k_updates": 1179.0,
+      "wall_seconds_per_update": 0.29475
+    },
+    "1": {
+      "8k_to_12k_sm_active_seconds_for_4k_updates": 634.3699999999994,
+      "sm_active_seconds_per_update": 0.15859249999999986,
+      "8k_to_12k_wall_seconds_for_4k_updates": 1183.0,
+      "wall_seconds_per_update": 0.29575
+    },
+    "2": {
+      "8k_to_12k_sm_active_seconds_for_4k_updates": 633.8699999999997,
+      "sm_active_seconds_per_update": 0.15846749999999993,
+      "8k_to_12k_wall_seconds_for_4k_updates": 1186.0,
+      "wall_seconds_per_update": 0.2965
+    },
+    "3": {
+      "8k_to_12k_sm_active_seconds_for_4k_updates": 635.9299999999996,
+      "sm_active_seconds_per_update": 0.15898249999999992,
+      "8k_to_12k_wall_seconds_for_4k_updates": 1184.0,
+      "wall_seconds_per_update": 0.296
+    }
+  },
+  "local_loss_signal": {
+    "probe_dirs": [
+      "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/evaluation/local_loss_20261301",
+      "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/evaluation/local_loss_20261302"
+    ],
+    "utility_mean_per_sm_active_second_by_branch": {
+      "0": -1.8027920489771532e-08,
+      "1": -1.190302412190647e-09,
+      "2": 4.772345185699578e-09,
+      "3": 3.787918867459439e-09
+    },
+    "ranking_best_to_worst": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "independent_probe_rankings_best_to_worst": [
+      [
+        3,
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        3,
+        1,
+        0
+      ]
+    ],
+    "top_minus_bottom_paired_95pct_normal_interval": [
+      1.1897738590960216e-08,
+      3.370279098362516e-08
+    ],
+    "highest_and_lowest_branches_agree_across_probes": false,
+    "decision_clear": false,
+    "allocation_shares": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "fallback": "equal"
+  },
+  "merge_aware_signal": {
+    "result_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/evaluation/merge_utility_20261031/result.json",
+    "utility_mean_per_sm_active_second_by_branch": {
+      "0": 4.581211086500027e-05,
+      "1": 0.00010091318063188272,
+      "2": -5.164532098712743e-05,
+      "3": -8.90210788872953e-05
+    },
+    "bank_rankings_best_to_worst": [
+      [
+        1,
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        0,
+        2,
+        3
+      ]
+    ],
+    "highest_utility_branch_agrees_across_banks": true,
+    "decision_clear": true,
+    "allocation_shares": [
+      0.31223049821627713,
+      0.6877695017837228,
+      0.0,
+      0.0
+    ],
+    "fallback": null
+  },
+  "arms": {
+    "equal": {
+      "signal_evaluation_sm_active_seconds_charged": 0.0,
+      "training_sm_active_seconds_budget": 5176.8450000000685,
+      "allocation_shares": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "continuation_updates_per_branch": [
+        8100,
+        8100,
+        8100,
+        8100
+      ],
+      "continuation_updates_total": 32400,
+      "predicted_training_sm_active_seconds": 5139.267749999997,
+      "predicted_post_prefix_total_sm_active_seconds": 5139.267749999997,
+      "residual_vs_common_budget_sm_active_seconds": 37.57725000007122,
+      "final_branch_updates": [
+        20100,
+        20100,
+        20100,
+        20100
+      ]
+    },
+    "fixed_skew": {
+      "signal_evaluation_sm_active_seconds_charged": 0.0,
+      "training_sm_active_seconds_budget": 5176.8450000000685,
+      "allocation_shares": [
+        0.2,
+        0.25,
+        0.3,
+        0.25
+      ],
+      "continuation_updates_per_branch": [
+        6500,
+        8100,
+        9800,
+        8100
+      ],
+      "continuation_updates_total": 32500,
+      "predicted_training_sm_active_seconds": 5155.166499999996,
+      "predicted_post_prefix_total_sm_active_seconds": 5155.166499999996,
+      "residual_vs_common_budget_sm_active_seconds": 21.678500000072745,
+      "final_branch_updates": [
+        18500,
+        20100,
+        21800,
+        20100
+      ]
+    },
+    "local_loss": {
+      "signal_evaluation_sm_active_seconds_charged": 740.5000000000011,
+      "training_sm_active_seconds_budget": 4436.345000000068,
+      "allocation_shares": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "continuation_updates_per_branch": [
+        7000,
+        6900,
+        6900,
+        6900
+      ],
+      "continuation_updates_total": 27700,
+      "predicted_training_sm_active_seconds": 4393.738249999997,
+      "predicted_post_prefix_total_sm_active_seconds": 5134.238249999998,
+      "residual_vs_common_budget_sm_active_seconds": 42.60675000007086,
+      "final_branch_updates": [
+        19000,
+        18900,
+        18900,
+        18900
+      ]
+    },
+    "merge_aware": {
+      "signal_evaluation_sm_active_seconds_charged": 3907.8900000000694,
+      "training_sm_active_seconds_budget": 1268.954999999999,
+      "allocation_shares": [
+        0.31223049821627713,
+        0.6877695017837228,
+        0.0,
+        0.0
+      ],
+      "continuation_updates_per_branch": [
+        2500,
+        5500,
+        0,
+        0
+      ],
+      "continuation_updates_total": 8000,
+      "predicted_training_sm_active_seconds": 1268.346249999999,
+      "predicted_post_prefix_total_sm_active_seconds": 5176.236250000068,
+      "residual_vs_common_budget_sm_active_seconds": 0.6087500000001,
+      "final_branch_updates": [
+        14500,
+        17500,
+        12000,
+        12000
+      ]
+    }
+  },
+  "rounding": "branch continuation updates rounded down to nearest 100; residual GPU-active seconds retained explicitly",
+  "final_50k_fid_not_read": true
+}

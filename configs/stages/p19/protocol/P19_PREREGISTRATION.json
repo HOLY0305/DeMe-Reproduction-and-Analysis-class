@@ -1,0 +1,114 @@
+{
+  "protocol_id": "P19_STABLE_POSTMERGE_FOUR_EXPERT_KD_AB_V1",
+  "frozen_at": "2026-11-19",
+  "research_question": "Can routed expert distillation improve an EMA-stabilized post-merge DeMe student beyond a matched continuation control and the historical original DeMe?",
+  "project_root": "/raid/huanghonglin/workspace/Generative",
+  "output_root": "deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119",
+  "authorized_gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+  "prior_status": {
+    "P16_gate": "FAIL (preserved, not reclassified)",
+    "P17_A_raw_fid": 8.250585481489,
+    "P17_B_raw_fid": 8.099118476988,
+    "P18_causal_root_cause": "UNRESOLVED"
+  },
+  "source_models": {
+    "student": {
+      "path": "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/merge_models/ema_scale_0p5/diffusion_pytorch_model.bin",
+      "sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+      "historical_P50_FID50K": 5.408982766483007,
+      "merge_coefficients": [0.125, 0.125, 0.125, 0.125],
+      "state_tensors": 337,
+      "projection_modules": 9
+    },
+    "base_teacher": {
+      "path": "deliverables/DEME_BASE_SENSITIVITY_20261108/assets/ema_converted_base",
+      "unet_checkpoint_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+      "teacher_construction": "MUST match the actual P10 trainer source; freeze eval"
+    },
+    "expert_teachers": {
+      "path_template": "deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_{branch:02d}/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256_by_bin": [
+        "80a563ec6f3d8cfb7746b87acbe7ddbc2562396af324dd7929d5213c32d4c0b5",
+        "ab8671905adb797d91cae373296444367559a7ba69013fe52907d7e049ad635d",
+        "5490ac591e1cae49cd56cd1675a78e193cb52c58424874521548db2aaca4716e",
+        "2339d4e543470ef71143494ae528e13484cf1576744d9642d268f9aa6305d3b5"
+      ],
+      "timestep_bins_half_open": [[0,250],[250,500],[500,750],[750,1000]],
+      "selection_from_P16_gate": false
+    }
+  },
+  "training": {
+    "variant_A": "epsilon_MSE + 1.0*P10_base_teacher_epsilon_consistency",
+    "variant_B": "epsilon_MSE + 1.0*P10_base_teacher_epsilon_consistency + 0.25*routed_four_expert_epsilon_KD",
+    "only_difference_A_vs_B": "expert_KD_term",
+    "updates_each": 2000,
+    "optimizer": "AdamW",
+    "lr": 0.000002,
+    "betas": [0.95,0.999],
+    "eps": 1e-8,
+    "weight_decay": 0.000001,
+    "scheduler": "cosine",
+    "warmup_updates": 100,
+    "microbatch": 16,
+    "gradient_accumulation": 4,
+    "effective_batch": 64,
+    "fallback_before_formal_only": {"microbatch": 8, "gradient_accumulation": 8, "preserve_the_same_16_sample_logical_events": true},
+    "gradient_clip_global_norm": 1.0,
+    "precision": "fp32",
+    "train_student": "all U-Net and nine Projection modules",
+    "train_seed": 20261118,
+    "prediction_type": "epsilon",
+    "noise_scheduler": "P10 DDPM 1000-step linear beta_start=0.0001 beta_end=0.02",
+    "time_sampling": "REUSE P17 fixed per-sample timestep stream, globally uniform; expert-local P10 sampling is NOT applicable to a merged all-time student",
+    "frozen_P17_image_index_stream": "deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/preflight/image_index_stream.npy",
+    "frozen_P17_event_hashes": "deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/preflight/expected_input_event_sha256.json",
+    "input_event_seed_rules": {"timestep_seed": "20261122 + microbatch_index", "epsilon_seed": "20261123 + microbatch_index"},
+    "input_event_format": "P17_INPUT_EVENT_V1",
+    "logical_microbatches_each": 8000,
+    "examples_each": 128000,
+    "frozen_event_stream_sha256": "423f3cf9df733d0359273937b7ca11c9b78c740b846e23d7491cbed4f580c743",
+    "base_consistency_lambda": 1.0,
+    "expert_distillation_lambda": 0.25,
+    "ema": {
+      "enabled": true,
+      "policy": "Resolve exact P10 EMAModel constructor options and step schedule from verified P10 source/commands; write preflight/resolved_ema_config.json with source hashes before any formal update; use identical resolved config for A/B",
+      "starting_shadow": "exact P11 student initialization",
+      "step_after_each_completed_optimizer_update": true,
+      "evaluation_endpoint": "EMA shadow at exactly step 2000",
+      "raw_endpoint_saved_for_audit_but_not_FID": true
+    },
+    "checkpoint_every_optimizer_updates": 500,
+    "keep_last_complete_training_snapshots": 2,
+    "checkpoint_state_must_include": ["raw_student","ema_shadow","AdamW","LR_scheduler","completed_step","CPU_RNG","CUDA_RNG","Python_RNG","numpy_RNG","input_event_cursor","config_hash","model_identity_hash"],
+    "train_variants_sequentially": ["A","B"]
+  },
+  "evaluation": {
+    "protocol": "P11/P17 P50 leading DDIM eta=0, 50 steps",
+    "endpoint": "step-2000 EMA shadow only",
+    "samples_per_variant": 50000,
+    "batch_size": 16,
+    "batches_per_variant": 3125,
+    "seed_rule": "CUDA generator seed=20261024+batch_index",
+    "FID_reference_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+    "library": "pytorch-fid==0.3.0",
+    "formal_new_fid_limit": 2,
+    "original_historical_baseline": 5.408982766483007,
+    "same_noise_bank_as_P11": true
+  },
+  "acceptance_logic": {
+    "observed_dual_improvement": "FID(B_EMA) < FID(A_EMA) AND FID(B_EMA) < 5.408982766483007",
+    "no_claim_of_statistical_significance_single_seed": true,
+    "no_posthoc_tuning_or_checkpoint_selection": true
+  },
+  "operations": {
+    "tmux_session": "deme_p19_stable_kd",
+    "luna_polling": "No frequent chat queries; start tmux and allow long quiet interval 6-8 hours if desired, but OS job itself must manage all stages and logs",
+    "automatic_resume_on_disconnect": "tmux detaches; if process exits due to failure, preserve state and STOP; resume only by verified same-configuration checkpoint under explicit operator action",
+    "do_not_run_P20": true,
+    "do_not_modify_P10_to_P18": true,
+    "no_additional_FID_or_seeds": true,
+    "no_search_lambda_lr_or_step_count": true,
+    "no_P100": true,
+    "no_auto_extension_if_results_bad": true
+  }
+}

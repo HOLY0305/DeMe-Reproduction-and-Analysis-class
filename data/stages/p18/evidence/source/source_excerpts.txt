@@ -1,0 +1,727 @@
+## P10_launch_and_locked_config
+file=deliverables/DEME_BASE_SENSITIVITY_20261108/scripts/run_ema_full_deme.sh
+sha256=a60c65a7af4bac240b29545811c8dcd09625779af8243968dab342c0f21d23d2
+
+
+### lines 50-62
+   50  cat > "$config_tmp" <<EOF
+   51  base=VainF Diff-Pruning v0.0.1 EMA; source SHA256=6a445c5ba3c6e6cf20a002be351cd813f6b81a1313cd77dfab03650439ee69f3
+   52  mapped_base_snapshot=$BASE
+   53  gpu_uuid=$GPU_UUID
+   54  seed=$SEED; each branch independently starts at this seed; workers=0; shuffled DataLoader generator explicit
+   55  branches=0:[0,250),1:[250,500),2:[500,750),3:[750,1000)
+   56  updates_per_branch=20000
+   57  effective_batch=64; micro_batch=16; gradient_accumulation_steps=4
+   58  optimizer=AdamW betas=(0.95,0.999), weight_decay=1e-6, eps=1e-8
+   59  learning_rate=0.0002; lr_scheduler=cosine; lr_warmup_steps=500
+   60  kd_global_ratio=0.4; prediction_type=epsilon; ddpm_num_steps=1000; ddpm_beta_schedule=linear
+   61  full_unet_finetune=true; channel_wise_projection=true; consistency_loss=true; ema=true
+   62  checkpointing_steps=1000; checkpoints_total_limit=2; precision=fp32
+
+
+### lines 108-120
+  108    echo "Starting EMA-base full DeMe branch $branch, range [$low,$high), seed $SEED."
+  109    gpu_status > "$branch_dir/gpu_before.csv"
+  110    args=(
+  111      --train_data_dir "$DATA"
+  112      --model_config_name_or_path "$BASE"
+  113      --resolution 32 --num_iters 20000
+  114      --train_batch_size 16 --gradient_accumulation_steps 4
+  115      --learning_rate 0.0002 --lr_scheduler cosine --lr_warmup_steps 500
+  116      --seed "$SEED" --ddpm_num_steps 1000 --ddpm_beta_schedule linear --prediction_type epsilon
+  117      --kd_low "$low" --kd_high "$high" --kd_global_ratio 0.4
+  118      --checkpointing_steps 1000 --checkpoints_total_limit 2 --smoke_test
+  119      --use_ema --add_lora_layer --full_unet_finetune --logger none
+  120      --dataloader_num_workers 0 --output_dir "$output_dir"
+
+## P10_trainer
+file=deliverables/DEME_REPRO_ALIGNMENT_20261028/scripts/train_unconditional_deme_full.py
+sha256=33cb0ae2a5a0279bb2ed215621a3facc9d2b666b4a48fd58dc4aa63ed607faed
+
+
+### lines 525-595
+  525              block_out_channels=(128, 128, 256, 256, 512, 512),
+  526              down_block_types=(
+  527                  "DownBlock2D",
+  528                  "DownBlock2D",
+  529                  "DownBlock2D",
+  530                  "DownBlock2D",
+  531                  "AttnDownBlock2D",
+  532                  "DownBlock2D",
+  533              ),
+  534              up_block_types=(
+  535                  "UpBlock2D",
+  536                  "AttnUpBlock2D",
+  537                  "UpBlock2D",
+  538                  "UpBlock2D",
+  539                  "UpBlock2D",
+  540                  "UpBlock2D",
+  541              ),
+  542          )
+  543          teacher = copy.deepcopy(model)
+  544      else:
+  545          print('loading pretrain models from ', args.model_config_name_or_path)
+  546          config = UNet2DModel.load_config(args.model_config_name_or_path)
+  547          model = UNet2DModel.from_config(config)
+  548          pretrained_pipe = DDPMPipeline.from_pretrained(
+  549              args.model_config_name_or_path,
+  550          )
+  551  
+  552          model = pretrained_pipe.unet
+  553  
+  554          if args.add_lora_layer and not args.full_unet_finetune:
+  555              for param in model.parameters():
+  556                  param.requires_grad_(False)
+  557  
+  558          if args.kd_mid_layer:
+  559              model_channels = model.config.block_out_channels[-1]
+  560              if args.mid_channel_num != model_channels:
+  561                  raise ValueError(
+  562                      f"--mid_channel_num={args.mid_channel_num} does not match UNet mid channels={model_channels}"
+  563                  )
+  564              model.mid_adapt_layer = torch.nn.Conv2d(model_channels, model_channels, 1)
+  565          
+  566  
+  567          # logic of adding adapter
+  568          if args.add_lora_layer:
+  569              model.add_adapters()
+  570              for param in model.adapter_list.parameters():
+  571                  param.requires_grad_(True)
+  572  
+  573  
+  574          teacher = UNet2DModel.from_config(config)
+  575          teacher_pretrained_pipe = DDPMPipeline.from_pretrained(
+  576              args.model_config_name_or_path,
+  577          )
+  578          teacher = teacher_pretrained_pipe.unet
+  579      teacher.requires_grad_(False)
+  580      teacher.eval()
+  581      noise_scheduler_pretrained = None
+  582              
+  583      # Create EMA for the model.
+  584      if args.use_ema:
+  585          ema_model = EMAModel(
+  586              model.parameters(),
+  587              decay=args.ema_max_decay,
+  588              use_ema_warmup=True,
+  589              inv_gamma=args.ema_inv_gamma,
+  590              power=args.ema_power,
+  591              model_cls=UNet2DModel,
+  592              model_config=model.config,
+  593          )
+  594          accelerator.register_for_checkpointing(ema_model)
+  595  
+
+
+### lines 625-635
+  625      trainable_parameters = [parameter for parameter in model.parameters() if parameter.requires_grad]
+  626      if not trainable_parameters:
+  627          raise ValueError("the student model has no trainable parameters")
+  628      trainable_parameter_count = sum(parameter.numel() for parameter in trainable_parameters)
+  629      logger.info(f"Trainable parameter count = {trainable_parameter_count}")
+  630      optimizer = torch.optim.AdamW(
+  631          trainable_parameters,
+  632          lr=args.learning_rate,
+  633          betas=(args.adam_beta1, args.adam_beta2),
+  634          weight_decay=args.adam_weight_decay,
+  635          eps=args.adam_epsilon,
+
+
+### lines 656-663
+  656      augmentations = transforms.Compose(
+  657          [
+  658              transforms.Resize(args.resolution, interpolation=transforms.InterpolationMode.BILINEAR),
+  659              transforms.CenterCrop(args.resolution) if args.center_crop else transforms.RandomCrop(args.resolution),
+  660              transforms.RandomHorizontalFlip() if args.random_flip else transforms.Lambda(lambda x: x),
+  661              transforms.ToTensor(),
+  662              transforms.Normalize([0.5], [0.5]),
+  663          ]
+
+
+### lines 909-963
+  909              if random.random() < args.kd_global_ratio:
+  910                  timesteps = torch.randint(
+  911                      low=0, high=noise_scheduler.config.num_train_timesteps, size=(bsz // 2 + 1,)
+  912                  ).to(clean_images.device)
+  913                  timesteps = torch.cat([timesteps, noise_scheduler.config.num_train_timesteps - timesteps - 1], dim=0)[:bsz]
+  914              else:
+  915                  timesteps = torch.randint(
+  916                      low=args.kd_low, high=args.kd_high, size=(bsz // 2 + 1,)
+  917                  ).to(clean_images.device)
+  918                  timesteps = torch.cat([timesteps, args.kd_high + args.kd_low - timesteps - 1], dim=0)[:bsz]
+  919  
+  920  
+  921              # Add noise to the clean images according to the noise magnitude at each timestep
+  922              # (this is the forward diffusion process)
+  923              noisy_images = noise_scheduler.add_noise(clean_images, noise, timesteps)
+  924  
+  925              with accelerator.accumulate(model):
+  926                  # Predict the noise residual
+  927                  model_output_dict = model(noisy_images, timesteps)
+  928                  model_output = model_output_dict.sample
+  929                  model_mid_features = model_output_dict.mid_feat
+  930                  model_final_features = model_output_dict.sample
+  931  
+  932  
+  933                  teacher_out_dict = teacher_forward_no_grad(teacher, noisy_images, timesteps)
+  934                  teacher_output = teacher_out_dict.sample
+  935                  teacher_mid_features = teacher_out_dict.mid_feat
+  936                  teacher_final_features = teacher_out_dict.sample
+  937  
+  938  
+  939                  if args.kd_mid_layer:
+  940                      actual_model = model.module if hasattr(model, 'module') else model
+  941                      kd_loss = F.mse_loss(
+  942                          model_mid_features, actual_model.mid_adapt_layer(teacher_mid_features)
+  943                      )
+  944                  else:
+  945                      # kd_loss = relation_kd_loss(model_final_features, teacher_final_features)
+  946                      kd_loss = F.mse_loss(model_final_features, teacher_final_features)
+  947  
+  948  
+  949                  if args.prediction_type == "epsilon":
+  950                      loss = F.mse_loss(model_output, noise)  # this could have different weights!
+  951                  elif args.prediction_type == "sample":
+  952                      alpha_t = _extract_into_tensor(
+  953                          noise_scheduler.alphas_cumprod, timesteps, (clean_images.shape[0], 1, 1, 1)
+  954                      )
+  955                      snr_weights = alpha_t / (1 - alpha_t)
+  956                      loss = snr_weights * F.mse_loss(
+  957                          model_output, clean_images, reduction="none"
+  958                      )  # use SNR weighting from distillation paper
+  959                      loss = loss.mean()
+  960                  else:
+  961                      raise ValueError(f"Unsupported prediction type: {args.prediction_type}")
+  962  
+  963                  accelerator.backward(loss+kd_loss)
+
+
+### lines 982-1004
+  982                      accelerator.clip_grad_norm_(trainable_parameters, 1.0)
+  983                  optimizer.step()
+  984                  lr_scheduler.step()
+  985                  optimizer.zero_grad()
+  986  
+  987              # Checks if the accelerator has performed an optimization step behind the scenes
+  988              if accelerator.sync_gradients and accelerator.optimizer_step_was_skipped:
+  989                  logger.warning("Mixed-precision optimizer step skipped due to gradient overflow; global_step unchanged")
+  990              elif accelerator.sync_gradients:
+  991                  if global_step == 0 and first_update_snapshot is not None:
+  992                      changed_parameter_names = trainable_parameter_update_report(
+  993                          accelerator.unwrap_model(model), first_update_snapshot
+  994                      )
+  995                      logger.info(
+  996                          "First successful optimizer update changed %d/%d trainable tensors: %s",
+  997                          len(changed_parameter_names),
+  998                          len(first_update_snapshot),
+  999                          changed_parameter_names,
+ 1000                      )
+ 1001                      first_update_snapshot = None
+ 1002                  if args.use_ema:
+ 1003                      ema_model.step(model.parameters())
+ 1004                  progress_bar.update(1)
+
+
+### lines 1023-1049
+ 1023                          if args.add_lora_layer:
+ 1024                              if args.use_ema:
+ 1025                                  ema_model.store(unet.parameters())
+ 1026                                  ema_model.copy_to(unet.parameters())
+ 1027                              lora_unet_path = f"{save_path}/unet_ema_lora/diffusion_pytorch_model.bin"
+ 1028                              os.makedirs(os.path.dirname(lora_unet_path), exist_ok=True)
+ 1029                              torch.save(unet.state_dict(), lora_unet_path)
+ 1030                              logger.info(f"Saved lora checkpoint to {lora_unet_path}")
+ 1031              
+ 1032                              if args.use_ema:
+ 1033                                  ema_model.restore(unet.parameters())
+ 1034                          else:
+ 1035                              if args.use_ema:
+ 1036                                  ema_model.store(unet.parameters())
+ 1037                                  ema_model.copy_to(unet.parameters())
+ 1038                              lora_unet_path = f"{save_path}/unet_ema_nolora/diffusion_pytorch_model.bin"
+ 1039                              os.makedirs(os.path.dirname(lora_unet_path), exist_ok=True)
+ 1040                              torch.save(unet.state_dict(), lora_unet_path)
+ 1041                              logger.info(f"Saved no lora checkpoint to {lora_unet_path}")
+ 1042              
+ 1043                              if args.use_ema:
+ 1044                                  ema_model.restore(unet.parameters())
+ 1045                      accelerator.wait_for_everyone()
+ 1046  
+ 1047              logs = {"loss": loss.detach().item(), "kd_loss": kd_loss.detach().item(), "lr": lr_scheduler.get_last_lr()[0], "step": global_step}
+ 1048              if args.use_ema:
+ 1049                  logs["ema_decay"] = ema_model.cur_decay_value
+
+## P17_trainer
+file=deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/scripts/train_p17.py
+sha256=d1a6769d9e98139938f1d68028323992a6b40793549767f93c668dda51be2d0e
+
+
+### lines 23-28
+   23  def optimizer_for(model: torch.nn.Module) -> torch.optim.Optimizer:
+   24      return torch.optim.AdamW(
+   25          [p for p in model.parameters() if p.requires_grad],
+   26          lr=2e-5, betas=(0.95, 0.999), eps=1e-8, weight_decay=1e-6,
+   27      )
+   28  
+
+
+### lines 83-118
+   83          student = c.load_student_cpu()
+   84          student.requires_grad_(True)
+   85          initial_digest = c.state_digest(student)
+   86          if initial_digest != preflight["student_initial_state_digest_A"] or initial_digest != preflight["student_initial_state_digest_B"]:
+   87              raise RuntimeError("Training Student initial digest differs from frozen A/B preflight")
+   88          if not all(parameter.requires_grad for parameter in student.parameters()):
+   89              raise RuntimeError("Not all P11 Student parameters are trainable")
+   90          student.train().to(device)
+   91  
+   92          teachers = None
+   93          teacher_audits = []
+   94          teacher_state_before = []
+   95          if variant == "B":
+   96              teachers = []
+   97              for index in range(4):
+   98                  model, audit = c.load_teacher_cpu(index)
+   99                  model.eval().requires_grad_(False).to(device)
+  100                  teachers.append(model)
+  101                  teacher_audits.append(audit)
+  102              teacher_state_before = [c.state_digest(model) for model in teachers]
+  103              if any(model.training or any(p.requires_grad for p in model.parameters()) for model in teachers):
+  104                  raise RuntimeError("B Teacher is not fully frozen/eval")
+  105  
+  106          diffusion = DDPMScheduler(
+  107              num_train_timesteps=1000, beta_start=0.0001, beta_end=0.02,
+  108              beta_schedule="linear", prediction_type="epsilon",
+  109          )
+  110          optimizer = optimizer_for(student)
+  111          lr_scheduler = get_scheduler(
+  112              "cosine", optimizer=optimizer, num_warmup_steps=100, num_training_steps=2000,
+  113          )
+  114  
+  115          # Model/dropout RNG is reset independently from the CPU input generators.
+  116          torch.manual_seed(20261118)
+  117          torch.cuda.manual_seed_all(20261118)
+  118          if variant == "B":
+
+
+### lines 124-143
+  124              "objective": "L_noise" if variant == "A" else "L_noise + 0.25 * L_KD",
+  125              "preregistration_sha256": prereg_sha,
+  126              "student_checkpoint_path": str(c.STUDENT_CKPT.resolve()),
+  127              "student_checkpoint_sha256": c.sha256_file(c.STUDENT_CKPT),
+  128              "student_initial_state_digest": initial_digest,
+  129              "student_parameters": sum(p.numel() for p in student.parameters()),
+  130              "student_trainable_parameters": sum(p.numel() for p in student.parameters() if p.requires_grad),
+  131              "projection_count": len(student.adapter_list), "state_tensor_count": len(student.state_dict()),
+  132              "teachers": teacher_audits,
+  133              "optimizer": {"name": "AdamW", "lr": 2e-5, "betas": [0.95, 0.999], "eps": 1e-8, "weight_decay": 1e-6},
+  134              "lr_scheduler": {"name": "cosine", "warmup_optimizer_updates": 100, "total_optimizer_updates": 2000},
+  135              "train_seed": 20261118, "microbatch": 16, "gradient_accumulation": 4,
+  136              "effective_batch": 64, "optimizer_updates": 2000, "input_microbatches": 8000,
+  137              "input_stream_manifest_sha256": c.sha256_file(c.INPUT_MANIFEST_PATH),
+  138              "precision": "FP32", "ema_shadow": False, "gradient_clipping": False,
+  139              "noise_scheduler": "DDPMScheduler 1000 linear beta_start=0.0001 beta_end=0.02 epsilon",
+  140              "prediction_type": "epsilon", "environment": environment,
+  141              "authorized_gpu_before": gpu_before,
+  142              "code_sha256": {path.name: c.sha256_file(path) for path in sorted(HERE.glob("*.py"))},
+  143          })
+
+
+### lines 149-183
+  149          with log_path.open("w", encoding="utf-8", buffering=1) as log, events_path.open("w", encoding="utf-8", buffering=1) as event_log:
+  150              for update in range(1, 2001):
+  151                  update_started = time.perf_counter()
+  152                  optimizer.zero_grad(set_to_none=True)
+  153                  noise_losses, kd_losses, total_losses = [], [], []
+  154                  route_counts = [0, 0, 0, 0]
+  155                  for micro in range(4):
+  156                      k = (update - 1) * 4 + micro
+  157                      indices, timesteps_cpu, epsilon_cpu, actual_hash = c.make_event_inputs(index_stream, k)
+  158                      if actual_hash != expected[k]:
+  159                          raise RuntimeError(f"Frozen input event mismatch at k={k}: {actual_hash} != {expected[k]}")
+  160                      event_log.write(json.dumps({"microbatch_index": k, "sha256": actual_hash}, separators=(",", ":")) + "\n")
+  161                      stream_aggregate.update(bytes.fromhex(actual_hash))
+  162                      event_count += 1
+  163  
+  164                      x0 = c.prepare_clean_batch(train_images, indices).to(device, non_blocking=False)
+  165                      timesteps = timesteps_cpu.to(device)
+  166                      epsilon = epsilon_cpu.to(device)
+  167                      x_t = diffusion.add_noise(x0, epsilon, timesteps)
+  168                      noise_loss, kd_loss, total_loss, counts = c.loss_components(
+  169                          student, teachers, x_t, timesteps, epsilon, lambda_kd=0.25 if variant == "B" else 0.0,
+  170                      )
+  171                      if not (torch.isfinite(noise_loss) and torch.isfinite(kd_loss) and torch.isfinite(total_loss)):
+  172                          raise RuntimeError(f"Non-finite loss in {variant} at optimizer update {update}, microbatch {k}")
+  173                      (total_loss / 4.0).backward()
+  174                      noise_losses.append(float(noise_loss.detach().cpu()))
+  175                      kd_losses.append(float(kd_loss.detach().cpu()))
+  176                      total_losses.append(float(total_loss.detach().cpu()))
+  177                      route_counts = [current + batch for current, batch in zip(route_counts, counts)]
+  178  
+  179                  lr_used = float(optimizer.param_groups[0]["lr"])
+  180                  optimizer.step()
+  181                  lr_scheduler.step()
+  182                  torch.cuda.synchronize()
+  183                  elapsed = time.perf_counter() - update_started
+
+
+### lines 242-272
+  242          final_path.parent.mkdir(parents=True, exist_ok=True)
+  243          student.cpu()
+  244          torch.save(student, final_path)
+  245          checkpoint_sha = c.sha256_file(final_path)
+  246          reloaded = torch.load(final_path, map_location="cpu")
+  247          if c.state_digest(reloaded) != final_state_digest or len(reloaded.adapter_list) != 9:
+  248              raise RuntimeError("Saved final raw Student cannot be reloaded with its exact state")
+  249          checkpoint_record = c.file_record(final_path)
+  250  
+  251          elapsed_total = time.perf_counter() - started_perf
+  252          summary = {
+  253              "status": "COMPLETE", "variant": variant, "protocol_id": prereg["protocol_id"],
+  254              "started_utc": started_utc, "completed_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+  255              "elapsed_seconds": elapsed_total, "optimizer_updates": 2000,
+  256              "valid_optimizer_update_rows": len(update_rows), "effective_samples": event_count * 16,
+  257              "input_microbatches": event_count, "input_event_stream_sha256": stream_aggregate.hexdigest(),
+  258              "input_event_hashes_file_sha256": c.sha256_file(events_path),
+  259              "all_input_events_match_frozen_manifest": True,
+  260              "input_manifest_sha256": c.sha256_file(c.INPUT_MANIFEST_PATH),
+  261              "student_initial_state_digest": initial_digest, "student_final_state_digest": final_state_digest,
+  262              "parameter_delta_l2": float(np.sqrt(squared_delta)),
+  263              "parameter_delta_relative_l2": float(np.sqrt(squared_delta / squared_initial)),
+  264              "parameter_family_deltas": {
+  265                  key: {"changed_tensor_count": value["changed_tensors"],
+  266                        "delta_l2": float(np.sqrt(value["squared_delta"])),
+  267                        "relative_l2": float(np.sqrt(value["squared_delta"] / value["squared_initial"]))}
+  268                  for key, value in family.items()
+  269              },
+  270              "final_checkpoint": {**checkpoint_record, "model_state_digest": final_state_digest,
+  271                                   "step": 2000, "raw_student_only": True,
+  272                                   "forward_sha256": final_forward_sha, "forward_shape": [2, 3, 32, 32]},
+
+## P17_shared_input_and_teacher_helpers
+file=deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/scripts/p17_common.py
+sha256=22f081814ee08c1d3973be3ba1a8e948afc77b546682f80b606ab5b04624d10b
+
+
+### lines 162-215
+  162  def load_teacher_cpu(index: int) -> tuple[torch.nn.Module, dict]:
+  163      low, high = RANGES[index]
+  164      branch = P10_RUN / f"branch_{index:02d}"
+  165      status_path = branch / "status.txt"
+  166      command_path = branch / "command.txt"
+  167      checkpoint = teacher_checkpoint(index)
+  168      status = status_path.read_text(encoding="utf-8").strip()
+  169      if not status.startswith("COMPLETE updates=20000 "):
+  170          raise RuntimeError(f"P10 B{index} status is not COMPLETE at 20,000 updates")
+  171      status_hash = status.split("checkpoint_sha256=")[-1]
+  172      ckpt_meta = file_record(checkpoint, BRANCH_SHA256[index])
+  173      if status_hash != ckpt_meta["sha256"]:
+  174          raise RuntimeError(f"P10 B{index} status/checkpoint SHA mismatch")
+  175      command = command_path.read_text(encoding="utf-8")
+  176      required = (
+  177          "--num_iters 20000", "--use_ema", "--add_lora_layer", "--full_unet_finetune",
+  178          f"--kd_low {low}", f"--kd_high {high}", f"--model_config_name_or_path {BASE_DIR}",
+  179      )
+  180      if any(token not in command for token in required):
+  181          raise RuntimeError(f"P10 B{index} command does not prove the expected original EMA expert identity")
+  182  
+  183      # This mirrors P10/P16: load the EMA base U-Net, insert nine identity Projection layers once,
+  184      # then require a key/shape/dtype exact state-dict match before strict loading.
+  185      model = DDPMPipeline.from_pretrained(str(BASE_DIR), local_files_only=True).unet
+  186      if model.adapter_list is not None:
+  187          raise RuntimeError("fresh EMA base unexpectedly already has Projection modules")
+  188      model.add_adapters()
+  189      stored = torch.load(checkpoint, map_location="cpu")
+  190      if isinstance(stored, torch.nn.Module):
+  191          stored = stored.state_dict()
+  192      target = model.state_dict()
+  193      if set(stored) != set(target):
+  194          raise RuntimeError(f"P10 B{index} key mismatch: missing={set(target)-set(stored)}, unexpected={set(stored)-set(target)}")
+  195      for key in target:
+  196          if stored[key].shape != target[key].shape or stored[key].dtype != target[key].dtype:
+  197              raise RuntimeError(f"P10 B{index} shape/dtype mismatch at {key}")
+  198      incompatible = model.load_state_dict(stored, strict=True)
+  199      if incompatible.missing_keys or incompatible.unexpected_keys:
+  200          raise RuntimeError(f"P10 B{index} strict load returned {incompatible}")
+  201      model.requires_grad_(False)
+  202      model.eval()
+  203      if any(parameter.requires_grad for parameter in model.parameters()) or model.training:
+  204          raise RuntimeError(f"P10 B{index} was not frozen/eval after loading")
+  205      schema = state_schema(model)
+  206      audit = {
+  207          "branch": f"B{index}", "timestep_range": [low, high],
+  208          "checkpoint": ckpt_meta, "command_path": str(command_path.resolve()),
+  209          "command_sha256": sha256_file(command_path), "status_path": str(status_path.resolve()),
+  210          "status": status, "state_dict_load": "strict=True", "loaded_tensor_count": len(schema),
+  211          "state_schema_sha256": sha256_json(schema), "state_schema": schema,
+  212          "state_values_sha256": state_digest(model),
+  213          "parameter_count": sum(parameter.numel() for parameter in model.parameters()),
+  214          "projection_count": len(model.adapter_list),
+  215          "eval": not model.training, "all_parameters_frozen": all(not p.requires_grad for p in model.parameters()),
+
+
+### lines 220-237
+  220  def event_image_indices(stream: torch.Tensor, microbatch_index: int) -> torch.Tensor:
+  221      start = microbatch_index * 16
+  222      return stream[start : start + 16].contiguous()
+  223  
+  224  
+  225  def make_event_inputs(stream: torch.Tensor, microbatch_index: int) -> tuple[torch.Tensor, torch.Tensor, torch.Tensor, str]:
+  226      indices = event_image_indices(stream, microbatch_index)
+  227      timestep_generator = torch.Generator(device="cpu").manual_seed(20261122 + microbatch_index)
+  228      noise_generator = torch.Generator(device="cpu").manual_seed(20261123 + microbatch_index)
+  229      timesteps = torch.randint(0, 1000, (16,), generator=timestep_generator, dtype=torch.long)
+  230      epsilon = torch.randn((16, 3, 32, 32), generator=noise_generator, dtype=torch.float32)
+  231      digest = hashlib.sha256()
+  232      digest.update(b"P17_INPUT_EVENT_V1\0")
+  233      digest.update(np.asarray([microbatch_index], dtype=np.int64).tobytes())
+  234      digest.update(indices.numpy().tobytes())
+  235      digest.update(timesteps.numpy().tobytes())
+  236      digest.update(epsilon.contiguous().numpy().tobytes())
+  237      return indices, timesteps, epsilon, digest.hexdigest()
+
+
+### lines 266-310
+  266  def prepare_clean_batch(train_images: torch.Tensor, indices: torch.Tensor) -> torch.Tensor:
+  267      # Exact P10 Resize/RandomCrop/ToTensor/Normalize semantics on already-32x32 RGB:
+  268      # crop is a no-op, no horizontal flip flag was used, ToTensor scales by 255,
+  269      # then Normalize([0.5],[0.5]) maps to [-1,1].
+  270      return train_images.index_select(0, indices).to(torch.float32).div_(255.0).sub_(0.5).div_(0.5)
+  271  
+  272  
+  273  def extract_epsilon(output) -> torch.Tensor:
+  274      if hasattr(output, "sample"):
+  275          return output.sample
+  276      if isinstance(output, tuple) and output:
+  277          return output[0]
+  278      raise RuntimeError("U-Net output does not expose the required epsilon prediction")
+  279  
+  280  
+  281  def teacher_target(teachers: list[torch.nn.Module], noisy: torch.Tensor, timesteps: torch.Tensor) -> tuple[torch.Tensor, list[int]]:
+  282      target = torch.empty_like(noisy)
+  283      counts = []
+  284      with torch.no_grad():
+  285          for index, (low, high) in enumerate(RANGES):
+  286              mask = (timesteps >= low) & (timesteps < high)
+  287              count = int(mask.sum().item())
+  288              counts.append(count)
+  289              if count:
+  290                  target[mask] = extract_epsilon(teachers[index](noisy[mask], timesteps[mask]))
+  291      return target, counts
+  292  
+  293  
+  294  def loss_components(student: torch.nn.Module, teachers: list[torch.nn.Module] | None,
+  295                      noisy: torch.Tensor, timesteps: torch.Tensor, epsilon: torch.Tensor,
+  296                      lambda_kd: float = 0.25) -> tuple[torch.Tensor, torch.Tensor, torch.Tensor, list[int]]:
+  297      prediction = extract_epsilon(student(noisy, timesteps)).float()
+  298      if prediction.shape != epsilon.shape or not torch.isfinite(prediction).all():
+  299          raise RuntimeError(f"Student epsilon output invalid: {tuple(prediction.shape)}")
+  300      noise_per_sample = (prediction - epsilon).square().flatten(1).mean(1)
+  301      loss_noise = noise_per_sample.mean()
+  302      if teachers is None:
+  303          zero = torch.zeros((), device=prediction.device, dtype=prediction.dtype)
+  304          return loss_noise, zero, loss_noise, [0, 0, 0, 0]
+  305      target, counts = teacher_target(teachers, noisy, timesteps)
+  306      if not torch.isfinite(target).all():
+  307          raise RuntimeError("Teacher epsilon target contains non-finite values")
+  308      kd_per_sample = (prediction - target).square().flatten(1).mean(1)
+  309      loss_kd = kd_per_sample.mean()
+  310      return loss_noise, loss_kd, loss_noise + lambda_kd * loss_kd, counts
+
+## P11_sampler
+file=deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/scripts/run_p11_sampling.py
+sha256=a314e540d2e7ebf89092ab1efc191566249039add55c3e4f9469b29e50d8d545
+
+
+### lines 111-130
+  111  def load_pipe(model_kind: str, scale: str | None, protocol: str, device):
+  112      if model_kind == "raw":
+  113          raw = DDPMPipeline.from_pretrained(str(EMA_BASE), local_files_only=True)
+  114          unet = raw.unet
+  115      else:
+  116          if scale is None:
+  117              raise ValueError("scale model requires a scale value")
+  118          unet = torch.load(scale_model_path(scale), map_location="cpu")
+  119      unet.eval()
+  120  
+  121      if protocol == "P50":
+  122          scheduler = DDIMScheduler.from_pretrained(str(EMA_BASE), subfolder="scheduler", local_files_only=True)
+  123      else:
+  124          scheduler = DDIMScheduler.from_pretrained(str(EMA_SOURCE), subfolder="scheduler", local_files_only=True)
+  125      pipe = DDIMPipeline(unet=unet, scheduler=scheduler).to(device)
+  126      pipe.set_progress_bar_config(disable=True)
+  127      if protocol == "P50":
+  128          pipe.scheduler.set_timesteps(50, device=device)
+  129      else:
+  130          timetable = p9.install_vainf_schedule(pipe.scheduler, device)
+
+
+### lines 338-348
+  338      scheduler_config = EMA_SOURCE / "scheduler/scheduler_config.json" if protocol_code == "P100" else EMA_BASE / "scheduler_config.json"
+  339      result = {
+  340          "status": "completed", "task": name, "model_kind": model_kind, "scale": scale,
+  341          "merge_weights": None if model_kind == "raw" else [float(scale) / 4] * 4,
+  342          "protocol": protocol, "samples": count, "batch_size": BATCH, "seed": seed,
+  343          "seed_rule": "CUDA generator seed = seed + batch index; independent exploration bank uses seed 20261109",
+  344          "model_checkpoint": str(checkpoint.resolve()), "model_sha256": model_hash,
+  345          "p10_ema_base_sha256": digest_file(EMA_BASE / "diffusion_pytorch_model.bin"),
+  346          "scheduler_config": str(scheduler_config.resolve()), "scheduler_config_sha256": digest_file(scheduler_config),
+  347          "scheduler_settings": scheduler_settings, "eta": 0.0,
+  348          "clip_sample": bool(scheduler_settings["clip_sample"]),
+
+## P17_FID_wrapper
+file=deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/scripts/run_p17_fid50k.py
+sha256=e25de246fcae40c463d4158497d84a0fb6da6dfd208208bd9a92b8e12b659b4a
+
+
+### lines 51-82
+   51              raise RuntimeError("Frozen P17 P50 count changed")
+   52          if evaluation["noise_seed_rule"] != "20261024 + batch_index":
+   53              raise RuntimeError("Frozen P17 P50 noise seed rule changed")
+   54          training_dir = c.P17 / ("runs/training/A_control" if variant == "A" else "runs/training/B_expertKD")
+   55          summary_path = training_dir / "training_summary.json"
+   56          summary = c.read_json(summary_path)
+   57          if summary.get("status") != "COMPLETE" or summary.get("optimizer_updates") != 2000:
+   58              raise RuntimeError(f"P17 {variant} final 2,000-update checkpoint is not complete")
+   59          checkpoint = Path(summary["final_checkpoint"]["path"])
+   60          checkpoint_sha = c.sha256_file(checkpoint)
+   61          if checkpoint_sha != summary["final_checkpoint"]["sha256"]:
+   62              raise RuntimeError("P17 final Student checkpoint SHA mismatch")
+   63          if c.sha256_file(c.REFERENCE) != evaluation["fid_reference_sha256"]:
+   64              raise RuntimeError("P50 FID reference SHA does not match preregistration")
+   65          historical = c.read_json(c.P11_BASELINE_RESULT)
+   66          historical_noise_path = Path(historical["noise_hashes"])
+   67          historical_noise = c.read_json(historical_noise_path)["noise_sha256_by_batch"]
+   68          if len(historical_noise) != 3125:
+   69              raise RuntimeError("Historical P11 noise bank does not have 3,125 batches")
+   70  
+   71          module = load_p11_module()
+   72          module.P11_RUN = run_root
+   73          module.ev.RUN_ROOT = run_root
+   74          module.ev.EVAL_ROOT = run_root / "evaluations"
+   75          module.EMA_BASE = c.BASE_DIR
+   76          module.scale_model_path = lambda scale: checkpoint
+   77          module.P11_RUN.mkdir(parents=True, exist_ok=True)
+   78          gpu_before_noise_probe = module.gpu_status()
+   79          module.ev.wait_for_memory(4000)
+   80          if gpu_before_noise_probe["uuid"] != c.GPU_UUID:
+   81              raise RuntimeError(f"P50 noise-bank preflight reached the wrong GPU: {gpu_before_noise_probe}")
+   82          device = torch.device("cuda:0")
+
+
+### lines 92-123
+   92              "variant": variant, "batches": len(expected_p50_noise),
+   93              "historical_batches": len(historical_noise),
+   94              "exact_matches": len(expected_p50_noise) - len(preflight_mismatches),
+   95              "mismatching_batches": preflight_mismatches,
+   96              "all_expected_initial_noise_hashes_match_historical": len(preflight_mismatches) == 0,
+   97              "gpu_before_probe": gpu_before_noise_probe,
+   98              "noise_seed_rule": "20261024 + batch_index",
+   99          }
+  100          c.write_json(run_root / "noise_bank_preflight.json", noise_preflight)
+  101          if preflight_mismatches:
+  102              raise RuntimeError(f"P17 expected P50 noise differs from historical bank at {len(preflight_mismatches)} batches")
+  103  
+  104          def load_fixed_p50_pipe(model_kind, scale, protocol, device):
+  105              if model_kind != "scale" or scale != "0.5" or protocol != "P50":
+  106                  raise RuntimeError("P17 evaluator wrapper only permits the preregistered Student P50 cell")
+  107              unet = torch.load(checkpoint, map_location="cpu")
+  108              if not isinstance(unet, torch.nn.Module) or len(unet.adapter_list) != 9:
+  109                  raise RuntimeError("P17 final checkpoint is not the complete single Student U-Net")
+  110              unet.eval()
+  111              scheduler = DDIMScheduler.from_pretrained(str(c.BASE_DIR), local_files_only=True)
+  112              pipe = DDIMPipeline(unet=unet, scheduler=scheduler).to(device)
+  113              pipe.set_progress_bar_config(disable=True)
+  114              pipe.scheduler.set_timesteps(50, device=device)
+  115              if pipe.scheduler.config.prediction_type != "epsilon" or len(pipe.scheduler.timesteps) != 50:
+  116                  raise RuntimeError("P17 P50 scheduler is not the fixed 50-step epsilon DDIM")
+  117              return pipe
+  118  
+  119          module.load_pipe = load_fixed_p50_pipe
+  120          result = module.run_evaluation("scale", "0.5", "P50", 50000, 20261024)
+  121          noise_path = Path(result["noise_hashes"])
+  122          actual_noise = c.read_json(noise_path)["noise_sha256_by_batch"]
+  123          if len(actual_noise) != 3125 or set(actual_noise) != set(historical_noise):
+
+
+### lines 155-165
+  155              "p10_fid_helper_sha256": c.sha256_file(c.EXPERIMENT / "runs/formal_baseline_20261022/evaluate_and_merge.py"),
+  156              "p15_loader_reference_path": str((c.P15 / "scripts/run_p15_minsnr5_p50.py").resolve()),
+  157              "p15_loader_reference_sha256": c.sha256_file(c.P15 / "scripts/run_p15_minsnr5_p50.py"),
+  158              "sampler_description": "P50 leading 50-step DDIM, eta=0, EMA base root scheduler; P11 fixed-bank evaluator and P15 validated base-loader correction",
+  159              "p17_noise_bank_pairing": pairing,
+  160              "p17_evaluation_elapsed_seconds": time.perf_counter() - started_perf,
+  161              "p17_evaluation_started_utc": started_utc,
+  162              "p17_evaluation_completed_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+  163          })
+  164          c.write_json(result_path, result)
+  165          c.write_json(run_root / "noise_bank_pairing.json", pairing)
+
+## P15_historical_P50_wrapper_used_for_context
+file=deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/验收/code/historical_refs/P15_P50_wrapper.py
+sha256=bab83d68a24607214c74e022056b775532d572df8752f4cc318b82917abdb3a6
+
+
+### lines 1-62
+    1  #!/usr/bin/env python3
+    2  """Evaluate the two preregistered Min-SNR-5 merge models under P50."""
+    3  from __future__ import annotations
+    4  import argparse
+    5  import hashlib
+    6  import importlib.util
+    7  import json
+    8  import os
+    9  from pathlib import Path
+   10  import torch
+   11  from diffusers import DDIMPipeline, DDIMScheduler, DDPMPipeline
+   12  
+   13  ROOT = Path(__file__).resolve().parents[3]
+   14  P15 = ROOT / "deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117"
+   15  P11_SCRIPT = ROOT / "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/scripts/run_p11_sampling.py"
+   16  EMA_BASE = ROOT / "deliverables/DEME_BASE_SENSITIVITY_20261108/assets/ema_converted_base"
+   17  
+   18  def sha(path: Path):
+   19      h = hashlib.sha256()
+   20      with path.open("rb") as f:
+   21          for block in iter(lambda: f.read(1 << 20), b""):
+   22              h.update(block)
+   23      return h.hexdigest()
+   24  
+   25  spec = importlib.util.spec_from_file_location("p11_p50_eval", P11_SCRIPT)
+   26  os.environ.setdefault("TORCH_HOME", str(P15 / "runs/torch_cache"))
+   27  module = importlib.util.module_from_spec(spec)
+   28  spec.loader.exec_module(module)
+   29  module.P11_RUN = P15 / "runs"
+   30  module.ev.RUN_ROOT = P15 / "runs"
+   31  module.ev.EVAL_ROOT = P15 / "runs/evaluations"
+   32  module.EMA_BASE = EMA_BASE
+   33  module.P11_RUN.mkdir(parents=True, exist_ok=True)
+   34  
+   35  def load_p50_pipe(model_kind, scale, protocol, device):
+   36      if model_kind == "raw":
+   37          unet = DDPMPipeline.from_pretrained(str(EMA_BASE), local_files_only=True).unet
+   38      else:
+   39          registry = json.loads((module.P11_RUN / "merge_models/merge_registry.json").read_text())
+   40          checkpoint = Path(registry["ema"][scale]["model_checkpoint"])
+   41          unet = torch.load(checkpoint, map_location="cpu")
+   42      unet.eval()
+   43      # P10/P11 P50 uses the base's root scheduler_config.json (not the P100
+   44      # EMA-source scheduler directory). This is the historical leading DDIM.
+   45      scheduler = DDIMScheduler.from_pretrained(str(EMA_BASE), local_files_only=True)
+   46      pipe = DDIMPipeline(unet=unet, scheduler=scheduler).to(device)
+   47      pipe.set_progress_bar_config(disable=True)
+   48      pipe.scheduler.set_timesteps(50, device=device)
+   49      return pipe
+   50  
+   51  module.load_pipe = load_p50_pipe
+   52  parser = argparse.ArgumentParser()
+   53  parser.add_argument("--scale", required=True, choices=["0.5", "1.0"])
+   54  parser.add_argument("--count", type=int, default=50000)
+   55  parser.add_argument("--seed", type=int, default=20261024)
+   56  args = parser.parse_args()
+   57  if args.count != 50000 or args.seed != 20261024:
+   58      raise ValueError("P15 Min-SNR P50 cells are fixed to 50K and seed 20261024")
+   59  result = module.run_evaluation("scale", args.scale, "P50", args.count, args.seed)
+   60  name = result["task"]
+   61  out = P15 / "runs/evaluations" / name / "result.json"
+   62  result["p15_job"] = "Min-SNR-5-DeMe P50"

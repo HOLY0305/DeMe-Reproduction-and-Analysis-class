@@ -1,0 +1,14 @@
+evidence_id,evidence_type,path,status,supports
+A1_result,FID result JSON,evidence/p100/A1_nonema_raw_corrected_p100.json,completed,Google non-EMA Raw corrected P100 FID-50K
+A2_result,FID result JSON,evidence/p100/A2_nonema_equal_corrected_p100.json,completed,Google non-EMA DeMe Equal corrected P100 FID-50K
+A3_result,FID result JSON,evidence/p100/A3_ema_scale05_corrected_p100.json,completed,VainF EMA DeMe scale 0.5 corrected P100 FID-50K
+A_noise_pairing,noise hash comparison,evidence/p100/noise_bank_pairing.json,passed,A1/A2 exact pairing and A3 alignment with P11 Raw/Equal
+P100_transition_audit,timestep transition audit,evidence/minsnr/assets_and_protocol_precheck.json,passed,100 corrected transitions; legacy mismatch preserved separately
+MinSNR_formula,CPU formula and weighted loss audit,evidence/minsnr/formula_audit.json,passed,gamma 5 epsilon weights and per-example reduction
+MinSNR_identity_projection,CPU model function equivalence,evidence/minsnr/identity_projection_audit.json,passed,9-projection insertion preserves base output exactly
+MinSNR_preflight,GPU 5-update preflight and resume,evidence/minsnr/preflight_result.json,passed,"weights, gradients, updates, checkpoints, resume and memory"
+MinSNR_training,four-branch formal training,evidence/minsnr/training_summary.json,completed,B0-B3 each completed 20K updates; 80K total
+MinSNR_B1_P50,FID result JSON,evidence/minsnr/p50/B1_equal/result.json,completed,Min-SNR-5-DeMe Equal P50 FID-50K; exact paired noise verified
+MinSNR_B2_P50,FID result JSON,evidence/minsnr/p50/B2_scale05/result.json,completed,Min-SNR-5-DeMe scale0.5 P50 FID-50K; exact paired noise verified
+MinSNR_noise_pairing,noise-bank hash comparison,evidence/noise_bank_pairing.json,passed,"All 11 required P100/P50 pairing checks passed with 3,125 batch hashes each"
+P50_noise_pairing,noise-bank hash comparison,evidence/p50_noise_bank_pairing.json,passed,"B1/B2 each exactly match P8 EMA Raw, P10 EMA Equal, P11 EMA scale0.5; all 3,125 batches"

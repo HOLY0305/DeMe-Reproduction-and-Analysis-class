@@ -1,0 +1,17 @@
+{
+  "historical_source": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/torch_cache/hub/checkpoints/pt_inception-2015-12-05-6726825d.pth",
+    "size_bytes": 95628359,
+    "sha256": "6726825d0af5f729cebd5821db510b11b1cfad8faad88a03f1befd49fb9129b2",
+    "expected_sha256": null,
+    "matches_expected": true
+  },
+  "P19_cache_copy": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/runs/evaluation/A_EMA/fid_helper/torch_cache/hub/checkpoints/pt_inception-2015-12-05-6726825d.pth",
+    "size_bytes": 95628359,
+    "sha256": "6726825d0af5f729cebd5821db510b11b1cfad8faad88a03f1befd49fb9129b2",
+    "expected_sha256": null,
+    "matches_expected": true
+  },
+  "write_scope": "P19 output only"
+}

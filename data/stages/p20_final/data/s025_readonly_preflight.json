@@ -1,0 +1,77 @@
+{
+  "status": "PASS_READY_FOR_SINGLE_FID_RECOVERY",
+  "completed_utc": "2026-11-21T07:28:47Z",
+  "scope": "read-only validation; no image generation or FID call",
+  "images": {
+    "count": 50000,
+    "name_sequence": "sample_00000.png..sample_49999.png",
+    "fully_decoded": true,
+    "format": "PNG",
+    "mode": "RGB",
+    "size": [
+      32,
+      32
+    ],
+    "batch_markers": 3125,
+    "artifact_rows": 3125,
+    "noise_batches": 3125,
+    "noise_matching_P11": 3125,
+    "noise_map_sha256": "256bf89f5d1bbce901adba168af4c0ec5fda112fb116cbb232130df5c30b97a9",
+    "batch_artifacts_sha256": "303046955e2455e97f8f60f2e686676d6a8b5f87159fa142b85b62444cca52c2",
+    "ordered_image_manifest_sha256": "11dd15672aed7af0513c3be7725b4a9a3f11f32d0aca6ad4cdf51e44b0e935e9"
+  },
+  "model": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/merges/scale_s0p25/diffusion_pytorch_model.bin",
+    "sha256": "9aa7796b01fc006e510923cb0d47e54a9b545657041c17ff2a0a4e33c975bd8b",
+    "expected_sha256": "9aa7796b01fc006e510923cb0d47e54a9b545657041c17ff2a0a4e33c975bd8b",
+    "matches": true
+  },
+  "fid_protocol": {
+    "implementation": "pytorch-fid==0.3.0",
+    "feature": "InceptionV3 pool3/2048D",
+    "batch_size": 32,
+    "num_workers": 2,
+    "reference": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+    "reference_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+    "inception_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/torch_cache/hub/checkpoints/pt_inception-2015-12-05-6726825d.pth",
+    "inception_sha256": "6726825d0af5f729cebd5821db510b11b1cfad8faad88a03f1befd49fb9129b2"
+  },
+  "preserved_original_failure": {
+    "failure_json_sha256": "064ba7ee2089a443b21d3bf5c32562fe21b92cf165796ae7a4a2f9961273e0ae",
+    "failed_invocation_sha256": "cc27b3fc6b4fcb99712e0c25113006e9b9dd0a4c42078ba93c6cf179a95e5563",
+    "failure_status": "FAIL_STOP_FID_PATH",
+    "invocation_status": "FAILED_NO_SCORE",
+    "original_partial_zip_sha256": "3c62e64c466bcfbff50139794f0ab6ee256b34a85b12ca29a0b4d39eea9a6750"
+  },
+  "source_audits": {
+    "stage0": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/data/stage0_audit.json",
+      "bytes": 110042,
+      "sha256": "582b73e691790f285ec1759a9f60747e59b1908eaef576fbd0fc358da9718c1f",
+      "expected_sha256": null,
+      "matches_expected": true
+    },
+    "stage1": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/data/stage1_merge_audit.json",
+      "bytes": 9056,
+      "sha256": "37f683655eb99f86ca8231ff2cdbb8243c0408e3970b9ba2a52e230215465d17",
+      "expected_sha256": null,
+      "matches_expected": true
+    },
+    "stage2": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/data/stage2_forward_gate.json",
+      "bytes": 5842,
+      "sha256": "24467b67b064df908d79604fb0197b476f95abf78b8317b7eda16d929846ed80",
+      "expected_sha256": null,
+      "matches_expected": true
+    },
+    "p11_noise_bank": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/noise_bank_hashes.json",
+      "bytes": 248926,
+      "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+      "expected_sha256": null,
+      "matches_expected": true
+    }
+  },
+  "new_recovery_invocation_exists": false
+}

@@ -1,0 +1,29 @@
+{
+  "protocol_id": "P19_STABLE_POSTMERGE_FOUR_EXPERT_KD_AB_V1",
+  "status": "COMPLETE",
+  "baseline_P11_FID": 5.408982766483007,
+  "A_EMA_FID50K": 6.952119866457963,
+  "B_EMA_FID50K": 6.999024068164772,
+  "B_minus_A": 0.04690420170680909,
+  "A_minus_P11": 1.543137099974956,
+  "B_minus_P11": 1.5900413016817652,
+  "dual_improvement_observed": false,
+  "acceptance_outcome": "DUAL_IMPROVEMENT_NOT_OBSERVED",
+  "A_optimizer_updates": 2000,
+  "B_optimizer_updates": 2000,
+  "A_input_events": 8000,
+  "B_input_events": 8000,
+  "P50_noise_batches_matched_each": [
+    3125,
+    3125
+  ],
+  "single_seed_only": true,
+  "statistical_significance_claim": false,
+  "p16_gate_history": "FAIL preserved",
+  "p17_outcomes_preserved": {
+    "A_raw_FID": 8.250585481489,
+    "B_raw_FID": 8.099118476988
+  },
+  "p18_causal_root_cause": "UNRESOLVED",
+  "P20_started": false
+}

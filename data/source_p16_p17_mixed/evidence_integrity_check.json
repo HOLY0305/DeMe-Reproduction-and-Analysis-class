@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "gate_decision_sha256": "ec51608f41416a91629b133977f3f7977fdc01651783c4c7ea0730b69b86193c",
+  "diagnostic_sha256": "0e73ca604408ad62ade1207ad67f8455ddba23a2074bdd7f1651958e2505f28d",
+  "asset_registry_sha256": "38309facc0654ca486a247badf7455389c19585e83f46613862e89d6b42c3934",
+  "fixed_rng_reproduction": {
+    "indices": true,
+    "timesteps": true,
+    "noise": true
+  },
+  "selected_images_sha_verified": 512,
+  "bin_checks": [
+    {
+      "bin": "B0",
+      "samples": 256,
+      "metrics_recomputed": true,
+      "active": false
+    },
+    {
+      "bin": "B1",
+      "samples": 256,
+      "metrics_recomputed": true,
+      "active": false
+    },
+    {
+      "bin": "B2",
+      "samples": 256,
+      "metrics_recomputed": true,
+      "active": false
+    },
+    {
+      "bin": "B3",
+      "samples": 256,
+      "metrics_recomputed": true,
+      "active": true
+    }
+  ],
+  "active_bins": [
+    3
+  ],
+  "gate_fail_reason": "active bin count 1 is below the preregistered minimum 2",
+  "teacher_identity_and_strict_load_checks": 4,
+  "formal_training_updates": 0,
+  "p16_fid_runs": 0,
+  "runs_tree_contains_only_gate_evidence": true
+}

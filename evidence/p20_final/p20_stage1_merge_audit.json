@@ -1,0 +1,194 @@
+{
+  "status": "PASS_CPU_MERGES_GPU_FORWARD_PENDING",
+  "completed_utc": "2026-11-19T14:29:02Z",
+  "source": "P10 evaluate_and_merge.merge_candidate -> P06 merge.learn_addition / TaskVector",
+  "base_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+  "expert_sha256": [
+    "80a563ec6f3d8cfb7746b87acbe7ddbc2562396af324dd7929d5213c32d4c0b5",
+    "ab8671905adb797d91cae373296444367559a7ba69013fe52907d7e049ad635d",
+    "5490ac591e1cae49cd56cd1675a78e193cb52c58424874521548db2aaca4716e",
+    "2339d4e543470ef71143494ae528e13484cf1576744d9642d268f9aa6305d3b5"
+  ],
+  "p11_anchor_s0p5": {
+    "scale": 0.5,
+    "expert_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "model_checkpoint": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/merges/anchor_s0p5/diffusion_pytorch_model.bin",
+    "model_bytes": 145129359,
+    "model_sha256": "ac64889aa14de9c9b951c250af382d68aed4a07dd66425ad5cd1fce044027162",
+    "canonical_state_digest": "e9813c5e8519de754b6a29156f65e4f5442b3afe854974908b425809ef74cca9",
+    "historical_canonical_state_digest": "e9813c5e8519de754b6a29156f65e4f5442b3afe854974908b425809ef74cca9",
+    "canonical_state_digest_matches_history": true,
+    "historical_model_sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+    "byte_hash_matches_history": false,
+    "state_tensor_count": 337,
+    "formula_max_abs_error": 4.76837158203125e-07,
+    "frozen": true,
+    "eval_mode": true,
+    "task_vector_l2_norm": 24.087024465577578,
+    "relative_to_s1_norm": 0.5000000000809722,
+    "merge_source": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluate_and_merge.py",
+      "bytes": 19035,
+      "sha256": "1d8b91e84f2b193f956140ce13241f4ef7bbdfb0b92dacb37f8acfaf0fc4eae7",
+      "expected_sha256": "1d8b91e84f2b193f956140ce13241f4ef7bbdfb0b92dacb37f8acfaf0fc4eae7",
+      "matches_expected": true
+    },
+    "patched_merge_source": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/merge.py",
+      "bytes": 2505,
+      "sha256": "bd02a47374e41e4782910c12e792e8846bb5c53fd7318f861449abddd86a0daf",
+      "expected_sha256": null,
+      "matches_expected": true
+    },
+    "patched_task_vector_source": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/task_vectors.py",
+      "bytes": 7953,
+      "sha256": "4b3e6bf03ccd5ac7519e488d4586154df3caa0231dd9717cb4010eb1d51c5601",
+      "expected_sha256": null,
+      "matches_expected": true
+    }
+  },
+  "new_s0p25": {
+    "scale": 0.25,
+    "expert_weights": [
+      0.0625,
+      0.0625,
+      0.0625,
+      0.0625
+    ],
+    "model_checkpoint": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/merges/scale_s0p25/diffusion_pytorch_model.bin",
+    "model_bytes": 145129359,
+    "model_sha256": "9aa7796b01fc006e510923cb0d47e54a9b545657041c17ff2a0a4e33c975bd8b",
+    "canonical_state_digest": "9df21f7d6b02a1dd79e414491245b1f7f04c50613871816586bbf0802f2687fd",
+    "historical_canonical_state_digest": null,
+    "canonical_state_digest_matches_history": null,
+    "historical_model_sha256": null,
+    "byte_hash_matches_history": null,
+    "state_tensor_count": 337,
+    "formula_max_abs_error": 4.76837158203125e-07,
+    "frozen": true,
+    "eval_mode": true,
+    "task_vector_l2_norm": 12.043512231262708,
+    "relative_to_s1_norm": 0.2500000000088077,
+    "merge_source": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluate_and_merge.py",
+      "bytes": 19035,
+      "sha256": "1d8b91e84f2b193f956140ce13241f4ef7bbdfb0b92dacb37f8acfaf0fc4eae7",
+      "expected_sha256": "1d8b91e84f2b193f956140ce13241f4ef7bbdfb0b92dacb37f8acfaf0fc4eae7",
+      "matches_expected": true
+    },
+    "patched_merge_source": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/merge.py",
+      "bytes": 2505,
+      "sha256": "bd02a47374e41e4782910c12e792e8846bb5c53fd7318f861449abddd86a0daf",
+      "expected_sha256": null,
+      "matches_expected": true
+    },
+    "patched_task_vector_source": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/task_vectors.py",
+      "bytes": 7953,
+      "sha256": "4b3e6bf03ccd5ac7519e488d4586154df3caa0231dd9717cb4010eb1d51c5601",
+      "expected_sha256": null,
+      "matches_expected": true
+    }
+  },
+  "new_s0p75": {
+    "scale": 0.75,
+    "expert_weights": [
+      0.1875,
+      0.1875,
+      0.1875,
+      0.1875
+    ],
+    "model_checkpoint": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/merges/scale_s0p75/diffusion_pytorch_model.bin",
+    "model_bytes": 145129359,
+    "model_sha256": "8de5d24a2922f43bbac92e131b3b6c70d0270f503d4f7aba1443736cb7829109",
+    "canonical_state_digest": "041622878bab95c8ad4e761a71849fd472b28f3e104015f405499bb8011eef5d",
+    "historical_canonical_state_digest": "041622878bab95c8ad4e761a71849fd472b28f3e104015f405499bb8011eef5d",
+    "canonical_state_digest_matches_history": true,
+    "historical_model_sha256": "20e2e0629ff799d734c635b9a29309530f715fd22c1df70c7e420c3027e11403",
+    "byte_hash_matches_history": false,
+    "state_tensor_count": 337,
+    "formula_max_abs_error": 4.76837158203125e-07,
+    "frozen": true,
+    "eval_mode": true,
+    "task_vector_l2_norm": 36.1305366950647,
+    "relative_to_s1_norm": 0.7500000000529222,
+    "merge_source": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluate_and_merge.py",
+      "bytes": 19035,
+      "sha256": "1d8b91e84f2b193f956140ce13241f4ef7bbdfb0b92dacb37f8acfaf0fc4eae7",
+      "expected_sha256": "1d8b91e84f2b193f956140ce13241f4ef7bbdfb0b92dacb37f8acfaf0fc4eae7",
+      "matches_expected": true
+    },
+    "patched_merge_source": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/merge.py",
+      "bytes": 2505,
+      "sha256": "bd02a47374e41e4782910c12e792e8846bb5c53fd7318f861449abddd86a0daf",
+      "expected_sha256": null,
+      "matches_expected": true
+    },
+    "patched_task_vector_source": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/task_vectors.py",
+      "bytes": 7953,
+      "sha256": "4b3e6bf03ccd5ac7519e488d4586154df3caa0231dd9717cb4010eb1d51c5601",
+      "expected_sha256": null,
+      "matches_expected": true
+    }
+  },
+  "temporary_s1_validation": {
+    "scale": 1.0,
+    "expert_weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "model_checkpoint": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/merges/_validation_s1/diffusion_pytorch_model.bin",
+    "model_bytes": 145129359,
+    "model_sha256": "4fa31b026a32aa8d6b14c5a170788e06543d0cfa445e72560fa4d6cb7ed056a7",
+    "canonical_state_digest": "239c38aa0536e676c5f751e995dd3d58602b558be2db795630e87ae8219cc89e",
+    "historical_canonical_state_digest": "239c38aa0536e676c5f751e995dd3d58602b558be2db795630e87ae8219cc89e",
+    "canonical_state_digest_matches_history": true,
+    "historical_model_sha256": "6d2029a1893c694d1a46e19548cf636a576dda27b2f64122766afcfe780d91b1",
+    "byte_hash_matches_history": false,
+    "state_tensor_count": 337,
+    "formula_max_abs_error": 4.76837158203125e-07,
+    "frozen": true,
+    "eval_mode": true,
+    "task_vector_l2_norm": 48.17404892335363,
+    "relative_to_s1_norm": 1.0,
+    "merge_source": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluate_and_merge.py",
+      "bytes": 19035,
+      "sha256": "1d8b91e84f2b193f956140ce13241f4ef7bbdfb0b92dacb37f8acfaf0fc4eae7",
+      "expected_sha256": "1d8b91e84f2b193f956140ce13241f4ef7bbdfb0b92dacb37f8acfaf0fc4eae7",
+      "matches_expected": true
+    },
+    "patched_merge_source": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/merge.py",
+      "bytes": 2505,
+      "sha256": "bd02a47374e41e4782910c12e792e8846bb5c53fd7318f861449abddd86a0daf",
+      "expected_sha256": null,
+      "matches_expected": true
+    },
+    "patched_task_vector_source": {
+      "path": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/task_vectors.py",
+      "bytes": 7953,
+      "sha256": "4b3e6bf03ccd5ac7519e488d4586154df3caa0231dd9717cb4010eb1d51c5601",
+      "expected_sha256": null,
+      "matches_expected": true
+    }
+  },
+  "midpoint_max_abs_error": 4.76837158203125e-07,
+  "forward_gate": "PENDING_AUTHORIZED_GPU_EXCLUSIVE",
+  "optimizer_updates": 0,
+  "new_P50_FID_calls": 0,
+  "P21_started": false,
+  "P19_STATUS_sha256_before_after": "7202389a5e17269f2ea9a1c88d58d0faec3b01b8391bf77274c8ff99f3a6b4d6"
+}

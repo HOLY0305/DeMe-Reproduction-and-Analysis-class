@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "phase": "coarse",
+  "candidate_id": "coarse_14",
+  "weights": [
+    0.5,
+    0.0,
+    0.5,
+    0.0
+  ],
+  "weights_sum": 1.0,
+  "samples": 5000,
+  "ddim_steps": 50,
+  "seed": 20261023,
+  "fid_5k": 14.854059963013185,
+  "elapsed_seconds": 801.2129843235016,
+  "merged_weights": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/coarse_14/merge/diffusion_pytorch_model.bin",
+  "merged_sha256": "7bebc9115cbcbc0f52b1e2ea68ddaa5b2517075e19e0473a96be9a4cbb9c7fe3",
+  "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REPRO_ALIGNMENT_20261028/runs/formal_full_finetune_20261028/evaluation/search/coarse_14/samples_5k"
+}

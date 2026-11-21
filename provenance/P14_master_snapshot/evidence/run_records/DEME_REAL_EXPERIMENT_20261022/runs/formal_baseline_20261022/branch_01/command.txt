@@ -1,0 +1,7 @@
+GPU_UUID=GPU-a413347d-e341-ea31-7b08-2edac0221c5b
+BRANCH=1
+TIMESTEP_RANGE=[250,500)
+TARGET_UPDATES=20000
+BATCH_SIZE=64
+CHECKPOINTING_STEPS=1000
+/raid/huanghonglin/workspace/Generative/P06_20261020_01/env/bin/python /raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/runtime/train_unconditional_deme.py --train_data_dir /raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_train --model_config_name_or_path /raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/model/google-ddpm-cifar10-32-267b167 --resolution 32 --num_iters 20000 --train_batch_size 64 --gradient_accumulation_steps 1 --learning_rate 0.0002 --lr_scheduler constant --lr_warmup_steps 0 --ddpm_num_steps 1000 --ddpm_beta_schedule linear --prediction_type epsilon --kd_low 250 --kd_high 500 --kd_global_ratio 0.4 --checkpointing_steps 1000 --checkpoints_total_limit 2 --smoke_test --use_ema --add_lora_layer --logger none --dataloader_num_workers 0 --output_dir /raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/branch_01/output 

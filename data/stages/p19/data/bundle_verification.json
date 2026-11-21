@@ -1,0 +1,18 @@
+{
+  "archive_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119.zip",
+  "archive_sha256": "23296b1405ad686261aad3e1d23eac0230f5cc26854f994538d084f8d93d0cf8",
+  "sidecar_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119.zip.sha256",
+  "sidecar_sha256": "22c983e9efd7d4f3e8cbe458cc7b53a24c13dd8ab041df7715448d1ccbafa09d",
+  "archive_members": 119,
+  "zip_test": "PASS",
+  "required_members_present": [
+    "验收/00_MASTER_INDEX_AND_STATUS.md",
+    "验收/06_SCIENTIFIC_CONCLUSION_AND_LIMITATIONS.md",
+    "data/results.json",
+    "data/results.csv",
+    "data/evidence_registry.json",
+    "runs/evaluation/A_EMA/fid_result.json",
+    "runs/evaluation/B_EMA/fid_result.json"
+  ],
+  "prohibited_model_or_sample_files": 0
+}

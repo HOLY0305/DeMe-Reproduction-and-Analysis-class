@@ -1,0 +1,29 @@
+{
+  "status": "FAIL_STOP_FID_PATH",
+  "failed_utc": "2026-11-20T07:46:11Z",
+  "scale": 0.25,
+  "attempt": 1,
+  "fid_score_produced": false,
+  "fid_result_json_exists": false,
+  "reason": "P50 FID entered historical pytorch-fid helper but DataLoader workers failed before batch 1/1563: OSError: AF_UNIX path too long while creating the multiprocessing resource-sharer socket under the long workspace TMPDIR.",
+  "observed_progress": "tqdm remained at 0/1563 for more than 22 minutes; worker processes were idle; no result.json or numeric score was produced.",
+  "action": "Interrupted the stalled local P20 process group. Preserved all 50000 PNGs, 3125 batch records, 3125 noise hashes, and the single STARTED invocation. This attempt is consumed and will not be repeated.",
+  "counts": {
+    "pngs": 50000,
+    "complete_batch_markers": 3125,
+    "batch_artifact_rows": 3125,
+    "noise_hashes": 3125,
+    "noise_hashes_matching_P11": 3125
+  },
+  "paths": {
+    "failure_log": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/logs/p20_runner.log",
+    "cell": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/evaluations/scale_s0p25_P50_confirm50000_seed20261024"
+  },
+  "corrective_action_for_next_cell": {
+    "kind": "temporary_path_only",
+    "tmpdir": "/dev/shm/p20_tmp",
+    "tmpdir_path_length": 16,
+    "model_or_fid_math_changed": false,
+    "retry_this_cell": false
+  }
+}

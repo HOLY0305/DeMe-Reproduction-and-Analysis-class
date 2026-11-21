@@ -1,0 +1,13 @@
+P18 READ-ONLY EXECUTION LOG
+recorded_utc=2026-11-19T05:54:07Z
+optimizer_updates=0
+fid_calls=0
+P10-P17_modified=false
+P19_started=false
+
+$ P06_20261020_01/env/bin/python scripts/p18_stage0.py identity
+$ P06_20261020_01/env/bin/python scripts/p18_stage0.py training
+$ P06_20261020_01/env/bin/python scripts/p18_protocol.py
+$ P06_20261020_01/env/bin/python scripts/p18_eval_probe.py
+$ P06_20261020_01/env/bin/python scripts/p18_heldout.py
+$ P06_20261020_01/env/bin/python scripts/p18_gradient.py

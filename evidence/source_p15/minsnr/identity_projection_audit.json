@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "base_weight_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+  "input_shape": [
+    1,
+    3,
+    32,
+    32
+  ],
+  "timestep": 500,
+  "max_abs_output_error": 0.0,
+  "mean_abs_output_error": 0.0,
+  "allclose_rtol": 1e-05,
+  "allclose_atol": 1e-06,
+  "projection_count": 9,
+  "projection_parameter_count": 491520,
+  "projection_nonzero_parameters": 2048
+}

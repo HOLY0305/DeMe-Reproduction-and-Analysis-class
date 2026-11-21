@@ -1,0 +1,87 @@
+{
+  "status": "COMPLETE",
+  "variant": "B",
+  "protocol_id": "P17_POSTMERGE_FOUR_EXPERT_KD_AB_V1",
+  "started_utc": "2026-11-18T12:49:35Z",
+  "completed_utc": "2026-11-18T13:10:05Z",
+  "elapsed_seconds": 1229.0305493623018,
+  "optimizer_updates": 2000,
+  "valid_optimizer_update_rows": 2000,
+  "effective_samples": 128000,
+  "input_microbatches": 8000,
+  "input_event_stream_sha256": "423f3cf9df733d0359273937b7ca11c9b78c740b846e23d7491cbed4f580c743",
+  "input_event_hashes_file_sha256": "edcd39f6410f2888d3f3f0a8a7487b89500676aa140afa6bd4c9b55f8c74cb3a",
+  "all_input_events_match_frozen_manifest": true,
+  "input_manifest_sha256": "94a11adc21240c77e5c6b04ea5346b478c7d8b11eb2322e4a5417dfa6a459951",
+  "student_initial_state_digest": "e9813c5e8519de754b6a29156f65e4f5442b3afe854974908b425809ef74cca9",
+  "student_final_state_digest": "eba12450d5579ff9227cc87a5c1173115c4b58ca494f8581d27791ed956d3830",
+  "parameter_delta_l2": 3.0657628831161445,
+  "parameter_delta_relative_l2": 0.0032393230750159545,
+  "parameter_family_deltas": {
+    "backbone": {
+      "changed_tensor_count": 328,
+      "delta_l2": 3.044022256740973,
+      "relative_l2": 0.0032199641998628173
+    },
+    "projection": {
+      "changed_tensor_count": 9,
+      "delta_l2": 0.36445926515621424,
+      "relative_l2": 0.008131875483706601
+    }
+  },
+  "final_checkpoint": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/training/B_expertKD/checkpoint-2000/diffusion_pytorch_model.bin",
+    "sha256": "c6446f6ba2b3e2d53bb3ddaf52cecdd6a8da3a9afc358afd91a5abdf3c9a76da",
+    "size_bytes": 145130255,
+    "model_state_digest": "eba12450d5579ff9227cc87a5c1173115c4b58ca494f8581d27791ed956d3830",
+    "step": 2000,
+    "raw_student_only": true,
+    "forward_sha256": "f60d98e6155320b671f96712813e43722e4ad18fa140c7e05dc70b3069467e1e",
+    "forward_shape": [
+      2,
+      3,
+      32,
+      32
+    ]
+  },
+  "gpu_peak_allocated_mib": 2127.72119140625,
+  "gpu_peak_reserved_mib": 2234.0,
+  "authorized_gpu_before": {
+    "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+    "name": "Tesla V100-SXM2-32GB",
+    "memory_used_mib": 27538,
+    "memory_free_mib": 4955,
+    "utilization_percent": 0
+  },
+  "authorized_gpu_after": {
+    "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+    "name": "Tesla V100-SXM2-32GB",
+    "memory_used_mib": 30176,
+    "memory_free_mib": 2317,
+    "utilization_percent": 0
+  },
+  "teacher_state_before": [
+    "754627ddfec93271aa4708eaa1516d87ab56d02c0749bb38bd70858624a197b4",
+    "068a1ad2bcfd5294cb15c4cd8e7f5967f38edb5642e9814046f80bd18b97a44a",
+    "f2f687091df53abb7d90053cc33693f5f8f24781614926e6a0e567d55e8cc13a",
+    "9c9552f0596d420be20cffc461c659581453d435ce7b5708ced55f6ba2b2c6f9"
+  ],
+  "teacher_state_after": [
+    "754627ddfec93271aa4708eaa1516d87ab56d02c0749bb38bd70858624a197b4",
+    "068a1ad2bcfd5294cb15c4cd8e7f5967f38edb5642e9814046f80bd18b97a44a",
+    "f2f687091df53abb7d90053cc33693f5f8f24781614926e6a0e567d55e8cc13a",
+    "9c9552f0596d420be20cffc461c659581453d435ce7b5708ced55f6ba2b2c6f9"
+  ],
+  "teacher_state_unchanged": true,
+  "teacher_parameters_frozen": true,
+  "training_log_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/training/B_expertKD/update_log.jsonl",
+  "training_log_sha256": "921ff15f46425b0ec2691e342c4f20f9d73db5c489983fef638d24b305099fb2",
+  "input_events_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/training/B_expertKD/input_events.jsonl",
+  "run_config_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/training/B_expertKD/run_config.json",
+  "code_sha256": {
+    "p17_common.py": "22f081814ee08c1d3973be3ba1a8e948afc77b546682f80b606ab5b04624d10b",
+    "prepare_p17_preflight.py": "b64babcd238e861fac31909ea8bc333df87b3b630be5583e2a6114779d8d26a1",
+    "run_p17_fid50k.py": "e25de246fcae40c463d4158497d84a0fb6da6dfd208208bd9a92b8e12b659b4a",
+    "train_p17.py": "d1a6769d9e98139938f1d68028323992a6b40793549767f93c668dda51be2d0e"
+  }
+}

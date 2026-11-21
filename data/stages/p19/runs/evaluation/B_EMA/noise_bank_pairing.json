@@ -1,0 +1,23 @@
+{
+  "variant": "B",
+  "historical_model_sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+  "historical_noise_file": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/noise_bank_hashes.json",
+    "size_bytes": 248926,
+    "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+    "expected_sha256": null,
+    "matches_expected": true
+  },
+  "generated_noise_file": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/runs/evaluation/B_EMA/p11_compat/evaluations/scale_s0p5_P50_confirm50000_seed20261024/noise_bank_hashes.json",
+    "size_bytes": 248926,
+    "sha256": "2bf7e7a7b2c76ea313cb47f2956cb992d3d7a56b4942f4217413130938166faa",
+    "expected_sha256": null,
+    "matches_expected": true
+  },
+  "expected_batches": 3125,
+  "actual_batches": 3125,
+  "exact_matching_batches": 3125,
+  "mismatching_batches": [],
+  "all_3125_initial_noise_hashes_exact_match": true
+}

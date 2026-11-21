@@ -1,0 +1,22 @@
+{
+  "comparison": "P11 corrected P100 Raw 50K initial-noise bank compared to P9 historical legacy Raw and P10 historical Equal",
+  "sample_count": 50000,
+  "batch_size": 16,
+  "seed": 20261024,
+  "batch_hashes_p11": 3125,
+  "p9_legacy_batch_hashes": 3125,
+  "p10_equal_batch_hashes": 3125,
+  "p11_raw_vs_p9_legacy_equal_hashes": 3125,
+  "p11_raw_vs_p10_equal_equal_hashes": 3125,
+  "all_3125_hashes_match_p9": true,
+  "all_3125_hashes_match_p10_equal": true,
+  "p9_source_ema_weight_sha256": "6a445c5ba3c6e6cf20a002be351cd813f6b81a1313cd77dfab03650439ee69f3",
+  "p10_translated_ema_base_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+  "p11_raw_model_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+  "ema_source_sha256_in_p10_manifest": "6a445c5ba3c6e6cf20a002be351cd813f6b81a1313cd77dfab03650439ee69f3",
+  "fid_reference_sha256_p11": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+  "fid_reference_sha256_p9": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+  "only_sampling_change_between_legacy_and_corrected": "explicit prev_timestep follows next listed timestep rather than fixed stride; timetable and all other configured sampling parameters unchanged",
+  "function_equivalence_probe": "P11 scale=0 identity-projection U-Net vs original EMA U-Net had exactly zero output difference for the saved fixed probe inputs; see ../runs/sampler_probe.json",
+  "p11_raw_result_sha256": "7e99dd17fb510dc37806740de661cf74676cd0906fd5b28ef169cad4ff66e7d5"
+}

@@ -1,0 +1,9 @@
+{
+  "status": "STOPPED_TECHNICAL",
+  "stage": "finalize",
+  "failed_utc": "2026-11-19T12:47:23Z",
+  "failure_type": "NameError",
+  "failure_message": "name 'A' is not defined",
+  "traceback": "Traceback (most recent call last):\n  File \"/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/scripts/run_p19.py\", line 1927, in main\n    finalize()\n  File \"/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/scripts/run_p19.py\", line 1870, in finalize\n    results = create_reports(arms, evaluations, sample_manifests, source_manifest[\"sources\"])\n  File \"/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/scripts/run_p19.py\", line 1719, in create_reports\n    每 500 个 optimizer updates 原子提交包含 raw Student、EMA、AdamW、LR scheduler、Python/NumPy/CPU/CUDA RNG、step/cursor 与身份/config hash 的快照，并只保留最近两份完整快照；各快照 SHA/step 在 `runs/training/{A,B}/checkpoint_registry.jsonl`。本次训练未要求中断恢复时，恢复记录为空；若发生恢复则 `resume_audit.jsonl` 保存核验记录。训练日志每次更新落盘，状态每 50 updates 更新。\nNameError: name 'A' is not defined\n",
+  "P20_started": false
+}

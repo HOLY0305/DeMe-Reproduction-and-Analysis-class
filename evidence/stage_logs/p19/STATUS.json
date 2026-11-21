@@ -1,0 +1,15 @@
+{
+  "protocol_id": "P19_STABLE_POSTMERGE_FOUR_EXPERT_KD_AB_V1",
+  "status": "COMPLETE",
+  "last_stage": "stopped_after_P19",
+  "updated_utc": "2026-11-19T12:51:40Z",
+  "pid": 247777,
+  "tmux": null,
+  "gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+  "outcome": "DUAL_IMPROVEMENT_NOT_OBSERVED",
+  "FID_A": 6.952119866457963,
+  "FID_B": 6.999024068164772,
+  "archive_path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119.zip",
+  "archive_sha256": "23296b1405ad686261aad3e1d23eac0230f5cc26854f994538d084f8d93d0cf8",
+  "P20_started": false
+}

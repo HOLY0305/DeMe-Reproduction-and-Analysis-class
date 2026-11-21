@@ -1,0 +1,16 @@
+{
+  "status": "not_completed",
+  "failure": {
+    "task": "DeMe-P16 asset identity and fixed gate",
+    "status": "FAIL",
+    "identity_audit_passed": false,
+    "gate_pass": false,
+    "active_bins": [],
+    "training_authorized_by_gate": false,
+    "failure_type": "KeyError",
+    "failure_message": "'free_mib'",
+    "gpu_before": null,
+    "elapsed_seconds": 0.173,
+    "script_sha256": "7fb43bf369ef3cd84a21af291c505726e1ef6c2a0b2fe3c9061638eccee61327"
+  }
+}

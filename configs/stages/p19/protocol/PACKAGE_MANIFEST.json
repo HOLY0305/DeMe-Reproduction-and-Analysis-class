@@ -1,0 +1,38 @@
+{
+  "package": "DEME_P19_STABLE_KD_TASK_PACKAGE",
+  "created": "2026-11-19",
+  "file_count_excluding_manifest": 6,
+  "files": [
+    {
+      "path": "P19_PREREGISTRATION.json",
+      "size_bytes": 6133,
+      "sha256": "3e69a43a0541a979044b15dcbd79c71f501f7558aa91cac538da80e79487b218"
+    },
+    {
+      "path": "P19_完整任务书.md",
+      "size_bytes": 21742,
+      "sha256": "02ef44eaa3ebbba3d52ed94593533276ae093d29ae5b6f7c2bed8767dfa4254e"
+    },
+    {
+      "path": "P19_验收清单.md",
+      "size_bytes": 2661,
+      "sha256": "33aac5d159a25195fe0f21e39f0fda1c00ed4376d7334a19e45b3a147c2cc78c"
+    },
+    {
+      "path": "README_先读我.md",
+      "size_bytes": 1461,
+      "sha256": "fbc01911dddc4c01c25fd7005503ec99c3a8d99261e3842122d336be0b8258a1"
+    },
+    {
+      "path": "scripts/launch_tmux.sh",
+      "size_bytes": 1780,
+      "sha256": "a0e6a57d1ae6eefeb0292b75a690691a4de09aa8caae7efcb25bda7c19ba0308"
+    },
+    {
+      "path": "scripts/pipeline_tmux.sh",
+      "size_bytes": 2850,
+      "sha256": "10ec33b25d06383ff37d1d645744a7877a2d35a4b0980326623be719cfea9d83"
+    }
+  ],
+  "notes": "launch shell is an execution framework; server Luna must implement and test run_p19.py"
+}

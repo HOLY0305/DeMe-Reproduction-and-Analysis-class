@@ -1,0 +1,10 @@
+{
+  "stage": "evaluation/B_EMA",
+  "status": "COMPLETE",
+  "updated_utc": "2026-11-19T12:42:08Z",
+  "pid": 4044615,
+  "fid": 6.999024068164772,
+  "samples": 50000,
+  "noise_batches": 3125,
+  "checkpoint_sha256": "e5c166c112de75e400e719b06769f53b23db4403e568451a42022e51953d9db5"
+}

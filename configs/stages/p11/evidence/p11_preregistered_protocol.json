@@ -1,0 +1,47 @@
+{
+  "task": "DeMe-P11 EMA merge-strength and P100 sampler diagnostics",
+  "created_before_new_sampling": true,
+  "source_of_authority": "User P11 task specification",
+  "fixed_ema_base_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+  "fixed_ema_branch_checkpoint_sha256": [
+    "80a563ec6f3d8cfb7746b87acbe7ddbc2562396af324dd7929d5213c32d4c0b5",
+    "ab8671905adb797d91cae373296444367559a7ba69013fe52907d7e049ad635d",
+    "5490ac591e1cae49cd56cd1675a78e193cb52c58424874521548db2aaca4716e",
+    "2339d4e543470ef71143494ae528e13484cf1576744d9642d268f9aa6305d3b5"
+  ],
+  "merge_scales": [0.0, 0.5, 0.75, 1.0],
+  "merge_weights_by_scale": {
+    "0.0": [0.0, 0.0, 0.0, 0.0],
+    "0.5": [0.125, 0.125, 0.125, 0.125],
+    "0.75": [0.1875, 0.1875, 0.1875, 0.1875],
+    "1.0": [0.25, 0.25, 0.25, 0.25]
+  },
+  "exploration_bank": {
+    "count": 4992,
+    "reason_for_count": "The frozen P9 sampler consumes fixed batches of 16; 4,992 is the nearest lower multiple of 16 to 5,000.",
+    "batch_size": 16,
+    "seed": 20261109,
+    "seed_rule": "CUDA generator seed = seed + batch_index",
+    "independent_of_historical_50k_bank_seed": 20261024,
+    "same_noise_hashes_across_all_scale_and_protocol_cells": true
+  },
+  "protocols": {
+    "P50": "Existing leading 50-step DDIM",
+    "P100_legacy_endpoint": "Frozen P9 endpoint timetable and scheduler.step fixed-stride behavior; 9 known previous-timestep mismatches retained.",
+    "P100_corrected": "Same P9 endpoint timetable, with each transition using the next listed timestep and terminal alpha_cumprod."
+  },
+  "scale_50k_confirmation_rule": {
+    "only_candidates": [0.5, 0.75],
+    "advance_if": "For a protocol, candidate FID-4992 is at least 0.50 lower than scale 1.0 and is not more than 0.25 worse than scale 0.0.",
+    "one_candidate_max_per_protocol": true,
+    "if_both_candidates_are_within_0_25": "Choose scale 0.75, the less aggressive predeclared control.",
+    "if_no_candidate_passes": "Do not run a new 50K scale confirmation for that protocol."
+  },
+  "corrected_p100_50k_confirmation_rule": {
+    "run_only_if": "Corrected P100 reverses the legacy Raw-vs-Equal ranking, or changes the paired 4,992-sample DeMe-minus-Raw difference by at least 0.50 FID in a direction that merits confirmation.",
+    "required_pair": ["EMA Raw", "EMA DeMe Equal"],
+    "no_one_sided_50k_evaluation": true
+  },
+  "no_training": true,
+  "authorized_gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b"
+}

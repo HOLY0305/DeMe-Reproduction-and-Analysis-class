@@ -1,0 +1,26 @@
+{
+  "analysis": "Re-score the already saved raw-DDPM 50K PNGs against the official repository CIFAR FID statistics; no new samples generated",
+  "samples_dir": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/raw_ddpm_control_50k/samples_50k",
+  "sample_count": 50000,
+  "fid_implementation": "pytorch-fid==0.3.0 InceptionV3 pool3 2048D",
+  "local_reference": {
+    "path": "evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+    "sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+    "fid_existing_result": 13.363527669648647
+  },
+  "official_repo_reference": {
+    "path": "evaluation/reference/deme_repo_cifar10_fid.npz",
+    "sha256": "7b1934ae2ecf2457cbd81c7c6fc2bd2660508ccd817a69031f22396db0e61020",
+    "reference_provenance": "UNKNOWN; NPZ contains mu/sigma but no split or preprocessing metadata",
+    "fid_rerun": 13.366581435624198
+  },
+  "official_minus_local_fid": 0.003053765975551,
+  "execution": {
+    "gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+    "batch_size": 8,
+    "num_workers": 2,
+    "device": "cuda:0",
+    "new_training": false,
+    "new_image_generation": false
+  }
+}

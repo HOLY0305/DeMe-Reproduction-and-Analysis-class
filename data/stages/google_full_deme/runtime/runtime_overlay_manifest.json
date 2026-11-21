@@ -1,0 +1,12 @@
+{
+  "source": "/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched/train_unconditional_deme.py",
+  "source_sha256": "aaa91a01940a919906d90eaf39470f191c1816d5cf85598058376c744936cb33",
+  "derived": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/runtime/train_unconditional_deme.py",
+  "derived_sha256": "c898870a03f45df6f976fac6f3fd8998055a93331dd2515f82396e7bb4b40ed6",
+  "overlay_sha256": "c29d61565b28157dbf3aa652d7a6d7714711e788d3035e9630656a93350b0390",
+  "overlay_purpose": [
+    "disable unavailable external experiment tracker",
+    "log per-update scalar metrics to the captured process log",
+    "record peak CUDA allocated and reserved memory"
+  ]
+}

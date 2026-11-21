@@ -1,0 +1,68 @@
+{
+  "protocol_id": "P18_P17_COMMON_DEGRADATION_READONLY_AUDIT_V1",
+  "date": "2026-11-19",
+  "purpose": "Identify factual causes and uncertainty for severe P17 post-merge finetuning FID degradation without new optimization",
+  "project_root": "/raid/huanghonglin/workspace/Generative",
+  "output_root_relative": "deliverables/DEME_P17_DEGRADATION_DIAG_P18_20261119",
+  "authorized_gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+  "models": {
+    "p11_baseline": {
+      "relative_path": "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/merge_models/ema_scale_0p5/diffusion_pytorch_model.bin",
+      "sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+      "historical_p50_fid": 5.408982766483007
+    },
+    "p17_A": {
+      "relative_path": "deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/training/A_control/checkpoint-2000/diffusion_pytorch_model.bin",
+      "sha256": "cfe4d1ee330fc090bf5f8fc655f0afcbb5b8b556e346443ebada51072b7ad2be",
+      "historical_p50_fid": 8.250585481489
+    },
+    "p17_B": {
+      "relative_path": "deliverables/DEME_POSTMERGE_KD_AB_P17_20261118/runs/training/B_expertKD/checkpoint-2000/diffusion_pytorch_model.bin",
+      "sha256": "c6446f6ba2b3e2d53bb3ddaf52cecdd6a8da3a9afc358afd91a5abdf3c9a76da",
+      "historical_p50_fid": 8.099118476988
+    }
+  },
+  "p17_paired_input_stream_sha256": "423f3cf9df733d0359273937b7ca11c9b78c740b846e23d7491cbed4f580c743",
+  "historical_fid_reference_sha256": "c19ce14b10de729f5e9a0188673a80d140dab73f646b1f8ca0acaf4b64fe6043",
+  "evaluation_repro_probe": {
+    "model": "p11_baseline",
+    "num_initial_noise_batches": 2,
+    "fixed_seed_rule": "20261024 + batch_index",
+    "num_ddim_steps": 50,
+    "same_p11_and_p17_loader_model": true
+  },
+  "heldout_probe": {
+    "dataset": "CIFAR10_test",
+    "num_distinct_images": 1024,
+    "timesteps_per_image": 4,
+    "bins": [[0,250],[250,500],[500,750],[750,1000]],
+    "cpu_input_seed": 2026111901,
+    "bootstrap_seed": 2026111902,
+    "paired_bootstrap_resamples": 1000,
+    "max_inference_batch": 16,
+    "requires_fixed_input_hashes": true,
+    "model_mode": "eval_no_grad"
+  },
+  "gradient_probe": {
+    "input_microbatch_indices": [0,1,2,3,100,101,102,103],
+    "student_checkpoint": "p11_baseline",
+    "kd_lambda": 0.25,
+    "optimizer_steps": 0,
+    "resource_skip_allowed": true
+  },
+  "optional_parameter_interpolation": {
+    "allowed": true,
+    "alphas": [0,0.25,0.5,1],
+    "metric": "heldout_single_step_epsilon_mse_only",
+    "no_new_fid": true
+  },
+  "hard_limits": {
+    "new_optimizer_updates": 0,
+    "new_fid_50k": 0,
+    "new_fid_any_sample_count": 0,
+    "new_algorithms": 0,
+    "modify_prior_artifacts": false,
+    "automatic_next_stage": false,
+    "requires_causal_uncertainty_statement": true
+  }
+}

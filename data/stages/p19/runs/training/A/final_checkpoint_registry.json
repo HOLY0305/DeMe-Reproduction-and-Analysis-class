@@ -1,0 +1,28 @@
+{
+  "status": "COMPLETE",
+  "optimizer_updates": 2000,
+  "input_event_cursor": 8000,
+  "raw_checkpoint": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/runs/training/A/final_raw/diffusion_pytorch_model.bin",
+    "size_bytes": 145124127,
+    "sha256": "ee0f557997ee6c666e829109ead6b5e720c3563d04bf4f13bb4fef38327b9d31",
+    "expected_sha256": null,
+    "matches_expected": true
+  },
+  "raw_state_digest": "32c70d3be772c0afb6dcb2e9ec6d9774b8ea51bb652fcbfb35f02da960fe2dfe",
+  "ema_checkpoint": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_P19_STABLE_POSTMERGE_KD_AB_20261119/runs/training/A/final_ema/diffusion_pytorch_model.bin",
+    "size_bytes": 145123295,
+    "sha256": "cb66685d1ab7b0960ec13595857cc4ef8fcdae79d454b6c11a71b1330148d57a",
+    "expected_sha256": null,
+    "matches_expected": true
+  },
+  "ema_state_digest": "39cbac4f777764b466d525ca90c6c06fb3e6f7fe03ac39555c88eede35d19ada",
+  "ema_optimization_step": 2000,
+  "ema_shadow_parameter_count": 337,
+  "ema_shadow_copy_exact": true,
+  "source_student_sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+  "input_event_aggregate_sha256": "423f3cf9df733d0359273937b7ca11c9b78c740b846e23d7491cbed4f580c743",
+  "config_hash": "2bfb56523bbb55add703ce5cd91d329d56b5bf7b01bfc5d9ee421bc763bfbd0a",
+  "model_identity_hash": "5d154d08b91be38bcb0c54a5db0cfd377aa6568435172f51d8efb0c565a0c513"
+}

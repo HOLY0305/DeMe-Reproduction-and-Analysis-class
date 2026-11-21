@@ -1,0 +1,1 @@
+FAIL error=NameError:name 'asset_registry' is not defined

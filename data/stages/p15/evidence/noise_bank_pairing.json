@@ -1,0 +1,126 @@
+{
+  "status": "completed",
+  "checks": [
+    {
+      "comparison": "A1 nonEMA corrected-P100 pair",
+      "left": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/ema_raw_P100_corrected_confirm50000_seed20261024/noise_bank_hashes.json",
+      "right": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s1p0_P100_corrected_confirm50000_seed20261024/noise_bank_hashes.json",
+      "left_batches": 3125,
+      "right_batches": 3125,
+      "matched_batches": 3125,
+      "missing_batch_keys": [],
+      "mismatched_batch_keys": [],
+      "exact_match": true
+    },
+    {
+      "comparison": "A2 nonEMA corrected-P100 pair",
+      "left": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s1p0_P100_corrected_confirm50000_seed20261024/noise_bank_hashes.json",
+      "right": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/ema_raw_P100_corrected_confirm50000_seed20261024/noise_bank_hashes.json",
+      "left_batches": 3125,
+      "right_batches": 3125,
+      "matched_batches": 3125,
+      "missing_batch_keys": [],
+      "mismatched_batch_keys": [],
+      "exact_match": true
+    },
+    {
+      "comparison": "A3 vs historical EMA Raw corrected P100",
+      "left": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s0p5_P100_corrected_confirm50000_seed20261024/noise_bank_hashes.json",
+      "right": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/ema_raw_P100_corrected_confirm50000_seed20261024/noise_bank_hashes.json",
+      "left_batches": 3125,
+      "right_batches": 3125,
+      "matched_batches": 3125,
+      "missing_batch_keys": [],
+      "mismatched_batch_keys": [],
+      "exact_match": true
+    },
+    {
+      "comparison": "A3 vs historical EMA Equal corrected P100",
+      "left": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s0p5_P100_corrected_confirm50000_seed20261024/noise_bank_hashes.json",
+      "right": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s1p0_P100_corrected_confirm50000_seed20261024/noise_bank_hashes.json",
+      "left_batches": 3125,
+      "right_batches": 3125,
+      "matched_batches": 3125,
+      "missing_batch_keys": [],
+      "mismatched_batch_keys": [],
+      "exact_match": true
+    },
+    {
+      "comparison": "B1 vs B2 Min-SNR P50 pair",
+      "left": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s1p0_P50_confirm50000_seed20261024/noise_bank_hashes.json",
+      "right": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/noise_bank_hashes.json",
+      "left_batches": 3125,
+      "right_batches": 3125,
+      "matched_batches": 3125,
+      "missing_batch_keys": [],
+      "mismatched_batch_keys": [],
+      "exact_match": true
+    },
+    {
+      "comparison": "B1 vs historical EMA Raw P50",
+      "left": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s1p0_P50_confirm50000_seed20261024/noise_bank_hashes.json",
+      "right": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_PROTOCOL_STUDY_20261106/\u9a8c\u6536/sampling_probe/ema50k.json",
+      "left_batches": 3125,
+      "right_batches": 3125,
+      "matched_batches": 3125,
+      "missing_batch_keys": [],
+      "mismatched_batch_keys": [],
+      "exact_match": true
+    },
+    {
+      "comparison": "B2 vs historical EMA Raw P50",
+      "left": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/noise_bank_hashes.json",
+      "right": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_PROTOCOL_STUDY_20261106/\u9a8c\u6536/sampling_probe/ema50k.json",
+      "left_batches": 3125,
+      "right_batches": 3125,
+      "matched_batches": 3125,
+      "missing_batch_keys": [],
+      "mismatched_batch_keys": [],
+      "exact_match": true
+    },
+    {
+      "comparison": "B1 vs historical EMA Equal P50",
+      "left": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s1p0_P50_confirm50000_seed20261024/noise_bank_hashes.json",
+      "right": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/evaluation/ema_deme_equal_p50/noise_bank_hashes.json",
+      "left_batches": 3125,
+      "right_batches": 3125,
+      "matched_batches": 3125,
+      "missing_batch_keys": [],
+      "mismatched_batch_keys": [],
+      "exact_match": true
+    },
+    {
+      "comparison": "B2 vs historical EMA Equal P50",
+      "left": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/noise_bank_hashes.json",
+      "right": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/evaluation/ema_deme_equal_p50/noise_bank_hashes.json",
+      "left_batches": 3125,
+      "right_batches": 3125,
+      "matched_batches": 3125,
+      "missing_batch_keys": [],
+      "mismatched_batch_keys": [],
+      "exact_match": true
+    },
+    {
+      "comparison": "B1 vs historical EMA scale0.5 P50",
+      "left": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s1p0_P50_confirm50000_seed20261024/noise_bank_hashes.json",
+      "right": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/noise_bank_hashes.json",
+      "left_batches": 3125,
+      "right_batches": 3125,
+      "matched_batches": 3125,
+      "missing_batch_keys": [],
+      "mismatched_batch_keys": [],
+      "exact_match": true
+    },
+    {
+      "comparison": "B2 vs historical EMA scale0.5 P50",
+      "left": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/noise_bank_hashes.json",
+      "right": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/noise_bank_hashes.json",
+      "left_batches": 3125,
+      "right_batches": 3125,
+      "matched_batches": 3125,
+      "missing_batch_keys": [],
+      "mismatched_batch_keys": [],
+      "exact_match": true
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "base_checkpoint": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/assets/ema_converted_base/diffusion_pytorch_model.bin",
+  "base_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+  "strict_base_tensor_count": 328,
+  "student_state_tensor_count": 337,
+  "projection_layers": 9,
+  "student_parameter_count": 36237827,
+  "trainable_parameter_count": 36237827,
+  "teacher_frozen": true,
+  "identity_projection_probe_timesteps": [
+    17,
+    731
+  ],
+  "identity_projection_max_abs_difference": 0.0,
+  "sampler_probe_microbatches": 10000,
+  "sampler_region_count": [
+    2495,
+    2488,
+    2501,
+    2516
+  ],
+  "sampler_global_local_count": {
+    "global": 3977,
+    "local": 6023
+  },
+  "sampler_observed_global_ratio": 0.3977,
+  "sampler_local_range_failures": 0,
+  "gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+  "gpu_before": {
+    "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+    "name": "Tesla V100-SXM2-32GB",
+    "memory_free_mib": 4955,
+    "utilization_percent": 0
+  },
+  "gpu_after": {
+    "uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+    "name": "Tesla V100-SXM2-32GB",
+    "memory_free_mib": 4115,
+    "utilization_percent": 0
+  }
+}

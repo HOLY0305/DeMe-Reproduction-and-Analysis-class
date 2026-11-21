@@ -1,0 +1,62 @@
+{
+  "task": "DeMe-P16 TEG-MD preregistered protocol",
+  "status": "NOT_RUN_GATE_FAIL",
+  "gate": {
+    "decision": "FAIL",
+    "sha256": "ec51608f41416a91629b133977f3f7977fdc01651783c4c7ea0730b69b86193c",
+    "active_bins": [
+      3
+    ]
+  },
+  "student": {
+    "path": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/merge_models/ema_scale_0p5/diffusion_pytorch_model.bin",
+    "sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+    "merge_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ]
+  },
+  "A": {
+    "name": "post-merge ordinary continue-finetuning",
+    "objective": "mean((epsilon_student-epsilon)^2)",
+    "planned_optimizer_updates": 2000
+  },
+  "B": {
+    "name": "validation-gated timestep-expert-guided merge distillation",
+    "objective": "L_noise + lambda_KD * L_expertKD",
+    "lambda_KD": 0.25,
+    "planned_optimizer_updates": 2000,
+    "teacher_bins_if_gate_passed": [
+      3
+    ]
+  },
+  "shared_fixed_training_config_not_executed": {
+    "seed": 20261118,
+    "dataset": "CIFAR-10 train",
+    "microbatch": 16,
+    "gradient_accumulation": 4,
+    "effective_batch": 64,
+    "learning_rate": 2e-05,
+    "optimizer": "AdamW",
+    "betas": [
+      0.95,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 1e-06,
+    "lr_schedule": "cosine",
+    "warmup_updates": 100,
+    "horizon_updates": 2000,
+    "precision": "fp32",
+    "prediction_type": "epsilon",
+    "noise_schedule": "P10 DDPM linear, 1000 steps",
+    "model_ema": false,
+    "p16_base_consistency_loss": false,
+    "paired_train_image_timestep_noise_streams": true
+  },
+  "stop_reason": "The preregistered gate had only one active bin; at least two are required.",
+  "formal_updates_executed": 0,
+  "fid_executions": 0
+}

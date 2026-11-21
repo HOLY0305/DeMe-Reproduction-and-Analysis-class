@@ -1,0 +1,70 @@
+{
+  "status": "locked_before_new_fid",
+  "question": "At equal total branch updates (56K), does the Merge-aware allocation outperform equal 14K per branch?",
+  "interpretation": "Exploratory checkpoint-matched diagnostic; 10K FID is not compared numerically with earlier FID-50K values.",
+  "training_seed": 20261031,
+  "branch_updates": {
+    "equal_14k": [
+      14000,
+      14000,
+      14000,
+      14000
+    ],
+    "merge_aware_56k": [
+      14500,
+      17500,
+      12000,
+      12000
+    ]
+  },
+  "total_optimizer_updates_each": 56000,
+  "merge_weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "merge_formula": "theta_0 + sum_i 0.25 * (theta_i - theta_0)",
+  "samples_per_arm": 10000,
+  "ddim_steps": 50,
+  "sample_seed": 20261401,
+  "batch_size": 16,
+  "paired_rng_rule": "torch generator seed = sample_seed + batch_index; DDIM eta=0",
+  "reference_stats": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+  "checkpoint_paths": {
+    "equal_14k": [
+      "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/equal/branch_00/output/checkpoint-14000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/equal/branch_01/output/checkpoint-14000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/equal/branch_02/output/checkpoint-14000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/equal/branch_03/output/checkpoint-14000/unet_ema_lora/diffusion_pytorch_model.bin"
+    ],
+    "merge_aware_56k": [
+      "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/merge_aware/branch_00/output/checkpoint-14500/unet_ema_lora/diffusion_pytorch_model.bin",
+      "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/merge_aware/branch_01/output/checkpoint-17500/unet_ema_lora/diffusion_pytorch_model.bin",
+      "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/merge_aware/branch_02/output/checkpoint-12000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/merge_aware/branch_03/output/checkpoint-12000/unet_ema_lora/diffusion_pytorch_model.bin"
+    ]
+  },
+  "checkpoint_sha256": {
+    "equal_14k": [
+      "fb8a45481f84ed6c85734c09fe27f14e710ac74282e37cc0e019ec89641d4097",
+      "182ce6445d62a1fe0c107e7617bbb4041af20229481dedd13cd02fed7b3760f5",
+      "f4f7b6e950d7b35c7ff0a478bb41dabcce7eca4bfbc4a32359d7059fff3fca6a",
+      "24a0f6d8a89b0270d9c7a0333e494ceafbc3d0d038f33b9f6badea00cbad4f47"
+    ],
+    "merge_aware_56k": [
+      "71e04dfdb949e2465d30c74389148dd4e732c61d393e37648803e214f7828de5",
+      "b95acf5e0a93e7d8599cf5c439d7472af47a7fb735a5e9d5c7a3edb11108598c",
+      "30222eacb3f325e5197a37569c9a3468ea0d6cc977fe3b19dfde7009dad8254e",
+      "9d07a6d262d66843a70a53ea3a61c4fd944a67acc04e3fd03807a826c02c6d8a"
+    ]
+  },
+  "merge_aware_samples_reused_from": "/raid/huanghonglin/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/ma_ba_online_allocation_20261024/common_seed_20261031/arms/merge_aware/evaluation/samples_50k_seed20261401",
+  "bootstrap_replicates": 200,
+  "original_50k_result_known_before_this_posthoc_diagnostic": true,
+  "limitations": [
+    "This comparison controls total optimizer updates, not the signal-calibration cost.",
+    "10K FID is a screening estimate and cannot be compared numerically with FID-50K.",
+    "One training trajectory only; bootstrap does not estimate training-seed variation."
+  ]
+}

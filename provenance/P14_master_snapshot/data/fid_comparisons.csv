@@ -1,0 +1,19 @@
+﻿comparison_id,protocol,sample_count_each,model_a_fid,model_b_fid,delta_b_minus_a,interpretation
+nonEMA_full_equal,P50_leading_DDIM,50000,13.363527669648647,9.64090943840506,-3.7226182312435867,Same-protocol point-estimate comparison; see notes/seed limitations in 07 and 08.
+nonEMA_p100legacy,P100_legacy_endpoint,50000,10.081824933314351,8.306068145278346,-1.7757567880360057,Same-protocol point-estimate comparison; see notes/seed limitations in 07 and 08.
+ema_p50_equal,P50_leading_DDIM,50000,7.092783475,6.673130405677625,-0.4196530693223748,Same-protocol point-estimate comparison; see notes/seed limitations in 07 and 08.
+ema_p100legacy_equal,P100_legacy_endpoint,50000,4.393660007568769,4.73153091097663,0.3378709034078611,Same-protocol point-estimate comparison; see notes/seed limitations in 07 and 08.
+ema_p100corrected_equal,P100_corrected,50000,5.6104393031210975,5.444440831137399,-0.16599847198369844,Same-protocol point-estimate comparison; see notes/seed limitations in 07 and 08.
+ema_p50_scale05,P50_leading_DDIM,50000,7.092783475,5.408982766483007,-1.6838007085169933,Same-protocol point-estimate comparison; see notes/seed limitations in 07 and 08.
+ema_p50_pooled,P50_leading_DDIM,50000,7.092783475,8.03194648254572,0.9391630075457202,Same-protocol point-estimate comparison; see notes/seed limitations in 07 and 08.
+ema_p100_pooled,P100_corrected,50000,5.6104393031210975,6.798354935187149,1.1879156320660513,Same-protocol point-estimate comparison; see notes/seed limitations in 07 and 08.
+ema_p50_l2sp_equal,P50_leading_DDIM,50000,7.092783475,6.9587680169309465,-0.13401545806905357,Same-protocol point-estimate comparison; see notes/seed limitations in 07 and 08.
+ema_p100_l2sp_equal,P100_corrected,50000,5.6104393031210975,5.714432614457792,0.1039933113366942,Same-protocol point-estimate comparison; see notes/seed limitations in 07 and 08.
+ema_p50_l2sp_vs_equal,P50_leading_DDIM,50000,6.673130405677625,6.9587680169309465,0.2856376112533212,Same-protocol point-estimate comparison; see notes/seed limitations in 07 and 08.
+ema_p50_l2sp_vs_scale05,P50_leading_DDIM,50000,5.408982766483007,5.840132842445939,0.43115007596293253,Same-protocol point-estimate comparison; see notes/seed limitations in 07 and 08.
+ma_ba_static_horizon_skew_minus_equal,P50_leading_DDIM,50000,10.521879858449893,10.470780780702398,-0.05109907774749445,Same paired fixed image indices; sampling bootstrap conditional on two models. This is the static horizon experiment.
+ma_ba_online_fixed_skew_minus_equal,P50_leading_DDIM,50000,10.73121413090621,10.748534113009327,0.017319982103117,Online four-arm single-seed results; realized compute was similar but not exactly matched.
+ma_ba_online_local_loss_minus_equal,P50_leading_DDIM,50000,10.73121413090621,10.837487877482545,0.106273746576335,Online four-arm single-seed result; allocation utility ranking unstable.
+ma_ba_online_merge_aware_minus_equal,P50_leading_DDIM,50000,10.73121413090621,10.79940742027486,0.06819328936865,Online four-arm single-seed result; signal cost charged but realized GPU-active compute not exactly matched.
+nonema_scale075_minus_equal,P50_leading_DDIM,50000,9.64090943840506,9.151351012042824,-0.489558426362236,Scale-matched post-training merge evaluation; not a new training run.
+nonema_b0off_normalized_minus_equal,P50_leading_DDIM,50000,9.64090943840506,9.863943774226016,0.223034335820956,P5 B0-off normalized control; no evidence for B0-specific removal.

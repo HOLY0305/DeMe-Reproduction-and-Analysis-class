@@ -1,0 +1,1 @@
+CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=GPU-a413347d-e341-ea31-7b08-2edac0221c5b PYTHONPATH=/raid/huanghonglin/workspace/Generative/deliverables/P06_20261020_01/source/patched /raid/huanghonglin/workspace/Generative/P06_20261020_01/env/bin/python deliverables/DEME_FINAL_SUPPLEMENT_P15_20261117/scripts/run_p15_minsnr5_p50.py --scale 0.5 --count 50000 --seed 20261024
