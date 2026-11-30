@@ -1,0 +1,59 @@
+\documentclass[10.5pt,compsoc,UTF8]{CjC}
+\input{config/style.tex}
+\input{config/layout.tex}
+\input{config/metadata.tex}
+
+\headevenname{\HeaderText}
+\headoddname{\ShortTitleCN}
+\pagestyle{CjCheadings}
+\setcounter{secnumdepth}{3}
+
+\begin{document}
+\setcounter{page}{1}
+\thispagestyle{CjCheadings}
+
+\begin{center}
+{\zihao{2}\heiti \PaperTitleCN\par}
+\vspace{3mm}
+{\zihao{5-} 课程：\CourseName\quad（匿名稿）\par}
+\end{center}
+\vspace{5mm}
+
+\noindent\hspace*{\CjCAbstractSideIndent}
+\begin{minipage}{\dimexpr\textwidth-2\CjCAbstractSideIndent\relax}
+{\zihao{5-}\setlength{\baselineskip}{13.5pt}\selectfont
+\noindent{\heiti 摘要\quad}
+扩散模型的时间步专家可以在训练后合并为单一模型，但生成质量同时受专家构成、整体更新幅度和专家相对权重影响，而每个合并候选都需要通过多步采样进行评价。本文在 CIFAR-10 上分离专家构成与合并尺度，刻画固定专家集合的尺度响应，并分析专家更新聚合后的方向结构及嵌套搜索的阶段性收益。四专家的第一 Gram 主方向占总更新能量的 50.38\%；等权系数方向与该 Gram 特征向量的平方对齐度为 98.37\%，平均任务向量自身的平方范数则有 99.29\% 位于对应参数空间主方向。在固定专家相对权重的实验中，五点尺度响应呈非单调变化；由 P50 选定的尺度应用于 corrected P100 后，FID 相对 Equal 分别降低 18.94\% 和 17.56\%。在所测嵌套候选路径上，五点尺度校准获得受限 17 点搜索相对 Equal 改善量的 90.11\%；增加 12 个相对权重候选后，确认 FID 进一步降低 0.1388。五点搜索的逻辑探索评价量比 17 点集合少 70.59\%。这些结果量化了时间步专家合并中的尺度敏感性、聚合能量变化及特定候选路径上的性能---评价成本权衡。
+\par\vspace{1mm}
+\noindent{\heiti 关键词\quad}扩散模型；时间步专家；模型合并；任务向量；尺度校准；相对权重\par}
+\end{minipage}
+
+\vspace{\CjCAbstractAfterSkip}
+
+\input{sections/01_introduction.tex}
+\input{sections/02_problem_and_method.tex}
+\input{sections/03_scale_sensitivity.tex}
+\input{sections/04_expert_geometry.tex}
+\input{sections/05_hierarchical_search.tex}
+\input{sections/06_discussion_and_conclusion.tex}
+
+\clearpage
+\renewcommand{\refname}{参考文献}
+\bibliographystyle{gbt7714-numerical}
+\bibliography{references}
+
+\clearpage
+\appendix
+\section*{附录}
+\noindent 附录 A—D 补充说明采样协议、完整候选搜索、训练干预结果及实验数据来源。\par
+\vspace{2mm}
+\counterwithin{figure}{section}
+\counterwithin{table}{section}
+\renewcommand{\thefigure}{\Alph{section}\arabic{figure}}
+\renewcommand{\thetable}{\Alph{section}\arabic{table}}
+\input{appendices/appendix_a.tex}
+\input{appendices/appendix_b.tex}
+\input{appendices/appendix_c.tex}
+\input{appendices/appendix_d.tex}
+
+\end{document}

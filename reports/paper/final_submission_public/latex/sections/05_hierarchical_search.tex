@@ -1,0 +1,186 @@
+\section{分层合并的性能收益与评价成本}\label{ux5206ux5c42ux5408ux5e76ux7684ux6027ux80fdux6536ux76caux4e0eux8bc4ux4ef7ux6210ux672c}
+
+前两节确定了尺度响应及平均合并方向的几何性质。本节使用已有嵌套候选实验，考察先选择尺度、再扩展相对权重时所获得的阶段性收益。
+
+\subsection{从尺度校准到相对权重调整}\label{ux4eceux5c3aux5ea6ux6821ux51c6ux5230ux76f8ux5bf9ux6743ux91cdux8c03ux6574}
+
+一维尺度校准固定四专家的相对权重为等权，候选权重集合为 \[
+\mathcal W_{\mathrm{1D}}
+=\left\{\frac{s}{4}\boldsymbol{1}:
+s\in\{0,0.25,0.5,0.75,1\}\right\}.
+\] 第二阶段在五个尺度锚点组成的集合上扩展 12 个有向相对权重转移： \[
+\mathcal W_{\mathrm{transfer}}
+=\left\{0.125\boldsymbol{1}
++0.125(e_j-e_i):i\ne j,\quad i,j\in\{0,1,2,3\}\right\},
+\] 其中 \(i\) 为权重移出的专家，\(j\) 为接收权重的专家，\(e_i\) 为四维标准基向量。每个转移候选的系数总和为 0.5，且有一个专家的权重为零。17 点集合为 \[
+\mathcal W_{17}=\mathcal W_{\mathrm{1D}}\cup\mathcal W_{\mathrm{transfer}}.
+\] 因此，第二阶段的候选集合包含全部第一阶段候选，新增部分仅考察选定尺度下的相对权重调整。转移中心来自此前的尺度实验，17 点集合在本次评价前冻结。该嵌套设计用于分析特定扩展路径上的边际收益。
+
+\subsection{统一探索与确认协议}\label{ux7edfux4e00ux63a2ux7d22ux4e0eux786eux8ba4ux534fux8bae}
+
+两个候选集合使用相同的 VainF EMA 基座和四个 20K 时间步专家。探索阶段使用 P50 leading DDIM，每个候选生成 4,992 张图像，batch size 为 16，采用 seed 20261109 的 312 批共同噪声；分别按候选集合内最低 FID-4992 选择赢家。
+
+确认阶段生成 50,000 张图像，采用 seed 20261024 的共同确认噪声 bank。一维赢家复用此前严格匹配模型、采样协议及噪声条件的确认结果；受限多维赢家使用新增确认评价。FID-4992 与 FID-50K 对应筛选和确认两个阶段。
+
+\Needspace{16\baselineskip}
+\subsection{阶段性生成性能收益}\label{ux9636ux6bb5ux6027ux751fux6210ux6027ux80fdux6536ux76ca}
+
+\begin{longtable}[]{@{}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1429}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1905}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1429}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1905}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1429}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1905}}@{}}
+\caption{嵌套候选搜索的探索与确认结果。 两个赢家均采用 P50 leading DDIM 的 50K 确认评价。}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\centering
+搜索阶段
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+候选数
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+最佳探索候选
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+FID-4992
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+确认权重
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+FID-50K
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\centering
+搜索阶段
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+候选数
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+最佳探索候选
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+FID-4992
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+确认权重
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+FID-50K
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+全局尺度校准 & 5 & \(s=0.5\) & 10.2471079001 & {[}0.125, 0.125, 0.125, 0.125{]} & 5.4089827665 \\
+相对权重扩展 & 17（含前 5 点） & B3→B1 & 10.0848522864 & {[}0.125, 0.25, 0.125, 0{]} & 5.2701701240 \\
+\end{longtable}
+
+尺度校准和相对权重扩展均取得低于 Equal 的确认 FID。为分析不同合并操作的作用，将 Raw、Equal、尺度校准赢家与扩展搜索赢家组织为一条观测性能路径。Raw→Equal 反映采用训练完成的专家进行常规等权合并的收益；Equal→尺度校准反映沿同一方向改变合并位置的收益；尺度校准→相对权重扩展则反映保持系数总量为 0.5 时，新增相对权重候选所获得的边际收益。
+
+\Needspace{9\baselineskip}
+\begin{longtable}[]{@{}cccc@{}}
+\caption{从基座到分层合并端点的观测性能路径。 基于同一 VainF EMA 基座、四专家集合与 P50 协议的已有 FID-50K 结果整理。}\tabularnewline
+\toprule\noalign{}
+模型端点 & 全局尺度 & FID-50K & 相对于上一端点的 FID 改善 \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+模型端点 & 全局尺度 & FID-50K & 相对于上一端点的 FID 改善 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Raw & 0 & 7.0927834750 & --- \\
+Equal & 1.00 & 6.6731304057 & 0.4196530693 \\
+尺度校准赢家 & 0.50 & 5.4089827665 & 1.2641476392 \\
+相对权重扩展赢家 & 0.50 & 5.2701701240 & 0.1388126425 \\
+\end{longtable}
+
+令 \(F_E\)、\(F_S\) 与 \(F_W\) 分别为 Equal、尺度校准赢家与权重扩展赢家的确认 FID，则沿指定路径有
+
+\[
+\begin{aligned}
+\Delta_{\mathrm{scale}} &= F_E-F_S,\\
+\Delta_{\mathrm{relative}} &= F_S-F_W,\\
+\Delta_{\mathrm{total}} &= F_E-F_W
+=\Delta_{\mathrm{scale}}+\Delta_{\mathrm{relative}}.
+\end{aligned}
+\]
+
+实验中的三项改善量分别为 1.2641476392、0.1388126425 和 1.4029602817。因此，尺度阶段占相对 Equal 的观测改善量约 90.11\%，相对权重扩展阶段占约 9.89\%。这一结果表明，在当前候选集合内，尺度阶段已获得大部分观测收益，后续相对权重搜索仍有增量价值。该分解依赖指定的候选集合、选择路径与 Equal 参照点，因而用于解释本次分层搜索，而非对全局最优性能进行归因。
+
+\subsection{固定尺度下的相对权重响应}\label{ux56faux5b9aux5c3aux5ea6ux4e0bux7684ux76f8ux5bf9ux6743ux91cdux54cdux5e94}
+
+在 \(s=0.5\) 的等权端点上，12 个有向权重转移分别改变一对专家的相对贡献。定义转移候选相对等权端点的探索差值为
+
+\[
+\delta_{i\to j}=F_{4992}(w_{i\to j})-F_{4992}(0.125\boldsymbol{1}).
+\]
+
+差值为负表示该候选的探索 FID 低于等权尺度端点。根据附录 B 的完整候选记录计算表 9。
+
+\begin{longtable}[]{@{}ccccc@{}}
+\caption{固定尺度的有向权重转移响应。 数值由附录 B 的 FID-4992（六位小数）减去等权尺度端点的 FID-4992 得到。对角线不适用。}\tabularnewline
+\toprule\noalign{}
+移出专家 / 接收专家 & B0 & B1 & B2 & B3 \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+移出专家 / 接收专家 & B0 & B1 & B2 & B3 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+B0 & --- & -0.089195 & +0.052286 & +0.127018 \\
+B1 & +0.171907 & --- & +0.200620 & +0.347376 \\
+B2 & +0.003478 & -0.078692 & --- & +0.142597 \\
+B3 & -0.073843 & -0.162256 & -0.057242 & --- \\
+\end{longtable}
+
+12 个新增候选中，5 个降低探索 FID，7 个升高探索 FID。向 B1 转移权重的三个候选均低于等权端点；从 B1 移出权重的三个候选均高于等权端点；从 B3 移出权重的三个候选均低于等权端点。其中 B3→B1 为扩展集合的探索赢家，其 50K 确认 FID 为 5.2701701240。
+
+这一有向响应表揭示了尺度校准之后仍存在的相对权重优化空间，也表明不同转移方向的结果并不对称。这里每次转移的幅度为 0.125，且仅赢家进行了 FID-50K 确认，因此其余方向的排序作为探索阶段的候选诊断。系数总量保持不变并不意味着实际 L2 参数位移也完全相同。
+
+\begin{figure}
+\centering
+\includegraphics[width=1\linewidth,keepaspectratio]{../figures/coordinate_redraw_v1/fig_05_weight_candidates.pdf}
+\caption{一维尺度锚点与受限相对权重转移。 (a) 五个尺度候选的四专家权重；(b) 十二个有向权重转移的探索 FID。表 9 将相同探索结果表示为相对于等权尺度端点的差值。}\label{fig-5}
+\end{figure}
+
+\subsection{评价成本与分层合并选择}\label{ux8bc4ux4ef7ux6210ux672cux4e0eux5206ux5c42ux5408ux5e76ux9009ux62e9}
+
+每个探索候选的评价量为 4,992 张图像。对于包含 \(N\) 个候选的集合，逻辑探索图像量为 \(C_{\mathrm{exp}}=4,992N\)。若每个集合各确认一个赢家，则完整逻辑评价量为 \(C_{\mathrm{total}}=C_{\mathrm{exp}}+50,000\)。两种评价口径分别描述候选筛选与包含确认的整个评价过程。
+
+\begingroup
+\renewcommand{\arraystretch}{1.0}
+\begin{longtable}{@{}
+  >{\centering\arraybackslash}p{.22\dimexpr\linewidth-10\tabcolsep\relax}
+  >{\centering\arraybackslash}p{.09\dimexpr\linewidth-10\tabcolsep\relax}
+  >{\centering\arraybackslash}p{.14\dimexpr\linewidth-10\tabcolsep\relax}
+  >{\centering\arraybackslash}p{.14\dimexpr\linewidth-10\tabcolsep\relax}
+  >{\centering\arraybackslash}p{.15\dimexpr\linewidth-10\tabcolsep\relax}
+  >{\centering\arraybackslash}p{.26\dimexpr\linewidth-10\tabcolsep\relax}@{}}
+\caption{三种候选搜索与赢家确认安排的逻辑评价量。 探索阶段每个候选使用 4,992 张图像；表中不计专家训练及此前确定转移中心的成本。第三行是依据既有候选设计计算的逻辑安排，不代表新增实验。}\tabularnewline
+\toprule\noalign{}
+逻辑评价安排 & 候选数 & 探索图像量 & 确认图像量 & 完整逻辑评价量 & 确认结果 \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+逻辑评价安排 & 候选数 & 探索图像量 & 确认图像量 & 完整逻辑评价量 & 确认结果 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+仅完成五点尺度搜索并确认 & 5 & 24,960 & 50,000 & 74,960 & FID 5.4089827665 \\
+完整 17 点搜索，仅确认最终赢家 & 17 & 84,864 & 50,000 & 134,864 & FID 5.2701701240 \\
+两阶段分别确认各自赢家 & \makecell[c]{17\\（累计）} & 84,864 & 100,000 & 184,864 & 5.4089827665 → 5.2701701240 \\
+\end{longtable}
+\endgroup
+
+相比完整 17 点集合，五点集合的逻辑探索图像量减少 \(1-24,960/84,864\approx70.59\%\)；若两种安排各确认一个最终赢家，完整逻辑评价量减少 \(1-74,960/134,864\approx44.42\%\)。在嵌套路径的第二阶段，12 个新增候选需要 59,904 张探索图像，扩展赢家确认另需 50,000 张。若两个阶段的赢家都分别确认，累计评价量为 184,864 张。上述比例使用各自表列评价量作为分母，不代表运行时间、FLOPs 或 GPU 加速倍数。
+
+\begin{figure}
+\centering
+\includegraphics[width=1\linewidth,keepaspectratio]{../figures/coordinate_redraw_v1/fig_06_search_tradeoff.pdf}
+\caption{生成质量与探索评价量。 横轴为逻辑探索图像量，纵轴为确认 FID-50K；两个离散策略点分别表示五点尺度校准和 17 点受限扩展搜索，水平参考线标示 Equal 基线。}\label{fig-6}
+\end{figure}
+
+本次历史评价实际复用了四个尺度候选的 19,968 张探索图像及一维赢家的 50K 确认记录。新增评价包括一个尺度候选和 12 个转移候选，共 64,896 张探索图像，以及扩展赢家的 50K 确认。表 10 采用完整候选集合的逻辑口径，便于在不依赖历史缓存的条件下比较搜索安排自身的评价规模。运行时记录与异常见附录 B。
+
+结合性能收益与评价量，本实验给出一种分层合并的选择思路：评价预算有限时，先沿等权合并方向考察尺度；若仍有预算并需要进一步改善生成质量，可在选定尺度下扩展相对权重候选。该思路的依据是本次嵌套搜索中观测到的阶段性收益，而不是同预算搜索算法之间的优劣排序。实际应用中的候选集合、停止位置及确认安排仍需结合评价预算确定。

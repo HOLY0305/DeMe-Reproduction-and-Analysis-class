@@ -1,0 +1,269 @@
+{
+  "status": "completed",
+  "selection_rule": "lowest 5K FID among 12 one-way 0.25 transfers; compare against existing equal anchor",
+  "candidate_seed": 20261023,
+  "candidate_samples": 5000,
+  "confirmation_seed": 20261024,
+  "confirmation_samples": 50000,
+  "baseline_equal_weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "baseline_equal_fid_50k": 10.487937435648973,
+  "reference_stats": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/reference/cifar10_train_pytorch_fid_v030.npz",
+  "candidate_results": [
+    {
+      "status": "completed",
+      "phase": "fine_equal_anchor_transfer_0.25",
+      "candidate_id": "fine_transfer_b0_to_b1",
+      "weights": [
+        0.0,
+        0.5,
+        0.25,
+        0.25
+      ],
+      "weights_sum": 1.0,
+      "samples": 5000,
+      "ddim_steps": 50,
+      "seed": 20261023,
+      "fid_5k": 15.003559006941884,
+      "elapsed_seconds": 759.2352139949799,
+      "merged_weights": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b0_to_b1/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "65889fe89074a986757ad77f2307bf26b6fc383b1b5019c9bf0616886ffea738",
+      "samples_dir": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b0_to_b1/samples_5k"
+    },
+    {
+      "status": "completed",
+      "phase": "fine_equal_anchor_transfer_0.25",
+      "candidate_id": "fine_transfer_b0_to_b2",
+      "weights": [
+        0.0,
+        0.25,
+        0.5,
+        0.25
+      ],
+      "weights_sum": 1.0,
+      "samples": 5000,
+      "ddim_steps": 50,
+      "seed": 20261023,
+      "fid_5k": 15.045755662282602,
+      "elapsed_seconds": 751.2263133525848,
+      "merged_weights": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b0_to_b2/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "f109ecce5515941b7c30df8c3e7171417264020d1fe769b2c7f0189aac1284b7",
+      "samples_dir": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b0_to_b2/samples_5k"
+    },
+    {
+      "status": "completed",
+      "phase": "fine_equal_anchor_transfer_0.25",
+      "candidate_id": "fine_transfer_b0_to_b3",
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.5
+      ],
+      "weights_sum": 1.0,
+      "samples": 5000,
+      "ddim_steps": 50,
+      "seed": 20261023,
+      "fid_5k": 15.035634087142626,
+      "elapsed_seconds": 12.203773260116577,
+      "merged_weights": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b0_to_b3/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "609e466263b983569d7bc34d6471b4e9e08ad4c643bb5cf80b88a4e6ab908ad6",
+      "samples_dir": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b0_to_b3/samples_5k"
+    },
+    {
+      "status": "completed",
+      "phase": "fine_equal_anchor_transfer_0.25",
+      "candidate_id": "fine_transfer_b1_to_b0",
+      "weights": [
+        0.5,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "weights_sum": 1.0,
+      "samples": 5000,
+      "ddim_steps": 50,
+      "seed": 20261023,
+      "fid_5k": 15.154467130652222,
+      "elapsed_seconds": 741.9514997005463,
+      "merged_weights": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b1_to_b0/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "2161652ab005e32f79fed7476258450e268c1269ce660f893c242141725ee97e",
+      "samples_dir": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b1_to_b0/samples_5k"
+    },
+    {
+      "status": "completed",
+      "phase": "fine_equal_anchor_transfer_0.25",
+      "candidate_id": "fine_transfer_b1_to_b2",
+      "weights": [
+        0.25,
+        0.0,
+        0.5,
+        0.25
+      ],
+      "weights_sum": 1.0,
+      "samples": 5000,
+      "ddim_steps": 50,
+      "seed": 20261023,
+      "fid_5k": 15.101997549681016,
+      "elapsed_seconds": 754.9079883098602,
+      "merged_weights": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b1_to_b2/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "ad117410a19ee28454ad17c65f3964decf5e2ae7db74a05b20254a110ee7d5e2",
+      "samples_dir": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b1_to_b2/samples_5k"
+    },
+    {
+      "status": "completed",
+      "phase": "fine_equal_anchor_transfer_0.25",
+      "candidate_id": "fine_transfer_b1_to_b3",
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.5
+      ],
+      "weights_sum": 1.0,
+      "samples": 5000,
+      "ddim_steps": 50,
+      "seed": 20261023,
+      "fid_5k": 15.087479854613605,
+      "elapsed_seconds": 756.2364060878754,
+      "merged_weights": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b1_to_b3/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "e70efa4ab5d70b1e9bbb6d9d57dde52c42e6ecd4c156e82781a385ae5cb549a1",
+      "samples_dir": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b1_to_b3/samples_5k"
+    },
+    {
+      "status": "completed",
+      "phase": "fine_equal_anchor_transfer_0.25",
+      "candidate_id": "fine_transfer_b2_to_b0",
+      "weights": [
+        0.5,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "weights_sum": 1.0,
+      "samples": 5000,
+      "ddim_steps": 50,
+      "seed": 20261023,
+      "fid_5k": 15.232278829036318,
+      "elapsed_seconds": 759.6017246246338,
+      "merged_weights": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b2_to_b0/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "d7054e3ea897813bba4a25853f9e50af4f0ab86fe19f8cc19d6c141f893d6cc8",
+      "samples_dir": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b2_to_b0/samples_5k"
+    },
+    {
+      "status": "completed",
+      "phase": "fine_equal_anchor_transfer_0.25",
+      "candidate_id": "fine_transfer_b2_to_b1",
+      "weights": [
+        0.25,
+        0.5,
+        0.0,
+        0.25
+      ],
+      "weights_sum": 1.0,
+      "samples": 5000,
+      "ddim_steps": 50,
+      "seed": 20261023,
+      "fid_5k": 15.163032161756234,
+      "elapsed_seconds": 776.1548447608948,
+      "merged_weights": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b2_to_b1/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "9620c81e51289b622463cd32a233f95407d3e4bab17745d83ee973e2c2ecfc71",
+      "samples_dir": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b2_to_b1/samples_5k"
+    },
+    {
+      "status": "completed",
+      "phase": "fine_equal_anchor_transfer_0.25",
+      "candidate_id": "fine_transfer_b2_to_b3",
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.5
+      ],
+      "weights_sum": 1.0,
+      "samples": 5000,
+      "ddim_steps": 50,
+      "seed": 20261023,
+      "fid_5k": 15.171996489650269,
+      "elapsed_seconds": 772.3268623352051,
+      "merged_weights": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b2_to_b3/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "aae990096bee2dc24f97621b42fbe8af3545cf1d449a797b69f5f5e9d92bfe83",
+      "samples_dir": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b2_to_b3/samples_5k"
+    },
+    {
+      "status": "completed",
+      "phase": "fine_equal_anchor_transfer_0.25",
+      "candidate_id": "fine_transfer_b3_to_b0",
+      "weights": [
+        0.5,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "weights_sum": 1.0,
+      "samples": 5000,
+      "ddim_steps": 50,
+      "seed": 20261023,
+      "fid_5k": 15.235665569246464,
+      "elapsed_seconds": 754.598685503006,
+      "merged_weights": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b3_to_b0/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "44ebe88bd21d227462f6a12e47ffe4eccd7e4a3e231fa581c738950b64604eae",
+      "samples_dir": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b3_to_b0/samples_5k"
+    },
+    {
+      "status": "completed",
+      "phase": "fine_equal_anchor_transfer_0.25",
+      "candidate_id": "fine_transfer_b3_to_b1",
+      "weights": [
+        0.25,
+        0.5,
+        0.25,
+        0.0
+      ],
+      "weights_sum": 1.0,
+      "samples": 5000,
+      "ddim_steps": 50,
+      "seed": 20261023,
+      "fid_5k": 15.116095416678547,
+      "elapsed_seconds": 745.945729970932,
+      "merged_weights": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b3_to_b1/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "4aa17f75aaa119ef6d7ac4f7f0907946b3cd9894b290d10bc66eda81cf328068",
+      "samples_dir": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b3_to_b1/samples_5k"
+    },
+    {
+      "status": "completed",
+      "phase": "fine_equal_anchor_transfer_0.25",
+      "candidate_id": "fine_transfer_b3_to_b2",
+      "weights": [
+        0.25,
+        0.25,
+        0.5,
+        0.0
+      ],
+      "weights_sum": 1.0,
+      "samples": 5000,
+      "ddim_steps": 50,
+      "seed": 20261023,
+      "fid_5k": 15.16759709914595,
+      "elapsed_seconds": 760.9321854114532,
+      "merged_weights": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b3_to_b2/merge/diffusion_pytorch_model.bin",
+      "merged_sha256": "7e73c9aacc3bcb4a290a0d9504dc8772bdfd0ab006d0efeeca2f68381c311166",
+      "samples_dir": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/evaluation/search/fine_transfer_b3_to_b2/samples_5k"
+    }
+  ],
+  "selected_candidate_id": "fine_transfer_b0_to_b1",
+  "selected_weights": [
+    0.0,
+    0.5,
+    0.25,
+    0.25
+  ],
+  "selected_fid_5k": 15.003559006941884,
+  "equal_anchor_fid_5k": 14.99459035392556,
+  "fid_5k_delta_vs_equal": 0.008968653016324879,
+  "confirmation": "not_run_no_5k_improvement_over_equal_anchor"
+}

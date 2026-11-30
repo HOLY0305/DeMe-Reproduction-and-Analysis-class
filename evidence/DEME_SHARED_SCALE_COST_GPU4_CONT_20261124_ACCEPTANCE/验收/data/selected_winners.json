@@ -1,0 +1,25 @@
+{
+  "status": "SCREEN_WINNERS_LOCKED",
+  "selection_rule": "minimum P50/4,992 FID within each frozen strategy; ties broken by candidate_order",
+  "one_dimensional": {
+    "candidate_id": "scale_s0.5",
+    "weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "exploration_fid": 10.24710790005173
+  },
+  "multidimensional": {
+    "candidate_id": "transfer_b3_to_b1",
+    "weights": [
+      0.125,
+      0.25,
+      0.125,
+      0.0
+    ],
+    "exploration_fid": 10.084852286433431
+  },
+  "same_candidate": false
+}

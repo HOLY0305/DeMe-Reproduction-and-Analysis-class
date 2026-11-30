@@ -1,0 +1,14 @@
+{
+  "scale_s0.25": {
+    "reference_path": "/raid/researcher/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/merges/scale_s0p25/diffusion_pytorch_model.bin",
+    "reference_sha256": "9aa7796b01fc006e510923cb0d47e54a9b545657041c17ff2a0a4e33c975bd8b",
+    "comparison": {
+      "same_keys": true,
+      "tensor_count": 337,
+      "max_abs_error": 0.0,
+      "non_bitwise_equal_tensor_count": 0,
+      "first_unequal_keys": [],
+      "bitwise_equal": true
+    }
+  }
+}

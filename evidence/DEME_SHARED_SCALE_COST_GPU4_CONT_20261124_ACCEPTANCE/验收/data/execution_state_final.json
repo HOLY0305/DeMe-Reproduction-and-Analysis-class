@@ -1,0 +1,46 @@
+{
+  "status": "COMPLETE",
+  "stage": "DELIVERABLES_READY_FOR_FINAL_PACKAGING",
+  "plan_sha256": "e68a8d1931d7c06a6f1be28c2a79eb9f4778441fc25598b4ea4016e95fd33f8b",
+  "completed_merges": [
+    "scale_s0.25",
+    "transfer_b0_to_b1",
+    "transfer_b0_to_b2",
+    "transfer_b0_to_b3",
+    "transfer_b1_to_b0",
+    "transfer_b1_to_b2",
+    "transfer_b1_to_b3",
+    "transfer_b2_to_b0",
+    "transfer_b2_to_b1",
+    "transfer_b2_to_b3",
+    "transfer_b3_to_b0",
+    "transfer_b3_to_b1",
+    "transfer_b3_to_b2"
+  ],
+  "completed_explorations": [
+    "scale_s0.25",
+    "transfer_b0_to_b1",
+    "transfer_b0_to_b2",
+    "transfer_b0_to_b3",
+    "transfer_b1_to_b0",
+    "transfer_b1_to_b2",
+    "transfer_b1_to_b3",
+    "transfer_b2_to_b0",
+    "transfer_b2_to_b1",
+    "transfer_b2_to_b3",
+    "transfer_b3_to_b0",
+    "transfer_b3_to_b1",
+    "transfer_b3_to_b2"
+  ],
+  "completed_confirmations": [
+    "transfer_b3_to_b1"
+  ],
+  "started_local": "2026-11-24T19:37:14+0800",
+  "updated_local": "2026-11-25T19:38:55+0800",
+  "finished_local": "2026-11-25T19:38:55+0800",
+  "exploration_candidates_complete": 17,
+  "new_exploration_candidates_this_round": 13,
+  "new_exploration_images": 64896,
+  "confirmations_complete": 2,
+  "new_confirmation_images": 50000
+}

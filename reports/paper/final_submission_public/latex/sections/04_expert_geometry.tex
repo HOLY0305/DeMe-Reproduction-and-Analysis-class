@@ -1,0 +1,169 @@
+\section{专家更新的聚合几何}\label{ux4e13ux5bb6ux66f4ux65b0ux7684ux805aux5408ux51e0ux4f55}
+
+第 3 节通过固定相对权重的实验确认了尺度的独立作用。本节进一步刻画这条等权合并路径在参数空间中的方向结构，关注 VainF EMA 四个 20K 专家各自的更新如何聚合为平均任务向量。
+
+\subsection{Gram 矩阵与参数空间主方向}\label{gram-ux77e9ux9635ux4e0eux53c2ux6570ux7a7aux95f4ux4e3bux65b9ux5411}
+
+将四个任务向量组成矩阵 \[
+T=[\tau_0,\tau_1,\tau_2,\tau_3]\in\mathbb{R}^{D\times4},
+\qquad G=T^\top T.
+\] 对 \(G\) 作特征分解。令 \(q_k\) 为四维专家系数空间中的单位特征向量， \[
+Gq_k=\lambda_kq_k,\qquad \|q_k\|_2=1.
+\] 当 \(\lambda_k>0\) 时，对应的高维参数空间单位方向为 \[
+u_k=\frac{Tq_k}{\sqrt{\lambda_k}}.
+\] 因此，\(q_k\) 描述专家系数空间中的组合，\(u_k\) 表示该组合在模型参数空间中的方向。平均任务向量为 \[
+d=\frac14T\boldsymbol{1}.
+\] 第一主方向占四个任务向量总更新能量的比例定义为 \[
+\rho_1=\frac{\lambda_1}{\operatorname{tr}(G)}.
+\] 本分析采用未中心化 Gram 矩阵；特征值比例表示四个任务向量的总更新能量分解，不是中心化 PCA 的方差解释率。
+
+特征向量整体符号任意。以下将 \(q_1\) 的符号选为使四个专家在第一参数空间方向上的投影为正；投影同号表示四个更新在该方向上的方向一致性。对任一专家， \[
+\tau_i^\top u_1=\sqrt{\lambda_1}q_{1,i}.
+\] 记第一方向的正交投影算子为 \(P_1=u_1u_1^\top\)，则平均任务向量在第一方向上的平方范数比例为 \[
+\frac{\|P_1d\|_2^2}{\|d\|_2^2}
+=\cos^2(d,u_1).
+\]
+
+\subsection{专家集合的多方向结构与平均更新的集中性}\label{ux4e13ux5bb6ux96c6ux5408ux7684ux591aux65b9ux5411ux7ed3ux6784ux4e0eux5e73ux5747ux66f4ux65b0ux7684ux96c6ux4e2dux6027}
+
+四个任务向量的 Gram 特征值依次为 9369.6194、4161.1179、3343.3744 和 1724.4385；第一特征值占总更新能量的 50.3782\%。第一系数空间特征向量取正向符号后为 \[
+q_1=[0.40860036,0.46108401,0.55564878,0.55830253]^\top.
+\] 四专家在参数空间第一主方向上的投影分别为 39.5512、44.6315、53.7850 和 54.0419。平均任务向量范数为 48.1740，与 \(u_1\) 的余弦相似度为 0.99643677，其自身平方范数的约 99.29\% 位于第一主方向。
+
+为解释专家集合的一半总能量如何对应于高度集中的平均更新，令单位等权系数方向 \[
+e=\frac12\boldsymbol{1},\qquad \|e\|_2=1.
+\] 于是 \(d=\frac12Te\)。利用 \(T\) 的 Gram 特征分解及 \(u_k=Tq_k/\sqrt{\lambda_k}\)，可将平均任务向量写为 \[
+d=\frac12\sum_{k=1}^{4}\sqrt{\lambda_k}(q_k^\top e)u_k,
+\qquad
+\|d\|_2^2=\frac14\sum_{k=1}^{4}\lambda_k(q_k^\top e)^2.
+\] 因此，平均向量落在第一参数空间主方向上的能量比例为 \[
+\frac{\|P_1d\|_2^2}{\|d\|_2^2}
+=
+\frac{\lambda_1(q_1^\top e)^2}
+{\sum_{k=1}^{4}\lambda_k(q_k^\top e)^2}.
+\] 第一主方向在平均向量中的集中程度由两部分共同决定：第一特征值所代表的参数空间能量，以及等权系数方向与相应 Gram 特征向量的对齐程度。由已有 \(q_1\) 得 \(q_1^\top e=0.99181784\)，故 \((q_1^\top e)^2=98.3703\%\)。这是四维专家系数空间中的平方对齐度；它与平均向量自身能量中第一参数空间方向占 99.2886\% 的比例使用不同分母。系数空间的高度对齐，加上其余系数方向在谱展开中的加权贡献较小，解释了等权平均更新的方向集中性。
+
+进一步比较平均单专家能量与平均向量能量。定义 \[
+E_{\mathrm{expert}}=\frac14\sum_{i=0}^{3}\|\tau_i\|_2^2
+=\frac14\operatorname{tr}(G),\qquad
+E_{\mathrm{mean}}=\|d\|_2^2.
+\] 令 \(P_1=u_1u_1^\top\)，则第一方向及其正交补空间中的专家平均能量分别为 \[
+E_{\mathrm{expert},\parallel}=\frac14\sum_i\|P_1\tau_i\|_2^2
+=\frac{\lambda_1}{4},\qquad
+E_{\mathrm{expert},\perp}=\frac{\operatorname{tr}(G)-\lambda_1}{4}.
+\] 平均向量在两个子空间的能量为 \[
+E_{\mathrm{mean},\parallel}=\|P_1d\|_2^2,\qquad
+E_{\mathrm{mean},\perp}=\|(I-P_1)d\|_2^2.
+\] 由谱展开可得 \[
+E_{\mathrm{mean},\parallel}=\|P_1d\|_2^2
+=\frac{\lambda_1}{4}(q_1^\top e)^2,
+\qquad
+E_{\mathrm{mean},\perp}=\frac14\sum_{k=2}^{4}\lambda_k(q_k^\top e)^2.
+\] 定义各子空间的聚合能量保留比例 \[
+R_{\parallel}=\frac{E_{\mathrm{mean},\parallel}}{E_{\mathrm{expert},\parallel}},
+\qquad
+R_{\perp}=\frac{E_{\mathrm{mean},\perp}}{E_{\mathrm{expert},\perp}}.
+\] 代入 \(E_{\mathrm{expert},\parallel}=\lambda_1/4\) 可得 \[
+R_{\parallel}=(q_1^\top e)^2.
+\]
+
+\begin{longtable}[]{@{}
+  >{\centering\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3000}}
+  >{\centering\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.4000}}
+  >{\centering\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3000}}@{}}
+\caption{时间步专家的全参数更新几何。 分析覆盖 337 个可合并 float32 张量，共 36,237,827 个元素；特征值比例按未中心化 Gram 总能量计算。}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\centering
+诊断量
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+数值
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+定义
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\centering
+诊断量
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+数值
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+定义
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Gram 第一特征值 & 9369.6194 & \(\lambda_1\) \\
+第一方向更新能量比例 & 50.3782\% & \(\lambda_1/\operatorname{tr}(G)\) \\
+平均任务向量范数 & 48.1740 & \(\|d\|_2\) \\
+平均更新与第一方向余弦 & 0.99643677 & \(\cos(d,u_1)\) \\
+平均更新第一方向平方投影比例 & 约 99.29\% & \(\|P_1d\|_2^2/\|d\|_2^2\) \\
+正交残差平方范数比例 & 约 0.71\% & \(1-\|P_1d\|_2^2/\|d\|_2^2\) \\
+四专家在第一方向上的投影 & 39.5512, 44.6315, 53.7850, 54.0419 & \(\tau_i^\top u_1\) \\
+\end{longtable}
+
+\begin{longtable}[]{@{}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2000}}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2667}}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2667}}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2667}}@{}}
+\caption{专家集合与等权平均向量的子空间能量比较。 专家平均能量为四个任务向量平方范数的算术平均；平均向量能量为 \(d\) 的平方范数。子空间保留比例以相应子空间的专家平均能量为分母。}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\centering
+能量分量
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+专家平均平方范数能量
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+平均任务向量平方范数能量
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+聚合能量保留比例
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\centering
+能量分量
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+专家平均平方范数能量
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+平均任务向量平方范数能量
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+聚合能量保留比例
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+第一主方向 & 2342.4048 & 2304.2298 & 98.3703\% \\
+正交补空间 & 2307.2327 & 16.5092 & 0.7155\% \\
+总体 & 4649.6376 & 2320.7390 & 49.9123\% \\
+\end{longtable}
+
+表 6 显示，专家集合在第一主方向和正交补空间中各自包含相近的平均能量；等权聚合保留了第一方向能量的 98.37\%，而正交补空间净能量约为专家平均正交能量的 0.72\%。因此，99.29\% 表示平均向量自身能量的方向构成，98.37\% 与 0.72\% 则表示相对于专家集合对应子空间能量的聚合保留比例。正交方向的小净贡献描述向量平均后的能量变化，不表示相关任务信息被消除或其作用有害。
+
+四个任务向量范数分别为 B0 70.6387、B1 68.0036、B2 66.8446、B3 67.2015；六组两两余弦均为正，范围为 0.238044--0.616059。Gram 矩阵的全部元素为正，因而可依 Perron--Frobenius 性质将第一系数特征向量取为正分量，四个同号投影与该矩阵结构相符。该符号性质说明存在共同投影方向，不构成关于生成质量变化的机制证据。平均任务向量范数低于四个单独专家向量范数。
+
+\begin{figure}
+\centering
+\includegraphics[width=1\linewidth,keepaspectratio]{../figures/coordinate_redraw_v1/fig_04_expert_geometry.pdf}
+\caption{专家任务向量几何摘要。 图中显示任务向量范数、两两余弦及平均更新位移；表 5 报告 Gram 方向统计，表 6 汇总等权聚合前后的子空间能量。}\label{fig-4}
+\end{figure}
+
+\subsection{逐层矩阵谱摘要}\label{ux9010ux5c42ux77e9ux9635ux8c31ux6458ux8981}
+
+对照全参数 Gram 分解，逐层分析覆盖官方 TaskVector 可合并状态中的 48 个二维张量，对每个矩阵执行完整 float64 奇异值分解。机器可读结果明确定义的跨专家秩一对齐指标为：对同名矩阵的六个专家对分别计算左右首奇异向量绝对余弦的乘积，再取六对均值；随后按模块组报告该指标。Down、Mid、Up 和 Other 组的汇总值依次为 0.0675、0.0967、0.1083 和 0.0519。
+
+本研究的逐层结果限于上述跨专家秩一向量对齐指标。该指标描述同名矩阵领先左右奇异向量在专家间的对齐，不等同于矩阵有效秩，也不直接度量网络功能；它与全参数 Gram 方向属于不同层次的几何量。因此，本文不报告现有机器可读结果无法明确支持的矩阵有效秩或首奇异值能量集中度。
+
+\subsection{聚合方向与尺度路径}\label{ux805aux5408ux65b9ux5411ux4e0eux5c3aux5ea6ux8defux5f84}
+
+由第 2.2 节可知，固定等权相对权重后的合并路径为 \(\theta(s)=\theta_0+sd\)。记 \(d_{\parallel}=P_1d\)、\(d_{\perp}=(I-P_1)d\)，则
+
+\[
+\theta(s)=\theta_0+s d_{\parallel}+s d_{\perp}.
+\]
+
+表 6 显示，平均向量自身平方范数的 99.29\% 位于第一主方向，而其在正交补空间中保留的净能量约为专家平均正交能量的 0.72\%。因此，尺度变化主要沿高度集中的等权平均更新方向调整参数位置，为第 3.2 节观察到的尺度响应提供几何背景；专家相对权重带来的额外收益则由第 5 章的候选评价量化。
+
+全参数 Gram 分解描述专家任务向量之间的全局方向关系，逐层秩一对齐指标描述同名矩阵首奇异向量的跨专家对齐，二者刻画不同层次的参数结构。

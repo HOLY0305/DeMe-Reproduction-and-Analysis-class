@@ -51,7 +51,9 @@ samples_50k/
 /audit/curated_file_registry.csv
 
 # Generated deliverables, not source material
-/reports/paper/
+/reports/paper/*
+!/reports/paper/final_submission_public/
+!/reports/paper/final_submission_public/**
 /reports/slides/
 
 # Public repository: upstream source snapshots are not relicensed by this project.

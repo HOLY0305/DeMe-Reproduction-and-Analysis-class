@@ -1,0 +1,73 @@
+\section{17 点候选集合及搜索记录}\label{ux70b9ux5019ux9009ux96c6ux5408ux53caux641cux7d22ux8bb0ux5f55}
+
+表 B1 列出受限多维集合内全部五个尺度锚点和十二个权重转移候选的 FID-4992。尺度候选与 12 个转移候选共同构成嵌套的 17 点集合。候选顺序用于识别实验配置，不代表连续参数路径。
+
+\begin{longtable}[]{@{}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2308}}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2308}}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3077}}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2308}}@{}}
+\caption{受限多维集合的候选权重及探索 FID。 五点一维集合全部包含于本表；其中 \(s=0.5\) 为一维探索赢家，FID-4992 为 10.2471079001。}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\centering
+候选
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+\([w_0,w_1,w_2,w_3]\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+FID-4992
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+记录
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\centering
+候选
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+\([w_0,w_1,w_2,w_3]\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+FID-4992
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+记录
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(s=0\) & {[}0, 0, 0, 0{]} & 11.937587 & 复用 \\
+\(s=0.25\) & {[}0.0625, 0.0625, 0.0625, 0.0625{]} & 10.645058 & 新增 \\
+\(s=0.5\) & {[}0.125, 0.125, 0.125, 0.125{]} & 10.247108 & 复用 \\
+\(s=0.75\) & {[}0.1875, 0.1875, 0.1875, 0.1875{]} & 10.583609 & 复用 \\
+\(s=1\) & {[}0.25, 0.25, 0.25, 0.25{]} & 11.648460 & 复用 \\
+B0→B1 & {[}0, 0.25, 0.125, 0.125{]} & 10.157913 & 新增 \\
+B0→B2 & {[}0, 0.125, 0.25, 0.125{]} & 10.299394 & 新增 \\
+B0→B3 & {[}0, 0.125, 0.125, 0.25{]} & 10.374126 & 新增 \\
+B1→B0 & {[}0.25, 0, 0.125, 0.125{]} & 10.419015 & 新增 \\
+B1→B2 & {[}0.125, 0, 0.25, 0.125{]} & 10.447728 & 新增 \\
+B1→B3 & {[}0.125, 0, 0.125, 0.25{]} & 10.594484 & 新增 \\
+B2→B0 & {[}0.25, 0.125, 0, 0.125{]} & 10.250586 & 新增 \\
+B2→B1 & {[}0.125, 0.25, 0, 0.125{]} & 10.168416 & 新增 \\
+B2→B3 & {[}0.125, 0.125, 0, 0.25{]} & 10.389705 & 新增 \\
+B3→B0 & {[}0.25, 0.125, 0.125, 0{]} & 10.173265 & 新增 \\
+\textbf{B3→B1（赢家）} & \textbf{{[}0.125, 0.25, 0.125, 0{]}} & \textbf{10.084852} & \textbf{新增；50K 确认} \\
+B3→B2 & {[}0.125, 0.125, 0.25, 0{]} & 10.189866 & 新增 \\
+\end{longtable}
+
+一维逻辑探索量为 \(5\times4,992=24,960\) 张图像；17 点集合为 \(17\times4,992=84,864\) 张。四个尺度候选（19,968 张）复用匹配记录；原搜索实验新增 13 个候选，共 64,896 张探索图像。一维赢家的 50K 确认复用严格匹配的既有评价，受限多维赢家另新增 50,000 张确认图像。确认评价量与探索评价量分开统计。
+
+\subsection{生成与评价耗时}\label{ux751fux6210ux4e0eux8bc4ux4ef7ux8017ux65f6}
+
+完整候选实际计时见 results.csv。下表列出两个计时异常候选；评价耗时包括图像生成与 FID 计算。
+
+\begin{longtable}[]{@{}ccc@{}}
+\toprule\noalign{}
+候选 & 图像生成时间（秒） & 总评价时间（秒） \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+B0→B3 & 63160.147 & 63171.705 \\
+B2→B0 & 4432.854 & 4444.119 \\
+\end{longtable}
+
+这些为对应运行记录中的时间字段，不是 GPU SM-active 时间。候选评价量仍以逻辑候选数、探索图像量及确认图像量为主，不据异常运行时间估计标准化速度提升。

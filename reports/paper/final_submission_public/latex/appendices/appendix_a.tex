@@ -1,0 +1,42 @@
+\section{P100 采样索引与同噪声样本}\label{p100-ux91c7ux6837ux7d22ux5f15ux4e0eux540cux566aux58f0ux6837ux672c}
+
+旧版本地 P100 采样实现中，9 个端点的前序索引与采样时间表下一项相差 1。corrected 实现在非终止步采用下一采样时间步，终步使用 final\_alpha\_cumprod；全部转移均符合修正协议。完整采样协议及修正证据见采样一致性诊断记录。
+
+\begin{longtable}[]{@{}
+  >{\centering\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\centering\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\centering\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\centering
+当前时间步 \(t\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+legacy \(t_{\mathrm{prev}}\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+corrected \(t_{\mathrm{prev}}\)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+949 & 939 & 938 \\
+838 & 828 & 827 \\
+727 & 717 & 716 \\
+616 & 606 & 605 \\
+505 & 495 & 494 \\
+394 & 384 & 383 \\
+283 & 273 & 272 \\
+172 & 162 & 161 \\
+61 & 51 & 50 \\
+\end{longtable}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=1\linewidth,keepaspectratio]{../figures/coordinate_redraw_v1/fig_a1_base_protocol.pdf}
+\caption{基座与采样协议对照。 P100 legacy 和 corrected 结果分别标示。}\label{fig-a1}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=1\linewidth,keepaspectratio]{../figures/fig_a2_same_noise_samples.png}
+\caption{同噪声生成样本（32×32 原始分辨率）。每个噪声编号对应跨模型配对输出；同一编号下的 Raw、Equal 与尺度校准模型共享初始噪声。}\label{fig-a2}
+\end{figure}

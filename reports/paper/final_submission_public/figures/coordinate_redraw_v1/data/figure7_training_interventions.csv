@@ -1,0 +1,8 @@
+﻿panel,method,delta_vs_equal,ci_low,ci_high,scope,source,delta_at_s05
+MA-BA online,固定倾斜,0.01732,-0.00563,0.040679,1000-resample paired image-index bootstrap; fixed models,data/stages/ma_ba/common_seed_20261031/arms/allocation_comparison.json; docs/experiments/03_ma_ba/early_budget_allocation.md,
+MA-BA online,局部损失,0.106274,0.069813,0.142374,1000-resample paired image-index bootstrap; fixed models,data/stages/ma_ba/common_seed_20261031/arms/allocation_comparison.json; docs/experiments/03_ma_ba/early_budget_allocation.md,
+MA-BA online,合并效用,0.068193,0.001587,0.127454,1000-resample paired image-index bootstrap; fixed models,data/stages/ma_ba/common_seed_20261031/arms/allocation_comparison.json; docs/experiments/03_ma_ba/early_budget_allocation.md,
+Pooled,P50 corrected protocol,1.358816076867999,,,single training trajectory; FID-50K,docs/experiments/04_pooled/P12_fid.md,
+Pooled,P100 corrected protocol,1.3539141040499993,,,single training trajectory; FID-50K,docs/experiments/04_pooled/P12_fid.md,
+same-scale,L2-SP,0.285638,,,VainF EMA; P50; N=50000,docs/experiments/05_l2sp/P13_fid.md; docs/experiments/06_minsnr/P15_fid.md,0.43115
+same-scale,Min-SNR-5,0.208248,,,VainF EMA; P50; N=50000,docs/experiments/05_l2sp/P13_fid.md; docs/experiments/06_minsnr/P15_fid.md,0.087328

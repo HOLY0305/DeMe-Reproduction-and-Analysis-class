@@ -1,0 +1,510 @@
+{
+  "task": "P20 supplemental E1 shared-update mechanism and spectral diagnostic",
+  "computed_utc_note": "system date supplied by execution context: 2026-11-24; exact wall clock not recorded by this script",
+  "compute": {
+    "device": "CPU",
+    "torch_version": "2.0.0+cu118",
+    "numpy_version": "1.26.3",
+    "torch_num_threads": 4
+  },
+  "identity": {
+    "base_path": "/raid/researcher/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/merge_models/ema_scale_0p0/diffusion_pytorch_model.bin",
+    "base_sha256": "5635cf0eab796daae3245cad78598f8539a23a99896abb20b87f3d9db55ef1bb",
+    "p10_translated_base_path": "/raid/researcher/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/assets/ema_converted_base/diffusion_pytorch_model.bin",
+    "p10_translated_base_sha256": "7adac83c6f929ecd59d05fed1c597cc3e655d13962c336299f9e3342267a5dd9",
+    "p10_base_tensor_values_preserved_exactly": true,
+    "identity_projection_keys_added_by_official_add_adapters": [
+      "adapter_list.0.weight",
+      "adapter_list.1.weight",
+      "adapter_list.2.weight",
+      "adapter_list.3.weight",
+      "adapter_list.4.weight",
+      "adapter_list.5.weight",
+      "adapter_list.6.weight",
+      "adapter_list.7.weight",
+      "adapter_list.8.weight"
+    ],
+    "identity_projection_max_abs_error": 0.0,
+    "expert_paths": [
+      "/raid/researcher/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_00/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "/raid/researcher/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_01/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "/raid/researcher/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_02/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "/raid/researcher/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/branch_03/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin"
+    ],
+    "sha256": {
+      "base": "5635cf0eab796daae3245cad78598f8539a23a99896abb20b87f3d9db55ef1bb",
+      "experts": [
+        "80a563ec6f3d8cfb7746b87acbe7ddbc2562396af324dd7929d5213c32d4c0b5",
+        "ab8671905adb797d91cae373296444367559a7ba69013fe52907d7e049ad635d",
+        "5490ac591e1cae49cd56cd1675a78e193cb52c58424874521548db2aaca4716e",
+        "2339d4e543470ef71143494ae528e13484cf1576744d9642d268f9aa6305d3b5"
+      ]
+    },
+    "expert_status_lines": [
+      "COMPLETE updates=20000 started_utc=2026-11-08T12:58:57Z finished_utc=2026-11-08T15:07:10Z seed=20261028 checkpoint_sha256=80a563ec6f3d8cfb7746b87acbe7ddbc2562396af324dd7929d5213c32d4c0b5",
+      "COMPLETE updates=20000 started_utc=2026-11-08T15:07:10Z finished_utc=2026-11-08T17:15:52Z seed=20261028 checkpoint_sha256=ab8671905adb797d91cae373296444367559a7ba69013fe52907d7e049ad635d",
+      "COMPLETE updates=20000 started_utc=2026-11-08T17:15:52Z finished_utc=2026-11-08T19:23:56Z seed=20261028 checkpoint_sha256=5490ac591e1cae49cd56cd1675a78e193cb52c58424874521548db2aaca4716e",
+      "COMPLETE updates=20000 started_utc=2026-11-08T19:23:56Z finished_utc=2026-11-08T21:35:33Z seed=20261028 checkpoint_sha256=2339d4e543470ef71143494ae528e13484cf1576744d9642d268f9aa6305d3b5"
+    ],
+    "tensor_key_count": 337,
+    "official_taskvector_eligible_key_count": 337,
+    "official_taskvector_excluded_dtype_rule": "skip exactly torch.int64 and torch.uint8, per pinned P06 TaskVector.__init__",
+    "dtype_counts_eligible": {
+      "torch.float32": 337
+    },
+    "ndim_counts_eligible": {
+      "4": 74,
+      "1": 215,
+      "2": 48
+    },
+    "all_keys_and_shape_dtype_match": true
+  },
+  "definition": "tau_i = theta_i - theta_0; G_ij=<tau_i,tau_j> accumulated in float64; d=mean_i(tau_i)",
+  "gram": {
+    "matrix": [
+      [
+        4989.821947796313,
+        1143.4885327859815,
+        1132.0646151587482,
+        1134.3530651480437
+      ],
+      [
+        1143.4885327859815,
+        4624.483328622479,
+        1552.5840259731876,
+        1536.7745358890672
+      ],
+      [
+        1132.0646151587482,
+        1552.5840259731876,
+        4468.20575991669,
+        2767.3720241452934
+      ],
+      [
+        1134.3530651480437,
+        1536.7745358890672,
+        2767.3720241452934,
+        4516.0392022737515
+      ]
+    ],
+    "expert_l2_norms": [
+      70.63867175843777,
+      68.00355379406638,
+      66.84463897663514,
+      67.20148214343007
+    ],
+    "pairwise_cosine": [
+      [
+        1.0,
+        0.23804424162645524,
+        0.23975192860755248,
+        0.23896091514398374
+      ],
+      [
+        0.23804424162645524,
+        1.0,
+        0.3415520705342973,
+        0.3362789595463219
+      ],
+      [
+        0.23975192860755248,
+        0.3415520705342973,
+        1.0,
+        0.6160587248768807
+      ],
+      [
+        0.23896091514398374,
+        0.3362789595463219,
+        0.6160587248768807,
+        1.0
+      ]
+    ],
+    "eigenvalues_descending": [
+      9369.61937913086,
+      4161.117912555535,
+      3343.374441937486,
+      1724.4385049853472
+    ],
+    "explained_energy_fraction_descending": [
+      0.5037822442568783,
+      0.2237334555204931,
+      0.1797653257401152,
+      0.09271897448251308
+    ],
+    "leading_eigenvector_expert_coefficients": [
+      0.4086003559998763,
+      0.4610840098196285,
+      0.5556487781490516,
+      0.558302534748762
+    ],
+    "leading_direction_expert_projections": [
+      39.55120459453203,
+      44.63145403536766,
+      53.785020459653076,
+      54.04189559125298
+    ],
+    "leading_direction_projection_signs": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "all_expert_projections_same_positive_sign_after_orientation": true,
+    "mean_delta_l2_norm": 48.17404892471274,
+    "mean_delta_norm_squared_identity": {
+      "computed_direct_from_G": 2320.738989800617,
+      "self_term_trace_over_16": 1162.4093899130771,
+      "cross_term_2sum_offdiagonal_over_16": 1158.32959988754,
+      "cross_term_fraction_of_mean_delta_norm_squared": 0.4991210148914921,
+      "formula": "||d||^2=(sum_i G_ii + 2*sum_{i<j}G_ij)/16"
+    },
+    "cosine_between_mean_delta_and_leading_gram_direction": 0.9964367692078454,
+    "projection_residual_fraction_of_mean_delta_norm": 0.08434313825457876
+  },
+  "module_groups": {
+    "global": {
+      "tensor_count": 337,
+      "parameter_elements": 36237827,
+      "gram": [
+        [
+          4989.821947796313,
+          1143.4885327859815,
+          1132.0646151587482,
+          1134.3530651480437
+        ],
+        [
+          1143.4885327859815,
+          4624.483328622479,
+          1552.5840259731876,
+          1536.7745358890672
+        ],
+        [
+          1132.0646151587482,
+          1552.5840259731876,
+          4468.20575991669,
+          2767.3720241452934
+        ],
+        [
+          1134.3530651480437,
+          1536.7745358890672,
+          2767.3720241452934,
+          4516.0392022737515
+        ]
+      ],
+      "expert_l2_norms": [
+        70.63867175843777,
+        68.00355379406638,
+        66.84463897663514,
+        67.20148214343007
+      ],
+      "mean_delta_l2_norm": 48.17404892471274,
+      "pairwise_cosine": [
+        [
+          1.0,
+          0.23804424162645524,
+          0.23975192860755248,
+          0.23896091514398374
+        ],
+        [
+          0.23804424162645524,
+          1.0,
+          0.3415520705342973,
+          0.3362789595463219
+        ],
+        [
+          0.23975192860755248,
+          0.3415520705342973,
+          1.0,
+          0.6160587248768807
+        ],
+        [
+          0.23896091514398374,
+          0.3362789595463219,
+          0.6160587248768807,
+          1.0
+        ]
+      ],
+      "top_eigenvalue": 9369.619379130861,
+      "top_eigenvalue_fraction_of_trace": 0.5037822442568785
+    },
+    "down": {
+      "tensor_count": 112,
+      "parameter_elements": 10403712,
+      "gram": [
+        [
+          1214.0980130551523,
+          235.6459479618894,
+          272.41283386299204,
+          273.6260610348324
+        ],
+        [
+          235.6459479618894,
+          1181.0470048596085,
+          328.4121661007885,
+          325.9909372521277
+        ],
+        [
+          272.41283386299204,
+          328.4121661007885,
+          1231.8107078718335,
+          695.3368178610003
+        ],
+        [
+          273.6260610348324,
+          325.9909372521277,
+          695.3368178610003,
+          1253.2999289906118
+        ]
+      ],
+      "expert_l2_norms": [
+        34.843909267692,
+        34.36636444053413,
+        35.09716096597891,
+        35.40197634300396
+      ],
+      "mean_delta_l2_norm": 23.904896442628218,
+      "pairwise_cosine": [
+        [
+          1.0,
+          0.19678840730312724,
+          0.2227556367145069,
+          0.2218212135501192
+        ],
+        [
+          0.19678840730312724,
+          1.0,
+          0.27227869379285485,
+          0.267944241427966
+        ],
+        [
+          0.2227556367145069,
+          0.27227869379285485,
+          1.0,
+          0.5596232260398477
+        ],
+        [
+          0.2218212135501192,
+          0.267944241427966,
+          0.5596232260398477,
+          1.0
+        ]
+      ],
+      "top_eigenvalue": 2337.6447158910605,
+      "top_eigenvalue_fraction_of_trace": 0.47900046252756795
+    },
+    "mid": {
+      "tensor_count": 31,
+      "parameter_elements": 2954240,
+      "gram": [
+        [
+          516.8969861797891,
+          87.39121360262739,
+          96.07812679166788,
+          96.46299186084511
+        ],
+        [
+          87.39121360262739,
+          531.0788513729626,
+          99.9912865216911,
+          98.55365836528858
+        ],
+        [
+          96.07812679166788,
+          99.9912865216911,
+          503.98034768138695,
+          244.19113401816816
+        ],
+        [
+          96.46299186084511,
+          98.55365836528858,
+          244.19113401816816,
+          510.3404131953762
+        ]
+      ],
+      "expert_l2_norms": [
+        22.735368617636027,
+        23.04514810915657,
+        22.44950662445362,
+        22.5907151988461
+      ],
+      "mean_delta_l2_norm": 14.806319218390529,
+      "pairwise_cosine": [
+        [
+          1.0,
+          0.1667962440212514,
+          0.18824165231928777,
+          0.1878143394906998
+        ],
+        [
+          0.1667962440212514,
+          1.0,
+          0.19327507552618678,
+          0.18930551486962421
+        ],
+        [
+          0.18824165231928777,
+          0.19327507552618678,
+          1.0,
+          0.481496473154268
+        ],
+        [
+          0.1878143394906998,
+          0.18930551486962421,
+          0.481496473154268,
+          1.0
+        ]
+      ],
+      "top_eigenvalue": 889.15810616764,
+      "top_eigenvalue_fraction_of_trace": 0.43114948007224263
+    },
+    "up": {
+      "tensor_count": 184,
+      "parameter_elements": 22543872,
+      "gram": [
+        [
+          3235.8954105145117,
+          816.458902434921,
+          759.8594153453013,
+          760.3454495727756
+        ],
+        [
+          816.458902434921,
+          2888.2353633887287,
+          1119.9099091010335,
+          1108.1911786888056
+        ],
+        [
+          759.8594153453013,
+          1119.9099091010335,
+          2712.1567129471073,
+          1819.0153365713988
+        ],
+        [
+          760.3454495727756,
+          1108.1911786888056,
+          1819.0153365713988,
+          2732.1789776291903
+        ]
+      ],
+      "expert_l2_norms": [
+        56.88493131326179,
+        53.74230515514503,
+        52.07837087454932,
+        52.27024945061187
+      ],
+      "mean_delta_l2_norm": 39.000021512740865,
+      "pairwise_cosine": [
+        [
+          1.0,
+          0.26706735190761405,
+          0.25649483311790455,
+          0.25571672895772035
+        ],
+        [
+          0.26706735190761405,
+          1.0,
+          0.4001376403035474,
+          0.39449710956675504
+        ],
+        [
+          0.25649483311790455,
+          0.4001376403035474,
+          1.0,
+          0.6682275822620769
+        ],
+        [
+          0.25571672895772035,
+          0.39449710956675504,
+          0.6682275822620769,
+          1.0
+        ]
+      ],
+      "top_eigenvalue": 6119.6957557825735,
+      "top_eigenvalue_fraction_of_trace": 0.5289980114972739
+    },
+    "other": {
+      "tensor_count": 10,
+      "parameter_elements": 336003,
+      "gram": [
+        [
+          22.931538046861572,
+          3.9924687865441104,
+          3.7142391587880885,
+          3.918562679589716
+        ],
+        [
+          3.9924687865441104,
+          24.122109001183702,
+          4.270664249674131,
+          4.038761582846542
+        ],
+        [
+          3.7142391587880885,
+          4.270664249674131,
+          20.257991416365236,
+          8.828735694723635
+        ],
+        [
+          3.918562679589716,
+          4.038761582846542,
+          8.828735694723635,
+          20.219882458573323
+        ]
+      ],
+      "expert_l2_norms": [
+        4.7886885518753015,
+        4.911426371349132,
+        4.500887847565771,
+        4.4966523613209555
+      ],
+      "mean_delta_l2_norm": 3.011004662352297,
+      "pairwise_cosine": [
+        [
+          1.0,
+          0.16975293796768828,
+          0.17232769569553616,
+          0.18197884003424272
+        ],
+        [
+          0.16975293796768828,
+          1.0,
+          0.19319220542744447,
+          0.1828737057159789
+        ],
+        [
+          0.17232769569553616,
+          0.19319220542744447,
+          1.0,
+          0.43622546158429054
+        ],
+        [
+          0.18197884003424272,
+          0.1828737057159789,
+          0.43622546158429054,
+          1.0
+        ]
+      ],
+      "top_eigenvalue": 36.32735410724328,
+      "top_eigenvalue_fraction_of_trace": 0.41502025469438086
+    }
+  },
+  "matrix_spectrum": {
+    "method": "exact float64 torch.linalg.svd for each of 48 eligible two-dimensional state tensors; no low-rank approximation",
+    "matrix_tensor_count": 48,
+    "full_spectrum_csv": "data/e1_matrix_singular_spectra.csv",
+    "per_matrix_summary_csv": "data/e1_matrix_spectrum_summary.csv",
+    "shared_spectral_structure_metric": "per-matrix mean over six expert pairs of |cos(left top singular vector)|*|cos(right top singular vector)|; descriptive rank-1 alignment only",
+    "mean_pair_alignment_by_module_group": {
+      "down": 0.06748030825618628,
+      "mid": 0.09671415372042869,
+      "up": 0.10833120742666646,
+      "other": 0.051925183606101245
+    }
+  },
+  "interpretation_limits": [
+    "A positive shared displacement component is geometric association; it does not identify a causal FID effect.",
+    "A low-rank matrix spectrum is descriptive of parameter updates, not proof of functional interference.",
+    "Per-layer singular-vector alignment compares weights in the same named matrix only; it does not establish end-to-end network behavior.",
+    "The P11 legacy diagnostic included floating tensors; the present exact P06 rule includes all dtypes except int64 and uint8. Here all 337 eligible entries are float32, so the eligible sets coincide."
+  ]
+}

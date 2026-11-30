@@ -1,0 +1,118 @@
+{
+  "exploration_protocol": {
+    "samples": 4992,
+    "batch_size": 16,
+    "batches": 312,
+    "seed": 20261109,
+    "reference_noise_map_sha256": "5aeed4bf789f4bd7267710e01ecf4a0e0754f9204c777117dc0ccf329d78d1cf",
+    "all_four_historical_maps_equal": true
+  },
+  "candidates": {
+    "scale_s0": {
+      "noise_map_sha256": "5aeed4bf789f4bd7267710e01ecf4a0e0754f9204c777117dc0ccf329d78d1cf",
+      "batch_count": 312,
+      "matches_historical_P11_common_bank": true,
+      "source_result": "scale_s0p0_P50_explore4992_seed20261109",
+      "reuse_status": "REUSED_P11_COMMON_BANK"
+    },
+    "scale_s0.5": {
+      "noise_map_sha256": "5aeed4bf789f4bd7267710e01ecf4a0e0754f9204c777117dc0ccf329d78d1cf",
+      "batch_count": 312,
+      "matches_historical_P11_common_bank": true,
+      "source_result": "scale_s0p5_P50_explore4992_seed20261109",
+      "reuse_status": "REUSED_P11_COMMON_BANK"
+    },
+    "scale_s0.75": {
+      "noise_map_sha256": "5aeed4bf789f4bd7267710e01ecf4a0e0754f9204c777117dc0ccf329d78d1cf",
+      "batch_count": 312,
+      "matches_historical_P11_common_bank": true,
+      "source_result": "scale_s0p75_P50_explore4992_seed20261109",
+      "reuse_status": "REUSED_P11_COMMON_BANK"
+    },
+    "scale_s1": {
+      "noise_map_sha256": "5aeed4bf789f4bd7267710e01ecf4a0e0754f9204c777117dc0ccf329d78d1cf",
+      "batch_count": 312,
+      "matches_historical_P11_common_bank": true,
+      "source_result": "scale_s1p0_P50_explore4992_seed20261109",
+      "reuse_status": "REUSED_P11_COMMON_BANK"
+    },
+    "scale_s0.25": {
+      "noise_map_sha256": "5aeed4bf789f4bd7267710e01ecf4a0e0754f9204c777117dc0ccf329d78d1cf",
+      "batch_count": 312,
+      "matches_historical_P11_common_bank": true,
+      "result_json": "/raid/researcher/workspace/Generative/deliverables/DEME_SHARED_SCALE_COST_GPU4_CONT_20261124/runs/evaluations/scale_sscale_s0p25_P50_explore4992_seed20261109/result.json"
+    },
+    "transfer_b0_to_b1": {
+      "noise_map_sha256": "5aeed4bf789f4bd7267710e01ecf4a0e0754f9204c777117dc0ccf329d78d1cf",
+      "batch_count": 312,
+      "matches_historical_P11_common_bank": true,
+      "result_json": "/raid/researcher/workspace/Generative/deliverables/DEME_SHARED_SCALE_COST_GPU4_CONT_20261124/runs/evaluations/scale_stransfer_b0_to_b1_P50_explore4992_seed20261109/result.json"
+    },
+    "transfer_b0_to_b2": {
+      "noise_map_sha256": "5aeed4bf789f4bd7267710e01ecf4a0e0754f9204c777117dc0ccf329d78d1cf",
+      "batch_count": 312,
+      "matches_historical_P11_common_bank": true,
+      "result_json": "/raid/researcher/workspace/Generative/deliverables/DEME_SHARED_SCALE_COST_GPU4_CONT_20261124/runs/evaluations/scale_stransfer_b0_to_b2_P50_explore4992_seed20261109/result.json"
+    },
+    "transfer_b0_to_b3": {
+      "noise_map_sha256": "5aeed4bf789f4bd7267710e01ecf4a0e0754f9204c777117dc0ccf329d78d1cf",
+      "batch_count": 312,
+      "matches_historical_P11_common_bank": true,
+      "result_json": "/raid/researcher/workspace/Generative/deliverables/DEME_SHARED_SCALE_COST_GPU4_CONT_20261124/runs/evaluations/scale_stransfer_b0_to_b3_P50_explore4992_seed20261109/result.json"
+    },
+    "transfer_b1_to_b0": {
+      "noise_map_sha256": "5aeed4bf789f4bd7267710e01ecf4a0e0754f9204c777117dc0ccf329d78d1cf",
+      "batch_count": 312,
+      "matches_historical_P11_common_bank": true,
+      "result_json": "/raid/researcher/workspace/Generative/deliverables/DEME_SHARED_SCALE_COST_GPU4_CONT_20261124/runs/evaluations/scale_stransfer_b1_to_b0_P50_explore4992_seed20261109/result.json"
+    },
+    "transfer_b1_to_b2": {
+      "noise_map_sha256": "5aeed4bf789f4bd7267710e01ecf4a0e0754f9204c777117dc0ccf329d78d1cf",
+      "batch_count": 312,
+      "matches_historical_P11_common_bank": true,
+      "result_json": "/raid/researcher/workspace/Generative/deliverables/DEME_SHARED_SCALE_COST_GPU4_CONT_20261124/runs/evaluations/scale_stransfer_b1_to_b2_P50_explore4992_seed20261109/result.json"
+    },
+    "transfer_b1_to_b3": {
+      "noise_map_sha256": "5aeed4bf789f4bd7267710e01ecf4a0e0754f9204c777117dc0ccf329d78d1cf",
+      "batch_count": 312,
+      "matches_historical_P11_common_bank": true,
+      "result_json": "/raid/researcher/workspace/Generative/deliverables/DEME_SHARED_SCALE_COST_GPU4_CONT_20261124/runs/evaluations/scale_stransfer_b1_to_b3_P50_explore4992_seed20261109/result.json"
+    },
+    "transfer_b2_to_b0": {
+      "noise_map_sha256": "5aeed4bf789f4bd7267710e01ecf4a0e0754f9204c777117dc0ccf329d78d1cf",
+      "batch_count": 312,
+      "matches_historical_P11_common_bank": true,
+      "result_json": "/raid/researcher/workspace/Generative/deliverables/DEME_SHARED_SCALE_COST_GPU4_CONT_20261124/runs/evaluations/scale_stransfer_b2_to_b0_P50_explore4992_seed20261109/result.json"
+    },
+    "transfer_b2_to_b1": {
+      "noise_map_sha256": "5aeed4bf789f4bd7267710e01ecf4a0e0754f9204c777117dc0ccf329d78d1cf",
+      "batch_count": 312,
+      "matches_historical_P11_common_bank": true,
+      "result_json": "/raid/researcher/workspace/Generative/deliverables/DEME_SHARED_SCALE_COST_GPU4_CONT_20261124/runs/evaluations/scale_stransfer_b2_to_b1_P50_explore4992_seed20261109/result.json"
+    },
+    "transfer_b2_to_b3": {
+      "noise_map_sha256": "5aeed4bf789f4bd7267710e01ecf4a0e0754f9204c777117dc0ccf329d78d1cf",
+      "batch_count": 312,
+      "matches_historical_P11_common_bank": true,
+      "result_json": "/raid/researcher/workspace/Generative/deliverables/DEME_SHARED_SCALE_COST_GPU4_CONT_20261124/runs/evaluations/scale_stransfer_b2_to_b3_P50_explore4992_seed20261109/result.json"
+    },
+    "transfer_b3_to_b0": {
+      "noise_map_sha256": "5aeed4bf789f4bd7267710e01ecf4a0e0754f9204c777117dc0ccf329d78d1cf",
+      "batch_count": 312,
+      "matches_historical_P11_common_bank": true,
+      "result_json": "/raid/researcher/workspace/Generative/deliverables/DEME_SHARED_SCALE_COST_GPU4_CONT_20261124/runs/evaluations/scale_stransfer_b3_to_b0_P50_explore4992_seed20261109/result.json"
+    },
+    "transfer_b3_to_b1": {
+      "noise_map_sha256": "5aeed4bf789f4bd7267710e01ecf4a0e0754f9204c777117dc0ccf329d78d1cf",
+      "batch_count": 312,
+      "matches_historical_P11_common_bank": true,
+      "result_json": "/raid/researcher/workspace/Generative/deliverables/DEME_SHARED_SCALE_COST_GPU4_CONT_20261124/runs/evaluations/scale_stransfer_b3_to_b1_P50_explore4992_seed20261109/result.json"
+    },
+    "transfer_b3_to_b2": {
+      "noise_map_sha256": "5aeed4bf789f4bd7267710e01ecf4a0e0754f9204c777117dc0ccf329d78d1cf",
+      "batch_count": 312,
+      "matches_historical_P11_common_bank": true,
+      "result_json": "/raid/researcher/workspace/Generative/deliverables/DEME_SHARED_SCALE_COST_GPU4_CONT_20261124/runs/evaluations/scale_stransfer_b3_to_b2_P50_explore4992_seed20261109/result.json"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+﻿group,arm,endpoint,FID,MSE,source
+P17,A no expert KD,Raw Student,8.250585481489,0.029187515368,evidence/source_p16_p17_mixed/evaluation/A/fid_result_p17.json; docs/experiments/07_expert_kd/P17_fid.md; data/stages/p18/evidence/heldout_probe.json
+P17,B routed expert KD,Raw Student,8.099118476988,0.029180392571,evidence/source_p16_p17_mixed/evaluation/B/fid_result_p17.json; docs/experiments/07_expert_kd/P17_fid.md; data/stages/p18/evidence/heldout_probe.json
+P19,A no expert KD,EMA,6.952119866458,,data/stages/p19/runs/evaluation/A_EMA/fid_result.json; docs/experiments/07_expert_kd/P19_fid.md
+P19,B routed expert KD,EMA,6.999024068165,,data/stages/p19/runs/evaluation/B_EMA/fid_result.json; docs/experiments/07_expert_kd/P19_fid.md
+diagnostic,P11 reference,held-out one-step,,0.02918841802,data/stages/p18/evidence/heldout_probe.json; docs/experiments/07_expert_kd/P18_diagnosis.md

@@ -1,0 +1,137 @@
+\section{时间步专家合并的尺度敏感性}\label{ux65f6ux95f4ux6b65ux4e13ux5bb6ux5408ux5e76ux7684ux5c3aux5ea6ux654fux611fux6027}
+
+本节从专家删除实验中的混杂因素出发，考察固定相对权重时合并尺度的作用，并将不同训练目标下的已有尺度对照纳入统一分析。评价指标均为各自配置下的 FID-50K。
+
+\subsection{专家构成与系数总量的解耦}\label{ux4e13ux5bb6ux6784ux6210ux4e0eux7cfbux6570ux603bux91cfux7684ux89e3ux8026}
+
+早期 Google non-EMA Full DeMe 实验发现，将 B0 的合并权重由 0.25 降至 0，同时保留其他专家各 0.25 的权重，可使 FID 从 9.640909 降至 9.237117。该操作同时删除一个专家并将系数总和由 1 降至 0.75。为了区分这两个因素，我们比较保留四专家和删除 B0 两种构成，并在两种构成下分别设置系数总和 1.00 和 0.75。
+
+\begin{longtable}[]{@{}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1700}}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3200}}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3200}}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1900}}@{}}
+\caption{专家构成与系数总量的 2×2 受控比较。 Google non-EMA 基座，P50 leading DDIM。改善量为同一行较大尺度的 FID 减去较小尺度的 FID。}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\centering
+专家构成
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+系数和 1.00
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+系数和 0.75
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+降低尺度后的 FID 改善
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\centering
+专家构成
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+系数和 1.00
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+系数和 0.75
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+降低尺度后的 FID 改善
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+保留四专家 & \makecell[c]{9.640909\\\([0.25,0.25,0.25,0.25]\)} & \makecell[c]{9.151351\\\([0.1875,0.1875,0.1875,0.1875]\)} & 0.489558 \\
+删除 B0 & \makecell[c]{9.863944\\\([0,\frac13,\frac13,\frac13]\)} & \makecell[c]{9.237117\\\([0,0.25,0.25,0.25]\)} & 0.626827 \\
+\end{longtable}
+
+从表 2 横向比较可知，降低尺度在两种专家构成下均带来了 FID 改善。从纵向比较可知，匹配系数总和后，删除 B0 的 FID 分别高于四专家合并 0.223035 和 0.085766。因此，早期专家删除所获得的改善，可以通过保留全部专家并降低合并系数总量取得，而且在此处得到更低的 FID（9.151351）。
+
+这一结果将研究问题从``是否应该删除某个专家''转向``如何在给定专家集合上选择合并位置''。由于相对权重改变也可能改变实际 L2 位移，表 2 分离的是专家构成与系数总量，而不是对两种构成进行实际参数位移范数匹配。
+
+\begin{figure}
+\centering
+\includegraphics[width=1\linewidth,keepaspectratio]{../figures/coordinate_redraw_v1/fig_02_scale_matched.pdf}
+\caption{专家构成与系数总量的 2×2 设计。 四格对应表 2 的 Full DeMe 权重与 FID。}\label{fig-2}
+\end{figure}
+
+\subsection{固定专家集合的尺度响应}\label{ux56faux5b9aux4e13ux5bb6ux96c6ux5408ux7684ux5c3aux5ea6ux54cdux5e94}
+
+为测量固定合并方向上的尺度响应，我们固定 VainF EMA 基座和四个 EMA 专家，只改变等比例合并尺度 \(s\)。五个候选为 \(\{0,0.25,0.5,0.75,1.0\}\)，对应的四专家权重向量依次为 \([0,0,0,0]\)、\([0.0625,0.0625,0.0625,0.0625]\)、\([0.125,0.125,0.125,0.125]\)、\([0.1875,0.1875,0.1875,0.1875]\) 和 \([0.25,0.25,0.25,0.25]\)。
+
+\begin{longtable}[]{@{}cccc@{}}
+\caption{固定四专家的五点全局尺度实验。 VainF EMA 基座，P50 leading DDIM，FID-50K。}\tabularnewline
+\toprule\noalign{}
+全局尺度 \(s\) & 四专家系数 & FID-50K & 相对 Raw 变化 \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+全局尺度 \(s\) & 四专家系数 & FID-50K & 相对 Raw 变化 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+0 & \([0,0,0,0]\) & 7.0927834750 & --- \\
+0.25 & \([0.0625,0.0625,0.0625,0.0625]\) & 5.7756970823 & −1.317086 \\
+0.50 & \([0.125,0.125,0.125,0.125]\) & 5.4089827665 & −1.683801 \\
+0.75 & \([0.1875,0.1875,0.1875,0.1875]\) & 5.6759614239 & −1.416822 \\
+1.00 & \([0.25,0.25,0.25,0.25]\) & 6.6731304057 & −0.419653 \\
+\end{longtable}
+
+四个非零尺度均获得低于 Raw 的 FID，而完整等权合并并非这条路径上的最佳观测位置。在所测五个尺度中，\(s=0.5\) 的 FID 最低；尺度与 FID 呈非单调关系。相较 Equal，FID 从 6.673130 降至 5.408983，绝对降低 1.264148，约为 18.94\%。由此可见，沿同一合并方向增加更新幅度并不保证生成质量持续改善。既有专家的训练成果可以在不同合并位置呈现不同的生成性能，尺度本身因而构成一个可独立调整的变量。
+
+\begin{figure}
+\centering
+\includegraphics[width=1\linewidth,keepaspectratio]{../figures/coordinate_redraw_v1/fig_03_scale_curve.pdf}
+\caption{全局合并尺度与生成质量。 左侧曲线展示五个实测点，右侧示意沿固定参数方向改变合并尺度；折线仅连接有序观测点。}\label{fig-3}
+\end{figure}
+
+\subsection{尺度选择在采样协议之间的迁移}\label{ux5c3aux5ea6ux9009ux62e9ux5728ux91c7ux6837ux534fux8baeux4e4bux95f4ux7684ux8fc1ux79fb}
+
+尺度响应是否仅与某一采样步数有关？我们将 P50 五点实验中 FID 最低的尺度 \(s=0.5\) 直接应用于修正后的 100 步 DDIM，保持专家参数及相对权重不变。Corrected P100 中，Equal 的 FID 为 5.444441，尺度校准后的 FID 为 4.488657，下降 0.955784（17.56\%）。与 P50 的 18.94\% 改善相对应，这一结果表明由 P50 确定的尺度在另一采样步数下仍然具有收益。
+
+该迁移实验改变的是采样协议，未在 P100 上重新选择尺度。两种协议共用同一专家集合，P100 的最低 FID 尺度并未由本实验确定。采样索引修正及同噪声样本见附录 A。
+
+\subsection{不同训练目标下的尺度校准收益}\label{ux4e0dux540cux8badux7ec3ux76eeux6807ux4e0bux7684ux5c3aux5ea6ux6821ux51c6ux6536ux76ca}
+
+训练目标决定任务向量的形成过程，合并尺度决定这些更新在训练结束后的应用幅度。为考察尺度响应是否仅存在于基准 DeMe 的训练轨迹中，本文进一步整理 L2-SP 与 Min-SNR-5 的已有合并对照。
+
+L2-SP 在专家训练目标中加入相对初始化基座的参数惩罚 \cite{Li2018L2SP}： \[
+L_{\mathrm{L2SP}}=L_{\mathrm{DeMe}}+\frac{\lambda}{2}
+\sum_{j\in\mathcal S}(\theta_j-\theta_{0,j})^2,\qquad \lambda=10^{-6},
+\] 其中 \(\mathcal S\) 为 Student 的可训练参数。该配置使四专家任务向量范数缩小约 71\%--81\%，但相同合并系数下没有取得更低 FID：P50 Equal 为 6.958768（原 DeMe 为 6.673130），P50 \(s=0.5\) 为 5.840133（原 DeMe 为 5.408983），corrected P100 Equal 为 5.714433（原 DeMe 为 5.444441）。在该配置中，训练阶段的参数锚定与训练后沿固定方向调整尺度产生了不同的结果。
+
+Min-SNR-\(\gamma\) 按时间步信噪比加权噪声预测损失 \cite{Hang2023MinSNR}。本实验采用固定 \(\gamma=5\)： \[
+w(t)=\min\left(1,\frac{5}{\mathrm{SNR}(t)}\right),\qquad
+\mathrm{SNR}(t)=\frac{\bar\alpha_t}{1-\bar\alpha_t}.
+\] 教师一致性项保持原权重。在线性 beta schedule 下，\(t=0,\ldots,129\) 的 \(w(t)<1\)，\(t=130,\ldots,999\) 的权重为 1。P50 Equal 的 FID 为 6.881379，比原 DeMe Equal 高 0.208248；\(s=0.5\) 的 FID 为 5.496311，比原 DeMe 同尺度高 0.087328。
+
+为将上述观察与第 3.1---3.3 节联系起来，表 4 汇总各条件下由 Equal 过渡至已评价较小尺度的 FID 变化。表内每一行仅比较自身的基座、专家训练配置和采样协议。
+
+\begingroup
+\renewcommand{\arraystretch}{0.88}
+\begin{longtable}[]{@{}
+  >{\centering\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.25}}
+  >{\centering\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.08}}
+  >{\centering\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.22}}
+  >{\centering\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.16}}
+  >{\centering\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.29}}@{}}
+\caption{不同证据类型下的尺度对照。 所有 FID 均为 FID-50K，相对改善为各行 FID 降低量除以该行 Equal FID。Google non-EMA 行来自表 2；其余行为相应基座、训练配置及采样协议下的既有评价。}\tabularnewline
+\toprule\noalign{}
+配置与采样协议 & 较小尺度 & \makecell[c]{Equal FID\\$→$ 校准 FID} & \makecell[c]{FID 下降\\绝对值 / 相对值} & 验证类型 \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+配置与采样协议 & 较小尺度 & \makecell[c]{Equal FID\\$→$ 校准 FID} & \makecell[c]{FID 下降\\绝对值 / 相对值} & 验证类型 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\makecell[c]{Google non-EMA / DeMe\\P50} & 0.75 & \makecell[c]{9.640909\\9.151351} & \makecell[c]{0.489558\\5.08\%} & 不同基座下的局部尺度对照 \\
+\makecell[c]{VainF EMA / DeMe\\P50} & 0.50 & \makecell[c]{6.673130\\5.408983} & \makecell[c]{1.264147\\18.94\%} & 完整五点尺度响应 \\
+\makecell[c]{VainF EMA / DeMe\\Corrected P100} & 0.50 & \makecell[c]{5.444441\\4.488657} & \makecell[c]{0.955784\\17.56\%} & 将 P50 选定尺度迁移至另一采样协议 \\
+\makecell[c]{VainF EMA / L2-SP\\P50} & 0.50 & \makecell[c]{6.958768\\5.840133} & \makecell[c]{1.118635\\16.08\%} & 不同训练目标下的尺度配对 \\
+\makecell[c]{VainF EMA / Min-SNR-5\\P50} & 0.50 & \makecell[c]{6.881379\\5.496311} & \makecell[c]{1.385068\\20.13\%} & 不同训练目标下的尺度配对 \\
+\end{longtable}
+\endgroup
+
+表 4 汇集了验证职责不同的几类证据。五点尺度曲线直接显示固定 VainF EMA 专家在 P50 下的非单调响应；corrected P100 行将 P50 上选定的 \(s=0.5\) 原样迁移，检验该尺度在另一采样协议中的表现；Google non-EMA、L2-SP 和 Min-SNR-5 行则是各自条件下的局部尺度配对。它们不是独立训练重复，也不共同构成某个尺度的跨配置最优性检验。
+
+L2-SP 专家各自的任务向量范数较基准缩小约 71\%--81\%，但相同系数下 FID 高于基准 DeMe；在 L2-SP 配置内部，从 Equal 降至 \(s=0.5\) 后 FID 又降低 1.118635。这里比较的是各专家向量范数与训练后合并位置的不同变化，不能由专家范数直接推得合成向量范数。该结果说明训练期间改变任务向量形成过程，与训练后沿给定合并方向选择位置属于不同的优化环节。

@@ -1,0 +1,27 @@
+% A4 single-column course-paper layout.
+\RequirePackage{geometry}
+\geometry{a4paper,left=24mm,right=24mm,top=45mm,bottom=24mm,headheight=17pt,headsep=8mm,footskip=11mm}
+\RequirePackage[section]{placeins}
+\renewcommand{\baselinestretch}{1.25}
+\renewcommand{\normalsize}{\fontsize{11pt}{15.6pt}\selectfont}
+\renewcommand{\small}{\fontsize{9.5pt}{13.1pt}\selectfont}
+\renewcommand{\footnotesize}{\fontsize{8.5pt}{11.5pt}\selectfont}
+\AtBeginDocument{\normalsize}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{11pt plus 3pt minus 2pt}
+\setlength{\intextsep}{10pt plus 3pt minus 2pt}
+\setcounter{topnumber}{3}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.7}
+% Align single-float pages with the text block instead of vertically centering them.
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{12pt}
+\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
+\raggedbottom
+

@@ -1,0 +1,119 @@
+\section{问题建模与实验设置}\label{ux95eeux9898ux5efaux6a21ux4e0eux5b9eux9a8cux8bbeux7f6e}
+
+\subsection{扩散过程与 DeMe 训练}\label{ux6269ux6563ux8fc7ux7a0bux4e0e-deme-ux8badux7ec3}
+
+实验使用 CIFAR-10 训练集的 50,000 张 RGB 32×32 图像，像素线性映射到 \([-1,1]\)。令训练时间步 \(t\in\{0,\ldots,999\}\)，噪声日程为线性 \(\beta_t\in[10^{-4},0.02]\)，前向加噪为
+
+\[
+x_t=\sqrt{\bar\alpha_t}x_0+\sqrt{1-\bar\alpha_t}\epsilon,\qquad
+\bar\alpha_t=\prod_{j=0}^{t}(1-\beta_j),\qquad
+\epsilon\sim\mathcal N(0,I).
+\]
+
+网络预测噪声 \(\epsilon\)。DeMe 将 1,000 个训练时间步划分为四个连续区间：B0 为 \([0,250)\)，B1 为 \([250,500)\)，B2 为 \([500,750)\)，B3 为 \([750,1000)\)。每个专家从同一基座初始化，以噪声预测损失和冻结教师一致性损失训练：
+
+\[
+L_{\mathrm{DeMe}}
+=\mathbb E\|\epsilon_\theta(x_t,t)-\epsilon\|_2^2
++\mathbb E\|\epsilon_\theta(x_t,t)-\epsilon_{\theta_0}(x_t,t)\|_2^2.
+\]
+
+两项损失在基准配置下权重均为 1。每个 microbatch 以 0.4 概率从全局时间步范围采样，以 0.6 概率从对应专家的局部区间采样；分支选择按 microbatch 进行。基准专家各完成 20,000 次 optimizer update，使用 FP32 AdamW，\((\beta_1,\beta_2)=(0.95,0.999)\)，weight decay \(10^{-6}\)，初始学习率 \(2\times10^{-4}\)，500 次 warmup 后余弦衰减；microbatch 为 16，梯度累积 4 次。每支专家维护训练 EMA，在每次有效 optimizer update 后更新；其 warmup 衰减配置为最大 decay 0.9999、inv\_gamma 1、power 0.75。正式任务向量由最终 EMA 专家权重相对对应有效基座计算。
+
+模型为 CIFAR-10 U-Net，并在 Down、Mid 和 Up 路径插入 9 个单位初始化、无偏置的 1×1 通道投影层。Full DeMe 同时更新主干和投影层，共 36,237,827 个可训练参数；Adapter-only 设置冻结主干，仅更新 491,520 个投影参数。本文的 Scale-Matched 2×2 属于 Full DeMe；早期 Adapter-only 系数迁移搜索属于不同参数范围，不与该受控实验合并解释。
+
+基座分为 Google non-EMA 与 VainF EMA 两类公开检查点。Google 权重来自 Hugging Face 模型 google/ddpm-cifar10-32 的固定 revision 267b167dc01f0e4e61923ea244e8b988f84deb80；VainF EMA 权重来自 Diff-Pruning v0.0.1 发布包 ddpm\_ema\_cifar10.zip，其转换来源为 CIFAR EMA checkpoint cifar10-ema-model-790000.ckpt。两者的发布来源和权重状态不同，不能作为同一步训练状态下仅改变 EMA 的单变量对照。完整尺度、更新几何和搜索比较使用转换后的 VainF EMA 基座及同一基座初始化的四个 EMA 专家；Google non-EMA 基座用于 Full DeMe 系数控制实验。
+
+\subsection{任务向量与合并尺度}\label{ux4efbux52a1ux5411ux91cfux4e0eux5408ux5e76ux5c3aux5ea6}
+
+令 \(\theta_0\) 为有效合并基座参数，\(\theta_i\) 为第 \(i\) 个专家参数。任务向量定义为
+
+\[
+\tau_i=\theta_i-\theta_0.
+\]
+
+线性合并写为
+
+\[
+\theta_{\mathrm{merge}}=\theta_0+\sum_{i=0}^{3}w_i\tau_i.
+\]
+
+对于非负合并权重，定义全局合并尺度
+
+\[
+s=\sum_{i=0}^{3}w_i.
+\]
+
+当 \(s>0\) 时，定义专家相对权重
+
+\[
+\alpha_i=\frac{w_i}{s},\qquad \sum_{i=0}^{3}\alpha_i=1,
+\]
+
+因此
+
+\[
+\theta(s,\boldsymbol{\alpha})
+=\theta_0+s\sum_{i=0}^{3}\alpha_i\tau_i.
+\]
+
+当 \(s=0\) 时，合并模型为 Raw 基座，\(\boldsymbol{\alpha}\) 不具有唯一性。固定相对权重后，参数位移满足
+
+\[
+\|\theta(s,\boldsymbol{\alpha})-\theta_0\|_2
+=s\left\|\sum_{i=0}^{3}\alpha_i\tau_i\right\|_2.
+\]
+
+因此，固定 \(\boldsymbol{\alpha}\) 时，全局尺度线性控制实际参数位移范数；改变相对权重时，系数总量本身不能确定实际位移范数。Scale-Matched 对照匹配的是合并系数总和，而非实际 L2 位移。四专家等权对应 \(\boldsymbol{\alpha}=\frac14\boldsymbol{1}\)，每位专家的实际系数为 \(s/4\)；其中 \(s=1\) 为 Equal。
+
+有效基座与可合并状态依照 DeMe 实现确定：专家 Student 在初始化基座上添加投影模块，任务向量由同一有效基座计算；合并仅对符合条件的浮点状态条目累加任务向量，整数型与字节型状态保留基座值。本实验中 337 个可合并状态张量均为 float32，键、形状和数据类型相匹配。
+
+\subsection{基座、采样协议与 FID}\label{ux57faux5ea7ux91c7ux6837ux534fux8baeux4e0e-fid}
+
+FID 使用固定 CIFAR-10 train 50K 参考统计，生成侧为 50,000 张 RGB 32×32 图像，调用 pytorch-fid 0.3.0 的 InceptionV3 pool3 2048 维特征。低 FID 表示在该参考统计和实现下生成特征分布更接近参考分布 \cite{Heusel2017FID,Parmar2022CVPR}。正式主比较使用 50,000 张样本。P50 指 leading 50-step DDIM；P100 指 100-step DDIM。
+
+P50 leading DDIM 的实际 50 个时间步为 980、960、\ldots\ldots、20、0，\(\eta=0\)，使用 epsilon prediction、linear beta 及固定配置中的 clip\_sample。P100 corrected 使用 endpoint 100-step 时间表，非终止步将前一时间步设为列表中的下一项，终止步 \(t=0\) 使用 final\_alpha\_cumprod；100 个转移均符合该相邻步规则。本地旧版 P100 与此时间表存在 9 处前序时间步错位。legacy 与 corrected 的 FID 分开呈现，因为索引修正改变了反向更新；该实现修正针对本地采样流程，不涉及 DeMe 原论文的方法。表 1 汇总关键锚点，逐项索引记录见附录 A。
+
+\begin{longtable}[]{@{}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2143}}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2857}}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2857}}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2143}}@{}}
+\caption{基座及采样协议锚点。 FID 均基于各行对应协议的 50K 生成样本。Google non-EMA 与 VainF EMA 是不同公开基座。}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\centering
+基座与协议
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Raw FID-50K
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+DeMe Equal FID-50K
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+说明
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\centering
+基座与协议
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Raw FID-50K
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+DeMe Equal FID-50K
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+说明
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Google non-EMA，P50 & 13.363528 & 9.640909 & Full DeMe 系数实验 \\
+VainF EMA，P50 & 7.092783 & 6.673130 & 五点尺度和搜索比较基座 \\
+VainF EMA，P100 legacy & 4.393660 & 4.731531 & 旧采样索引 \\
+VainF EMA，P100 corrected & 5.610439 & 5.444441 & 修正后的 100 步索引 \\
+\end{longtable}
+
+\subsection{评价口径与比较原则}\label{ux8bc4ux4ef7ux53e3ux5f84ux4e0eux6bd4ux8f83ux539fux5219}
+
+本文基于既有实验记录组织尺度响应、任务向量几何和嵌套候选搜索三类证据。FID-4992 表示探索阶段 4,992 张生成样本所得的候选筛选指标，FID-50K 表示赢家确认或正式比较的 50,000 张生成样本指标。二者用于不同阶段，不作横向替代。
+
+在同一比较中，优先固定基座、采样协议、FID 参考统计、图像数和噪声 bank。主要 P50/P100 确认比较按每批 seed = 20261024 + batch\_index、batch size 16 构造共同初始噪声；搜索探索使用 seed 20261109 的 312 批共同噪声。保存的逐批噪声哈希用于核对实际配对关系。成对 bootstrap 的不确定性针对固定模型的生成样本索引，不代表训练随机种子方差。搜索评价成本采用候选数、逻辑探索图像量及包含赢家确认的完整逻辑评价量；实际新增评价量和运行时间另行记录。

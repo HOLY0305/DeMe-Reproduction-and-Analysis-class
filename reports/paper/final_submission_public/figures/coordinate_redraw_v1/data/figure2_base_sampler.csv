@@ -1,0 +1,9 @@
+﻿panel,base,method,FID,protocol,source
+P50 raw-equal,Google non-EMA,Raw,13.363527669648647,P50 leading DDIM; N=50000,docs/experiments/00_reproduction/P14_full_results.md; docs/experiments/01_checkpoint_sampler/P15_corrected_P100.md
+P50 raw-equal,Google non-EMA,Equal,9.64090943840506,P50 leading DDIM; N=50000,docs/experiments/00_reproduction/P14_full_results.md; docs/experiments/01_checkpoint_sampler/P15_corrected_P100.md
+P50 raw-equal,VainF EMA,Raw,7.092783475037436,P50 leading DDIM; N=50000,docs/experiments/00_reproduction/P14_full_results.md; docs/experiments/01_checkpoint_sampler/P15_corrected_P100.md
+P50 raw-equal,VainF EMA,Equal,6.673130405677625,P50 leading DDIM; N=50000,docs/experiments/00_reproduction/P14_full_results.md; docs/experiments/01_checkpoint_sampler/P15_corrected_P100.md
+P100 rank reversal,VainF EMA,Raw,4.393660007568769,P100 legacy,docs/experiments/00_reproduction/P14_full_results.md; docs/experiments/01_checkpoint_sampler/P15_corrected_P100.md
+P100 rank reversal,VainF EMA,Equal,4.73153091097663,P100 legacy,docs/experiments/00_reproduction/P14_full_results.md; docs/experiments/01_checkpoint_sampler/P15_corrected_P100.md
+P100 rank reversal,VainF EMA,Raw,5.6104393031210975,P100 corrected,docs/experiments/00_reproduction/P14_full_results.md; docs/experiments/01_checkpoint_sampler/P15_corrected_P100.md
+P100 rank reversal,VainF EMA,Equal,5.444440831137399,P100 corrected,docs/experiments/00_reproduction/P14_full_results.md; docs/experiments/01_checkpoint_sampler/P15_corrected_P100.md

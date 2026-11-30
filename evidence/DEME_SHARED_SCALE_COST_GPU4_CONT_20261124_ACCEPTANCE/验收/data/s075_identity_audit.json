@@ -1,0 +1,22 @@
+{
+  "scale": 0.75,
+  "weights_each": [
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875
+  ],
+  "P11_model_path": "deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/merge_models/ema_scale_0p75/diffusion_pytorch_model.bin",
+  "P11_model_sha256": "20e2e0629ff799d734c635b9a29309530f715fd22c1df70c7e420c3027e11403",
+  "P11_model_size_bytes": 145128207,
+  "P20_model_path": "deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/merges/scale_s0p75/diffusion_pytorch_model.bin",
+  "P20_model_sha256": "8de5d24a2922f43bbac92e131b3b6c70d0270f503d4f7aba1443736cb7829109",
+  "P20_model_size_bytes": 145129359,
+  "comparison": "all 337 state tensors compared on CPU",
+  "tensor_keys_equal": true,
+  "max_absolute_tensor_difference": 0.0,
+  "non_bitwise_equal_tensor_count": 0,
+  "direct_reuse_of_P11_exploration_result": true,
+  "extra_run_needed": false,
+  "note": "Serialized checkpoint bytes differ, but loaded parameter states are exactly identical; P11 P50/4992 result can be reused."
+}

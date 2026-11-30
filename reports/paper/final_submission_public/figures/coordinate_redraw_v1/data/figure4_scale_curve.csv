@@ -1,0 +1,6 @@
+﻿s,expert_weight_each,FID,protocol,source
+0.0,0.0,7.092783475037436,P50 leading DDIM; VainF EMA; N=50000,data/stages/p20_final/data/p20_fid_scale_curve.csv; docs/experiments/02_merging/P11_scale_study.md
+0.25,0.0625,5.775697082257238,P50 leading DDIM; VainF EMA; N=50000,data/stages/p20_final/data/p20_fid_scale_curve.csv; docs/experiments/02_merging/P11_scale_study.md
+0.5,0.125,5.408982766483007,P50 leading DDIM; VainF EMA; N=50000,data/stages/p20_final/data/p20_fid_scale_curve.csv; docs/experiments/02_merging/P11_scale_study.md
+0.75,0.1875,5.6759614238695235,P50 leading DDIM; VainF EMA; N=50000,data/stages/p20_final/data/p20_fid_scale_curve.csv; docs/experiments/02_merging/P11_scale_study.md
+1.0,0.25,6.673130405677625,P50 leading DDIM; VainF EMA; N=50000,data/stages/p20_final/data/p20_fid_scale_curve.csv; docs/experiments/02_merging/P11_scale_study.md

@@ -1,0 +1,6 @@
+﻿panel,group,endpoint,delta_fid_B_minus_A,MSE,MSE_minus_P11_reference_x1e-6
+b,P17,Raw Student,-0.151467004501,,
+b,P19,EMA,0.046904201707,,
+c,P17 B,held-out one-step,,0.029180392571,-8.025448999998686
+c,P17 A,held-out one-step,,0.029187515368,-0.9026519999996707
+c,P11 ref,held-out one-step,,0.02918841802,0.0

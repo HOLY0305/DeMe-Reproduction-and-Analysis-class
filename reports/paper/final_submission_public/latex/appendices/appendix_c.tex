@@ -1,0 +1,103 @@
+\section{训练干预补充实验}\label{ux8badux7ec3ux5e72ux9884ux8865ux5145ux5b9eux9a8c}
+
+\subsection{训练资源分配与局部效用}\label{ux8badux7ec3ux8d44ux6e90ux5206ux914dux4e0eux5c40ux90e8ux6548ux7528}
+
+在线分支预算分配实验考察是否依据专家局部效用分配训练资源。两个 held-out 噪声与时间步 bank 给出的专家效用排序完全反转，Spearman 秩相关为 −1；离线合并感知排序与在线执行排序也不一致。在线四臂比较 Equal、固定倾斜、局部损失分配和合并感知分配，FID 差按各臂减 Equal 计算，正值表示 FID 较高。
+
+\begin{longtable}[]{@{}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1364}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1818}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1818}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1818}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1818}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1364}}@{}}
+\caption{在线预算分配实验的四臂结果。 区间由 1,000 次成对图像索引 bootstrap 得到，描述固定模型与生成 bank 下的样本抽样波动。各臂更新数和 SM-active 预算不完全相同；三项比较未作多重检验校正。}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\centering
+在线分配
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+总更新数
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+SM-active 秒
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+FID-50K
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+相对 Equal 差值
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+图像索引配对 bootstrap 95\% 区间
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\centering
+在线分配
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+总更新数
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+SM-active 秒
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+FID-50K
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+相对 Equal 差值
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+图像索引配对 bootstrap 95\% 区间
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Equal & 80,400 & 5,656.03 & 10.731214 & --- & --- \\
+固定倾斜 & 80,500 & 5,660.27 & 10.748534 & +0.017320 & {[}−0.005630, +0.040679{]} \\
+局部损失分配 & 75,700 & 5,581.45 & 10.837488 & +0.106274 & {[}+0.069813, +0.142374{]} \\
+合并感知分配 & 56,000 & 5,325.81 & 10.799407 & +0.068193 & {[}+0.001587, +0.127454{]} \\
+\end{longtable}
+
+三种在线预算分配的 FID 均未低于 Equal。固定倾斜的区间包含零，局部损失分配与合并感知分配的区间位于零以上；在当前效用信号和预算规则下，在线分配未转化为生成质量收益。
+
+后验 checkpoint 前缀比较固定四支专家总更新数为 40K，比较 Equal \([10K,10K,10K,10K]\) 与 \([8K,10K,12K,10K]\)。P50 FID-5K 分别为 15.163545 和 15.082217；独立确认的 FID-50K 分别为 10.521880 和 10.470781，差值为 −0.051099。200 次成对图像索引 bootstrap 区间为 {[}−0.082105,−0.017410{]}。该比较来自既有训练轨迹上的 checkpoint 前缀，衡量后验训练时长配置差异；它与在线资源分配实验回答不同问题。
+
+该实验四臂的 B0--B3 更新数分别为：Equal {[}20.1K, 20.1K, 20.1K, 20.1K{]}；固定倾斜 {[}18.5K, 20.1K, 21.8K, 20.1K{]}；局部损失分配 {[}19.0K, 18.9K, 18.9K, 18.9K{]}；合并感知分配 {[}14.5K, 17.5K, 12.0K, 12.0K{]}。各臂并非严格等更新数或等 SM-active 预算。
+
+\subsection{训练组织方式}\label{ux8badux7ec3ux7ec4ux7ec7ux65b9ux5f0f}
+
+Pooled 使用单一共享 Student 完成 80K 次更新，保留 DeMe 的噪声预测与教师一致性目标。每个 microbatch 均匀选择四个时间步区间之一，再按 0.4/0.6 概率从全局范围或所选局部区间采样；四区间等长，因此期望时间步边际分布为全局均匀。独立专家训练的名义总更新数同为 80K，但由四条独立 20K 优化器和学习率轨迹构成。
+
+P50 下 Pooled 的 FID 为 8.031946，DeMe Equal 为 6.673130；corrected P100 下分别为 6.798355 和 5.444441。Pooled 相对 Equal 的 FID 差分别为 +1.358816 和 +1.353914。结果描述当前两种训练组织及其完整优化轨迹；单一 80K 训练与四条 20K 训练在优化器状态和 scheduler 演化上并不逐步等价。
+
+\subsection{参数约束与时间步重加权的补充图示}\label{ux53c2ux6570ux7ea6ux675fux4e0eux65f6ux95f4ux6b65ux91cdux52a0ux6743ux7684ux8865ux5145ux56feux793a}
+
+L2-SP 和 Min-SNR-5 的配置及同尺度 FID 见第 3.4 节。图 C1 汇总这些结果及资源分配、训练组织的相关对照。
+
+\begin{figure}
+\centering
+\includegraphics[width=1\linewidth,keepaspectratio]{../figures/coordinate_redraw_v1/fig_07_training_interventions.pdf}
+\caption{训练阶段干预结果。 在线预算分配区间表示固定生成 bank 上的图像索引 bootstrap 95\% 区间；Min-SNR 权重函数由实验 beta schedule 和权重公式计算。}\label{fig-c1}
+\end{figure}
+
+\subsection{合并后知识蒸馏与指标层级}\label{ux5408ux5e76ux540eux77e5ux8bc6ux84b8ux998fux4e0eux6307ux6807ux5c42ux7ea7}
+
+合并后知识蒸馏以教师模型对学生模型的软目标为基础 \cite{Hinton2015Distillation}。本研究按时间步区间将合并 Student 的输入路由至对应专家。路由门控的预检仅有 B3 达到活动条件，未满足至少两个区间的启动标准，因此没有进行该门控配置的性能训练与 FID 评价。
+
+Raw Student 配对实验以 \(s=0.5\) 合并模型为起点，A/B 均训练 2,000 次更新，B 额外加入系数 0.25 的专家蒸馏损失。两组 held-out 单步噪声 MSE 为 0.029187515 和 0.029180393，FID-50K 为 8.250585 和 8.099118，B−A 为 −0.151467。EMA Student 是另一组配对：A/B 均保留基础教师一致性、全局梯度裁剪 1、学习率 \(2\times10^{-6}\) 和相同的 2,000 步数据流；B 额外加入系数 0.25 的路由专家蒸馏，FID 分别为 6.952120 和 6.999024，B−A 为 +0.046904。两组结果分别在各自学生端点内配对报告。
+
+单步 MSE 衡量固定输入和时间步上的噪声预测误差，FID 评价多步反向采样所得图像特征分布，二者对应不同评价环节。图 C2 报告两组独立配对的生成质量结果；路由机制与单步 MSE 诊断分别列于图 C3、C4。
+
+\begin{figure}
+\centering
+\includegraphics[width=1\linewidth,keepaspectratio]{../figures/coordinate_redraw_v1/fig_08b_kd_fid.pdf}
+\caption{两组知识蒸馏配对的 FID 差值。横轴为 ΔFID（B−A），负值表示 B 组 FID 较低；每行标注对应的 A/B FID。Raw Student 与 EMA Student 分别在各自端点内比较。}\label{fig-c2}
+\end{figure}
+
+Raw Student A/B 均从 \(s=0.5\) 合并模型初始化并训练 2,000 次更新；B 额外加入 \(0.25L_{\mathrm{KD}}\)，学习率为 \(2\times10^{-5}\)，时间步全局独立采样。EMA Student A/B 均训练 2,000 次更新、学习率 \(2\times10^{-6}\)，使用基础教师一致性和全局梯度裁剪 1；B 另加入系数 0.25 的路由专家蒸馏。两组结果分别在各自 A/B 配对内比较。
+
+\begin{figure}
+\centering
+\includegraphics[width=1\linewidth,keepaspectratio]{../figures/fig_c1_kd_routing.pdf}
+\caption{时间步路由的合并后蒸馏机制。 当前时间步决定参与蒸馏的专家分支。}\label{fig-c3}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics[width=1\linewidth,keepaspectratio]{../figures/coordinate_redraw_v1/fig_c2_kd_mse.pdf}
+\caption{单步噪声预测 MSE。 数值为固定输入上的 held-out MSE，反映单步预测误差。}\label{fig-c4}
+\end{figure}

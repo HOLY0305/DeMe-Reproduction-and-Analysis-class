@@ -1,0 +1,41 @@
+{
+  "method": "fixed DeMe TaskVector.learn_addition",
+  "formula": "theta_0 + sum_i w_i * (theta_i - theta_0)",
+  "gpu_uuid": "GPU-a413347d-e341-ea31-7b08-2edac0221c5b",
+  "gpu_name": "Tesla V100-SXM2-32GB",
+  "ddim_steps": 50,
+  "search_samples_per_candidate": 5000,
+  "final_samples": 50000,
+  "sample_seed_search": 20261023,
+  "sample_seed_final": 20261024,
+  "reference": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/assets/cifar10/cifar10_imagefolder_train",
+  "fid_implementation": "pytorch-fid==0.3.0, InceptionV3 pool3 (2048D)",
+  "coefficient_search": {
+    "coarse": "all 4D simplex grid points with step 0.5, w_i >= 0, sum(w_i) <= 1; plus equal-weight and official-code example anchors",
+    "fine": "step 0.25 local 4D grid around the best coarse point, restricted to the simplex",
+    "paper_grid_note": "The paper specifies variable-step grid search but does not publish CIFAR-10 coefficient bounds or grid values."
+  },
+  "fixed_source_sha256": {
+    "train_unconditional_deme.py": "aaa91a01940a919906d90eaf39470f191c1816d5cf85598058376c744936cb33",
+    "merge.py": "bd02a47374e41e4782910c12e792e8846bb5c53fd7318f861449abddd86a0daf",
+    "task_vectors.py": "4b3e6bf03ccd5ac7519e488d4586154df3caa0231dd9717cb4010eb1d51c5601"
+  },
+  "branch_checkpoints": [
+    {
+      "path": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/branch_00/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "32fce2e96e2cad0c523caef14490eaf54c3a88d49c076ece2563887ff12bc642"
+    },
+    {
+      "path": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/branch_01/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "3f302cf77256b110cb5b7d2d6df42ef7278102416241f023970291e941834a2c"
+    },
+    {
+      "path": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/branch_02/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "9985ea01d2fe58da974d998dd20ba76368043d9ca868d0788512c25f1b69064a"
+    },
+    {
+      "path": "/raid/researcher/workspace/Generative/deliverables/DEME_REAL_EXPERIMENT_20261022/runs/formal_baseline_20261022/branch_03/output/checkpoint-20000/unet_ema_lora/diffusion_pytorch_model.bin",
+      "sha256": "f0572242ea1f7ddc1d5c7091d859de5824ef2ece14e8d85747d1bb60ebc4f5fa"
+    }
+  ]
+}

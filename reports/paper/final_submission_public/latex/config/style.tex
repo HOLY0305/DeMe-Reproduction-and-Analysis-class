@@ -1,0 +1,69 @@
+% CjC.cls defines its own Chinese size macro, while current CTeX also defines
+% \zihao. Preserve the CjC definitions, temporarily undefine the collision
+% while loading the installed CTeX package, then restore the CjC size map.
+\RequirePackage{expl3}
+\let\CjCzihao\zihao
+\let\CjCnormalSize\normalsize
+\let\normalsize\relax
+\ExplSyntaxOn
+\cs_undefine:N \zihao
+\ExplSyntaxOff
+\RequirePackage{ctex}
+\let\zihao\CjCzihao
+\let\normalsize\CjCnormalSize
+
+\RequirePackage{amsmath,amssymb}
+\RequirePackage{etoolbox}
+\RequirePackage{booktabs,tabularx,array}
+\RequirePackage{float}
+\RequirePackage{graphicx}
+\RequirePackage{gbt7714}
+\RequirePackage{stfloats}
+\RequirePackage{cuted}
+\RequirePackage{captionhack}
+\makeatletter
+\renewcommand{\fnum@figure}{{\zihao{5-}\textbf{图\thefigure}}}
+\renewcommand{\fnum@table}{{\zihao{5-}\textbf{表\thetable}}}
+\makeatother
+\RequirePackage{hyperref}
+\hypersetup{hidelinks,pdftitle={从尺度校准到相对权重优化：扩散模型时间步专家合并的实证研究},pdfauthor={Anonymous},pdfsubject={匿名课程论文}}
+\graphicspath{{../figures/}}
+\setmainfont{TeX Gyre Termes}
+\renewcommand{\figurename}{图}
+\renewcommand{\tablename}{表}
+\AtBeginEnvironment{thebibliography}{\footnotesize\interlinepenalty=10000}
+\setlength{\parindent}{2em}
+\setlength{\columnsep}{8mm}
+\setlength{\emergencystretch}{1em}
+\renewcommand{\theequation}{\arabic{equation}}
+\newlength{\CjCAbstractSideIndent}
+\setlength{\CjCAbstractSideIndent}{\parindent}
+\newlength{\CjCAbstractAfterSkip}
+\setlength{\CjCAbstractAfterSkip}{6mm}
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+% Packages required by the six-chapter paper and its appendices.
+\RequirePackage{longtable}
+\RequirePackage{needspace}
+\RequirePackage{chngcntr}
+\RequirePackage{multirow}
+\RequirePackage{makecell}
+\RequirePackage{xurl}
+\setlength{\LTcapwidth}{\textwidth}
+\setlength{\LTpre}{2pt}
+\setlength{\LTpost}{2pt}
+\renewcommand{\arraystretch}{0.95}
+\makeatletter
+\def\LT@makecaption#1#2#3{%
+  \LT@mcol\LT@cols c{\hbox to\z@{\hss\parbox[t]\LTcapwidth{%
+    \reset@font\raggedright #1{#2: }#3\endgraf\vskip.25\baselineskip}%
+  \hss}}}
+\makeatother
+\setlength{\LTleft}{0pt plus 0.5\textwidth}
+\setlength{\LTright}{0pt plus 0.5\textwidth}
+\setlength{\tabcolsep}{3.5pt}
+\AtBeginEnvironment{longtable}{\small}
+\AtEndEnvironment{longtable}{\normalsize}
+\setlength{\emergencystretch}{2em}

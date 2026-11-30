@@ -1,35 +1,32 @@
-# DeMe 正式科研工程工作区（P0–P20）
+# DeMe 扩散模型复现与分析
 
-最后整合日期：2026-11-21。源目录 F:\CLASS\生成式\验收 只读保留。课堂 PPT 素材位于 F:\CLASS\生成式\ppt_workspcae。
+本仓库整理 DeMe 的 P0–P20 历史实验、E1 专家更新几何诊断与 E3 性能—搜索成本对照材料。项目不包含模型权重、优化器状态、完整 50K 生成图像缓存或 CIFAR-10 原始数据。
 
-## 阅读顺序
-1. docs/01_research_narrative/叙事逻辑_用户修订原稿.md：用户原稿，未更改。
-2. docs/02_EVIDENCE_CHAIN.md：研究问题与证据链。
-3. docs/03_EXPERIMENT_INDEX.md：真实 P0–P20 实验索引。
-4. docs/08_FINAL_RESEARCH_STATUS.md：全项目当前结论及缺口。
-5. docs/reproducibility/V2/REPRO_RUNBOOK.md：服务器真实运行代码与命令来源。
-6. data/summary/selected_results.csv：含 P20 两个新系数的可编辑结果汇总。
-7. audit/V2_integration/IMPORT_FILE_REGISTRY.csv：所有新拷贝的实际源路径、目标路径和 SHA256。
+## 当前论文与研究结论
 
-## 工程目录
-- vendor：官方固定源码和本地 patched 版本。
-- src/train、src/model、src/merge、src/evaluation：DeMe 核心训练、结构、合并及采样实现。
-- src/historical：Google Full DeMe 与早期实际运行代码。
-- src/methods：MA-BA、Pooled、L2-SP、Min-SNR、P17/P18/P19 专家蒸馏/诊断。
-- configs/stages：按实验归档的实际配置。
-- data/stages：各阶段原始 JSON/CSV；data/derived_features/ma_ba_update_matched 为三份可选大型 Inception 派生特征。
-- evidence/stage_logs：训练/评估日志及失败记录。
-- assets/paired_samples：112 张经 SHA256 核对的固定初始噪声生成图片。
-- docs/experiments：各研究问题的详细报告，其中 08_p20_scale 是五点消融。
-- docs/reproducibility/V2：运行手册、方法与源码映射、缺失及限制。
-- provenance/P14_master_snapshot：原始 P14 归档。
-- audit/V2_server_delta 和 audit/V2_integration：服务器覆盖审计和本地导入记录。
-- reports：后续论文/PPT/图片输出位置。
+- **公开匿名论文包**：[`reports/paper/final_submission_public/00_ARTIFACT_INDEX.md`](reports/paper/final_submission_public/00_ARTIFACT_INDEX.md)，含中文论文、28 页 PDF、LaTeX 分章源、参考文献、图件和绘图数据。姓名、学号及其他个人提交信息仅保留在本地个人版本。
+- **冻结研究叙事**：[`docs/01_research_narrative/FINAL_NARRATIVE_v1.0.md`](docs/01_research_narrative/FINAL_NARRATIVE_v1.0.md)。
+- **最终证据与结果**：[`docs/09_FINAL_EVIDENCE_AND_RESULTS.md`](docs/09_FINAL_EVIDENCE_AND_RESULTS.md)。
+- **研究共识与限制**：[`docs/10_FINAL_CONSENSUS_AND_LIMITATIONS.md`](docs/10_FINAL_CONSENSUS_AND_LIMITATIONS.md)。
+- **论文修订交接**：[`docs/11_PAPER_REVISION_HANDOFF.md`](docs/11_PAPER_REVISION_HANDOFF.md)。
+- **E1/E3 完整证据包**：[`evidence/DEME_SHARED_SCALE_COST_GPU4_CONT_20261124_ACCEPTANCE/验收/00_ARTIFACT_INDEX.md`](evidence/DEME_SHARED_SCALE_COST_GPU4_CONT_20261124_ACCEPTANCE/验收/00_ARTIFACT_INDEX.md)。
+- **E3 逐候选 CSV**：[`data/summary/e3_scale_search_results_20261126.csv`](data/summary/e3_scale_search_results_20261126.csv)。
+- **E3 性能—成本图**：[`reports/figures/fid_vs_search_cost_e3.svg`](reports/figures/fid_vs_search_cost_e3.svg)。
 
-## 核心事实
-VainF EMA 四专家 P50，s=0/.25/.5/.75/1 五点 FID：
-7.092783 / 5.775697 / 5.408983 / 5.675961 / 6.673130。预设网格最低 s=.5，并非连续全局最优。
-本项目实际训练型扩展包含 MA-BA、L2-SP、Min-SNR 和合并后 Expert KD；另有 Pooled 与 Adapter-only 对照。相关负结果保持原样。
+核心结果：固定四个 VainF EMA 时间步专家和 P50 五点尺度网格中，s=0.5 的确认 FID 为 5.4089827665，Equal s=1 为 6.6731304057；corrected P100 中直接迁移该尺度后，FID 为 4.4886572043，Equal 为 5.4444408311。Gram 第一主方向占四专家总更新能量 50.38%，平均任务向量与该方向的余弦相似度为 0.99643677。嵌套候选比较中，五点尺度校准与受限 17 点搜索的 FID 分别为 5.4089827665 和 5.2701701240；逻辑探索图像量分别为 24,960 和 84,864。该候选空间不是完整连续权重搜索，运行时间记录不用于声称标准化加速倍数。
 
-## 限制
-P0–P4 原始逐步运行证据不完整；MA-BA seed20261032 只是部分跟进。完整训练权重、50K 图片全集和 CIFAR-10 全量训练数据未在此目录，模型路径与哈希在 audit/V2_server_delta/MANIFEST/MODEL_PACK_INDEX.csv。完整离线 GPU 复算须另备模型、环境和数据。
+## 目录导航
+
+- `src/`：训练、模型、合并、采样和评价实现。
+- `configs/`：实验配置。
+- `data/`：结果表与阶段数据。
+- `docs/`：实验、研究叙事和复现文档。
+- `evidence/`：E1/E3 验收证据。
+- `assets/paired_samples/`：配对样本图像及清单。
+- `provenance/`：来源与历史快照索引。
+- `reports/`：图表与公开论文包。
+- `vendor/`：上游代码来源说明；不重复分发上游源码快照。
+
+## 数据与复现边界
+
+结果按基座、训练配置和采样协议分别保存。P50 leading DDIM、P100 legacy 与 corrected P100 不混合。FID-4992 用于候选筛选，FID-50K 用于赢家确认。完整 checkpoint、50K 生成图像和本地机器运行日志不在公开仓库内；可用复现材料和证据边界见 `docs/reproducibility/V2/` 及论文包的索引。

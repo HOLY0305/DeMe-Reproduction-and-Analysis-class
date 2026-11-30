@@ -1,0 +1,138 @@
+{
+  "status": "COMPLETE_WITH_TECHNICAL_RECOVERY",
+  "completed_utc": "2026-11-21T07:33:25Z",
+  "protocol": "P20 fixed five-point P50 FID-50K; no new model or sample generation",
+  "points": [
+    {
+      "base": "P10 VainF EMA",
+      "method": "P10 VainF EMA base (zero task-vector scale)",
+      "scale": 0.0,
+      "expert_weight_each": 0.0,
+      "model_checkpoint_sha256": "6a445c5ba3c6e6cf20a002be351cd813f6b81a1313cd77dfab03650439ee69f3",
+      "protocol": "P50 leading DDIM, 50K, seed 20261024",
+      "samples": 50000,
+      "fid": 7.092783475037436,
+      "origin": "historical P8 translated EMA probe; stage0 verifies bitwise identity with P10 VainF EMA base",
+      "original_result_json": "/raid/researcher/workspace/Generative/deliverables/DEME_EMA_PROTOCOL_STUDY_20261106/验收/sampling_probe/ema50k.json",
+      "noise_hash_pairing": "3125/3125 historical common bank",
+      "status": "REUSED_VERIFIED"
+    },
+    {
+      "base": "P10 VainF EMA",
+      "method": "Fixed four-expert Task Vector",
+      "scale": 0.25,
+      "expert_weight_each": 0.0625,
+      "model_checkpoint_sha256": "9aa7796b01fc006e510923cb0d47e54a9b545657041c17ff2a0a4e33c975bd8b",
+      "protocol": "P50 leading DDIM, 50K, seed 20261024",
+      "samples": 50000,
+      "fid": 5.775697082257238,
+      "origin": "P20 s=0.25 FID technical recovery",
+      "original_result_json": "/raid/researcher/workspace/Generative/deliverables/DEME_P20_FINAL_ACCEPTANCE_20261121/results/s025_fid_raw_result.json",
+      "noise_hash_pairing": "3125/3125",
+      "status": "COMPLETE_RECOVERY"
+    },
+    {
+      "base": "P10 VainF EMA",
+      "method": "Fixed four-expert Task Vector",
+      "scale": 0.5,
+      "expert_weight_each": 0.125,
+      "model_checkpoint_sha256": "49c48057fbb9437d71d292a601a70ae851e1be2a6afa7f9acf14e43b3d5ad2c2",
+      "protocol": "P50 leading DDIM, 50K, seed 20261024",
+      "samples": 50000,
+      "fid": 5.408982766483007,
+      "origin": "historical P11 P50",
+      "original_result_json": "/raid/researcher/workspace/Generative/deliverables/DEME_EMA_DIAGNOSIS_P11_20261109/runs/evaluations/scale_s0p5_P50_confirm50000_seed20261024/result.json",
+      "noise_hash_pairing": "3125/3125 historical common bank",
+      "status": "REUSED_VERIFIED"
+    },
+    {
+      "base": "P10 VainF EMA",
+      "method": "Fixed four-expert Task Vector",
+      "scale": 0.75,
+      "expert_weight_each": 0.1875,
+      "model_checkpoint_sha256": "8de5d24a2922f43bbac92e131b3b6c70d0270f503d4f7aba1443736cb7829109",
+      "protocol": "P50 leading DDIM, 50K, seed 20261024",
+      "samples": 50000,
+      "fid": 5.6759614238695235,
+      "origin": "P20 new P50-50K",
+      "original_result_json": "/raid/researcher/workspace/Generative/deliverables/DEME_EMA_MERGE_SCALE_P20_20261119/runs/evaluations/scale_s0p75_P50_confirm50000_seed20261024/result.json",
+      "noise_hash_pairing": "3125/3125",
+      "status": "COMPLETE"
+    },
+    {
+      "base": "P10 VainF EMA",
+      "method": "P10 Equal four-expert merge",
+      "scale": 1.0,
+      "expert_weight_each": 0.25,
+      "model_checkpoint_sha256": "6d2029a1893c694d1a46e19548cf636a576dda27b2f64122766afcfe780d91b1",
+      "protocol": "P50 leading DDIM, 50K, seed 20261024",
+      "samples": 50000,
+      "fid": 6.673130405677625,
+      "origin": "historical P10 Equal P50",
+      "original_result_json": "/raid/researcher/workspace/Generative/deliverables/DEME_BASE_SENSITIVITY_20261108/runs/ema_full_finetune_baseline/evaluation/ema_deme_equal_p50/result.json",
+      "noise_hash_pairing": "3125/3125 historical common bank",
+      "status": "REUSED_VERIFIED"
+    }
+  ],
+  "adjacent_comparisons": [
+    {
+      "from_scale": 0.0,
+      "to_scale": 0.25,
+      "from_fid": 7.092783475037436,
+      "to_fid": 5.775697082257238,
+      "signed_delta": -1.3170863927801975,
+      "absolute_delta": 1.3170863927801975,
+      "relative_percent_from_left": -18.5693867212441
+    },
+    {
+      "from_scale": 0.25,
+      "to_scale": 0.5,
+      "from_fid": 5.775697082257238,
+      "to_fid": 5.408982766483007,
+      "signed_delta": -0.36671431577423164,
+      "absolute_delta": 0.36671431577423164,
+      "relative_percent_from_left": -6.349265041976778
+    },
+    {
+      "from_scale": 0.5,
+      "to_scale": 0.75,
+      "from_fid": 5.408982766483007,
+      "to_fid": 5.6759614238695235,
+      "signed_delta": 0.2669786573865167,
+      "absolute_delta": 0.2669786573865167,
+      "relative_percent_from_left": 4.935838565448228
+    },
+    {
+      "from_scale": 0.75,
+      "to_scale": 1.0,
+      "from_fid": 5.6759614238695235,
+      "to_fid": 6.673130405677625,
+      "signed_delta": 0.9971689818081018,
+      "absolute_delta": 0.9971689818081018,
+      "relative_percent_from_left": 17.568283279985593
+    }
+  ],
+  "s_best_in_grid": 0.5,
+  "best_fid_in_grid": 5.408982766483007,
+  "grid_only_claim": true,
+  "s0p25_vs_s0p5_fid_delta": 0.36671431577423164,
+  "s0p25_vs_s1p0_fid_delta": -0.8974333234203868,
+  "recovery": {
+    "original_p20_call": "FAILED_NO_SCORE; retained unchanged",
+    "authorized_recovery_calls": 1,
+    "recovery_fid": 5.775697082257238,
+    "recovery_tempdir": "/dev/shm/p20_tmp",
+    "same_historical_fid_helper": true,
+    "fid_batch_size": 32,
+    "num_workers": 2,
+    "images_regenerated": 0
+  },
+  "original_p20_partial_zip_sha256": "3c62e64c466bcfbff50139794f0ab6ee256b34a85b12ca29a0b4d39eea9a6750",
+  "new_p50_fid_attempts_in_original_p20": 2,
+  "recovery_fid_calls": 1,
+  "new_p50_fid_scores_completed_including_recovery": 2,
+  "new_p100_fid_calls": 0,
+  "optimizer_updates": 0,
+  "P21_started": false,
+  "interpretation_limit": "Best point is only the observed minimum on the preregistered five-point grid for this fixed EMA expert set, sampler and seed; it is not a continuous-scale optimum or multi-seed claim."
+}
